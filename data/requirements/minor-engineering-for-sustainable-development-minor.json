@@ -1,0 +1,73 @@
+{
+  "program": "Engineering for Sustainable Development, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": 21,
+  "requirement_groups": [
+    {
+      "name": "Introductory Course",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        {
+          "code": "EN.570.367",
+          "title": "Sustainability Science and Policy: The Threat of Climate Change",
+          "credits": 3
+        }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 3."
+    },
+    {
+      "name": "Methods Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        {
+          "code": "AS.230.202",
+          "title": "Research Methods for the Social Sciences",
+          "credits": null
+        },
+        {
+          "code": "AS.270.205",
+          "title": "Introduction to Geographic Information Systems and Geospatial Analysis",
+          "credits": null
+        },
+        {
+          "code": "AS.280.345",
+          "title": "Public Health Biostatistics",
+          "credits": null
+        },
+        {
+          "code": "AS.280.350",
+          "title": "Fundamentals of Epidemiology",
+          "credits": null
+        }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "One course is required (3 credits total). A methods course must cover methods of gathering and evaluating information in a development context. It should be selected in consultation with the minor advisor. The four courses listed are 'recommended courses' — the list is not exclusive. The catalogue attaches the 3 credits to the 'One course is required' line, not to individual courses."
+    },
+    {
+      "name": "Concentration Course",
+      "rule": "choose_n_courses",
+      "n": 5,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "15 credits total: two courses at any level (6 credits) plus three courses at the 300-level or higher (9 credits). No specific courses are enumerated in the catalogue. Concentration courses should be selected in consultation with the minor advisor and must be grouped around a specific theme (e.g., public health, environment, economic development), region (e.g., Africa, Latin America, Asia), or discipline (e.g., Anthropology, Economics, Geography, History, Political Science, Public Health, Sociology)."
+    }
+  ],
+  "gpa_rules": "Grades of C- or higher are required. No Satisfactory/Unsatisfactory (S/U) grade will be accepted.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/environmental-health-engineering/engineering-sustainable-development-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Per-course credit values are not stated for the four recommended Methods courses; the catalogue lists 3 credits only on the 'One course is required' row.",
+    "The Concentration Course group lists no specific courses in the catalogue; it is defined only by course count and level (two at any level, three at 300-level or higher, 15 credits total).",
+    "Additional policy from the catalogue not fitting the schema: 'With approval from the minor advisor, students who participate in a study abroad program for a semester can use the experience to count in place of one of the required courses.'",
+    "Requirements are from the 2025-2026 JHU Academic Catalogue and describe requirements for students entering JHU as degree-seeking students in Fall 2026.",
+    "The minor is open to undergraduates in any Whiting School engineering discipline; Arts & Sciences students may pursue it with permission of the program director.",
+    "Output path 'undefined/minor-engineering-for-sustainable-development-minor.json' appears to contain an uninterpolated template variable ('undefined'); file written literally to that relative path under the working directory."
+  ]
+}

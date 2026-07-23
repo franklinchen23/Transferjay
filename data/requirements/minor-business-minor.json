@@ -1,0 +1,48 @@
+{
+  "program": "Business, Minor",
+  "type": "minor",
+  "school": "Carey",
+  "degree": null,
+  "total_credits_required": 24,
+  "requirement_groups": [
+    {
+      "name": "Business Minor Required Courses",
+      "rule": "all",
+      "n": 7,
+      "courses": [
+        { "code": "BU.667.310", "title": "Business Analytics", "credits": 3 },
+        { "code": "BU.667.311", "title": "Economics for Decision Making", "credits": 3 },
+        { "code": "BU.667.312", "title": "Marketing Management", "credits": 3 },
+        { "code": "BU.667.313", "title": "Principles of Finance", "credits": 3 },
+        { "code": "BU.667.314", "title": "Operations Management", "credits": 3 },
+        { "code": "BU.667.315", "title": "Organizational Management", "credits": 3 },
+        { "code": "BU.667.400", "title": "Business Capstone", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Seven required courses. BU.667.400 Business Capstone is described as an experiential capstone course. The current requirements apply only to students who declare the minor starting in the fall 2021 semester."
+    },
+    {
+      "name": "Complete one elective from below",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "EN.660.203", "title": "Financial Accounting", "credits": null },
+        { "code": "BU.667.325", "title": "Scaling Startups: Ideation, Financing, and High-Growth Strategies", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The elective slot is listed as 3 credits in the catalogue course list ('Complete one elective from below: 3'); per-course credit values for the two elective options are not shown on the page."
+    }
+  ],
+  "gpa_rules": "Students must earn a letter grade of C- or higher in all courses counted towards the Business Minor requirements.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/business/degrees-certificates/undergraduate-minor-business/",
+  "retrieved": "undefined",
+  "confidence": "high",
+  "extraction_issues": [
+    "Per-course credits for the two elective options (EN.660.203, BU.667.325) are not stated on the page; only the elective slot's 3 credits is shown, so course-level credits were left null rather than inferred.",
+    "The catalogue states the minor 'requires a minimum of 24 credits' and the course list total is 24 credits.",
+    "Additional catalogue notes: Business courses are open to all Johns Hopkins Arts & Sciences and Engineering students; requirements shown apply to students declaring the minor in fall 2021 or later (earlier declarers should contact the program at Carey_BusinessMinor@jhu.edu).",
+    "Transfer credit and double-counting policies are not addressed on the page.",
+    "Page content was extracted from the raw HTML of the 2025-2026 JHU Academic Catalogue page (the Requirements tab content at #requirementstext)."
+  ]
+}

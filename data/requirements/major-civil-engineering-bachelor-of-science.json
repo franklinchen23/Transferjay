@@ -1,0 +1,385 @@
+{
+  "schema_version": 2,
+  "program": "Civil Engineering, Bachelor of Science",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 125,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "First-Year Seminar or Design Cornerstone Requirement",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "One FYS or Design Cornerstone course, 2-3 credits",
+        "Must be completed with a grade of Satisfactory (S)",
+        "Requirement waived for students who transfer into the university after the first year; they must still complete the minimum number of required credits to graduate"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "WSE school requirement. All WSE primary majors must complete a First-Year Seminar (FYS) or a Design Cornerstone course. No specific course list is given in the catalogue; total credits listed as 2-3."
+    },
+    {
+      "name": "FA1 Writing and Communication",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.661.250", "title": "Oral Presentations", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Part 1 (Foundational Course in Writing): complete one course from the writing slot (AS.004.101 or EN.661.110)",
+        "Part 2 (Writing ePortfolio Assignment): must be assessed at least 'Proficient' in one or more writing ePortfolio assignments; eligible courses carry SIS tag FA1.1eP",
+        "Part 3 (Foundational Course in Oral Communication): EN.661.250 Oral Presentations is the only listed course",
+        "Part 4 (Oral Communication ePortfolio Assignment): must be assessed at least 'Proficient' in one or more oral communication ePortfolio assignments; eligible courses carry SIS tag FA1.2eP",
+        "Grades of C- or higher required for Foundational Abilities courses; no S/U grades accepted except courses offered S/U only"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "EN.661.110 Professional Writing and Ethics applies to both the FA1 Foundational Course requirement and the civil engineering core requirements (CaSE Professional Practice)."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.560.240", "title": "Uncertainty, Reliability and Decision-making", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112 & EN.500.133", "title": "Gateway Computing: JAVA and Bootcamp: Python", "credits": 4 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.101 & AS.030.105", "title": "Introductory Chemistry I and Introductory Chemistry Laboratory I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.101 & AS.173.111", "title": "General Physics: Physical Science Major I and General Physics Laboratory I", "credits": 5 },
+            { "code": "AS.171.107 & AS.173.111", "title": "General Physics for Physical Sciences Majors (AL) and General Physics Laboratory I", "credits": 5 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Part 4 (Computing and Data Science): if EN.500.112 Gateway Computing: JAVA is taken, then EN.500.133 Bootcamp: Python is required",
+        "Part 5 (Natural Science and Laboratory): one natural science lecture and its associated laboratory applies to both the FA2 requirement and the Civil Engineering Basic Sciences requirement; additional natural science lectures and labs are required for the major",
+        "Grades of C- or higher required; no S/U grades accepted except courses offered S/U only (e.g., Bootcamp Computing courses)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Calculus I and II apply to both FA2 and the Civil Engineering Mathematics requirement. EN.560.240 applies to both FA2 and the Civil Engineering Core requirement. The computing course applies to both FA2 and the Civil Engineering computing requirement."
+    },
+    {
+      "name": "FA3 Creative Expression",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA3",
+      "sub_constraints": [
+        "At least 3 credits must be earned through a course tagged FA3 (SIS tag 'EN Foundational Ability tag FA3')",
+        "Part of a combined minimum of 12 credits across FA3 and FA4"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "A minimum of 12 credits of coursework in creative expression (FA3) and engagement with society (FA4) is required overall."
+    },
+    {
+      "name": "FA4 Engagement with Society",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA4",
+      "sub_constraints": [
+        "At least 3 credits must be earned through a course tagged FA4 (SIS tag 'EN Foundational Ability tag FA4')",
+        "Part of a combined minimum of 12 credits across FA3 and FA4"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "A minimum of 12 credits of coursework in creative expression (FA3) and engagement with society (FA4) is required overall."
+    },
+    {
+      "name": "Additional FA3/FA4 Credits",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Six additional credits from any combination of FA3 or FA4 tagged courses, for a total of 12 credits in FA3 and FA4"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'In addition to the required FA3 and FA4 courses, students must complete six additional credits from any combination of FA3 or FA4 courses, for a total of 12 credits in FA3 and FA4.' Pool is the union of FA3 and FA4 tags."
+    },
+    {
+      "name": "FA5 Ethical Reflection",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.660.463", "title": "Engineering Management & Leadership", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Part 1 (Foundational Course in Ethical Reflection): the CaSE department specifies EN.660.463 as the course satisfying both the FA5 Foundational Course requirement and the Core requirement",
+        "Part 2 (Ethical Reflection ePortfolio Assignment): must be assessed at least 'Proficient' in one or more ethical reflection ePortfolio assignments; eligible courses carry SIS tag FA5eP"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "EN.660.463 also counts toward the CaSE Professional Practice core requirement."
+    },
+    {
+      "name": "FA6 Conceiving of and Realizing Projects",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA6eP",
+      "sub_constraints": [
+        "Must be assessed at least 'Proficient' in two or more conceiving-of-and-realizing-projects ePortfolio assignments; eligible courses carry SIS tag FA6eP"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Within the major, EN.560.192 CaSE Cornerstone Design Project provides FA6eP Project 1, and EN.560.401 plus EN.560.402 together satisfy FA6eP Project 2."
+    },
+    {
+      "name": "Mathematics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.201 & AS.110.302", "title": "Linear Algebra and Differential Equations and Applications", "credits": null },
+            { "code": "AS.110.212 & AS.110.302", "title": "Honors Linear Algebra and Differential Equations and Applications", "credits": null },
+            { "code": "EN.553.295 & AS.110.302", "title": "Linear Algebra for Data Science and Differential Equations and Applications", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 16 credits in mathematics is required",
+        "Students may fulfill the linear algebra / differential equations requirement by taking either a combined course (EN.553.291, listed as 4-8 credits in the catalogue table) or two separate courses in Linear Algebra and Differential Equations",
+        "If a student receives a waiver for Calculus I and/or II or transfers in courses with fewer credits than the corresponding JHU course credits, they must make up the difference with additional mathematics coursework",
+        "Grades of C- or higher required for courses fulfilling FA2 requirements; otherwise grades of D or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Catalogue total for this group: 16-20 credits. AS.110.108 and AS.110.109 double-count toward FA2."
+    },
+    {
+      "name": "Basic Science",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.560.312", "title": "Electromagnetism & Sensors Lab", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": null },
+          "alternatives": [
+            { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null },
+            { "code": "AS.270.205", "title": "Introduction to Geographic Information Systems and Geospatial Analysis", "credits": null },
+            { "code": "AS.270.220", "title": "The Dynamic Earth: An Introduction to Geology", "credits": null },
+            { "code": "AS.171.312", "title": "Statistical Physics/Thermodynamics", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 13 credits in basic science courses is required; catalogue total for this group is 13-14 credits",
+        "The final slot is the 'Basic Science Elective. Select one of the following:' worth 3-4 credits",
+        "One natural science lecture and its associated laboratory apply to both the FA2 requirement and this requirement",
+        "Students who receive exam credit for Physics I are waived from the corresponding lab course but receive no lab credit, reducing the basic science credit total by 1; they must still take AS.173.111 or another 1-credit laboratory course designated Natural Science (N) to reach 13 credits",
+        "For AS.171.312 (Thermodynamics): alternative versions of Thermodynamics exist across KSAS and WSE; a comprehensive list is at https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/earth-planetary-science/energy-minor/",
+        "Grades of C- or higher required for courses fulfilling FA2 requirements; otherwise grades of D or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Exam credit for Physics I is addressed explicitly; see sub_constraints."
+    },
+    {
+      "name": "Computing Requirement",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112 & EN.500.133", "title": "Gateway Computing: JAVA and Bootcamp: Python", "credits": 4 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A grade of C- or higher in the Gateway Computing course and a grade of S in the Bootcamp course are required to apply toward the FA2 requirement and the computing requirement in the major",
+        "If EN.500.112 Gateway Computing: JAVA is taken, then EN.500.133 Bootcamp: Python is required"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue total for this group: 3-4 credits. Double-counts with FA2 part 4."
+    },
+    {
+      "name": "CaSE Fundamentals",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "EN.560.100", "title": "Civilization Engineered: Structures and Systems", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.101", "title": "Civilization Engineered: Data-driven Solutions for Communities", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.192", "title": "CaSE Cornerstone Design Project", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.201", "title": "Statics & Mechanics of Materials", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.211", "title": "Statics & Mechanics of Materials Laboratory", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.240", "title": "Uncertainty, Reliability and Decision-making", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.250", "title": "Intro to Mathematical Decision Making", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.355", "title": "Dynamical Systems", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.458", "title": "Natural Disaster Risk Modeling", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grades of C- or higher are required; no S/U grades accepted",
+        "EN.560.101 carries the FA1.2eP designation; EN.560.192 carries FA6eP (Project 1)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Core requirement. Catalogue total for this group: 23 credits."
+    },
+    {
+      "name": "Civil Engineering Fundamentals",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "EN.560.301", "title": "Structural Systems I", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.302", "title": "Structural Systems II", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.305", "title": "Soil Mechanics", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.330", "title": "Foundation Design", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.342", "title": "Smart and Resilient Cities (Smart Cities)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.362", "title": "Engineering Mechanics and Materials", "credits": 3 }, "alternatives": [] },
+        {
+          "primary": { "code": "EN.560.449", "title": "Energy Systems", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.520.370", "title": "Introduction to Renewable Energy Engineering", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grades of C- or higher are required for Civil Engineering Fundamentals, CaSE Professional Practice, and CaSE Technical Electives; however, up to two courses with grades of D may be applied across these requirements",
+        "No S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Core requirement. Catalogue total for this group: 22 credits."
+    },
+    {
+      "name": "CaSE Professional Practice",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "EN.560.391", "title": "CaSE Careers I", "credits": 0.5 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.392", "title": "CaSE Careers II", "credits": 0.5 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.401", "title": "Design Theory and Practice", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.402", "title": "CaSE Capstone Design Project", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.660.463", "title": "Engineering Management & Leadership", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must take the Fundamentals of Engineering (FE) exam in the spring of their graduating year",
+        "Grades of C- or higher are required for Civil Engineering Fundamentals, CaSE Professional Practice, and CaSE Technical Electives; however, up to two courses with grades of D may be applied across these requirements",
+        "No S/U grades accepted",
+        "EN.560.391 carries FA1.1eP and FA5eP designations; both EN.560.401 and EN.560.402 must be taken to satisfy FA6eP Project 2",
+        "EN.660.463 satisfies the FA5 Foundational Course in Ethical Reflection; EN.661.110 satisfies the FA1 Foundational Course in Writing"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Core requirement. Catalogue total for this group: 13 credits."
+    },
+    {
+      "name": "CaSE Technical Electives",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Courses must be offered within the Department of Civil and Systems Engineering (EN.560) and be at the 300-level or higher",
+        "A maximum of 3 credits of Customized Academic Learning (EN.560.5xx) may be applied toward this requirement",
+        "Grades of C- or higher required; up to two courses with grades of D may be applied across Civil Engineering Fundamentals, CaSE Professional Practice, and CaSE Technical Electives",
+        "Courses may be taken S/U only with approval from the Director of Undergraduate Studies"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Two technical electives (6 credits total) designed to provide opportunities to explore the field of civil engineering in greater depth."
+    },
+    {
+      "name": "Free Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Elective courses to reach 125 total credits",
+        "Grades of D or higher are required; Satisfactory (S) grades will be accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Number of free elective credits varies with the credit totals of choices made in other groups; no fixed credit count is stated."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Departmental Honors are awarded by the CaSE department to students with a GPA of 3.75 or higher in Core requirements (evaluated for both primary and additional majors in civil engineering). Grade minimums by group: FYS/Design Cornerstone requires Satisfactory (S); Foundational Abilities courses require C- or higher with no S/U except courses offered S/U only, and ePortfolio assignments require a minimum assessment of 'Proficient'; Mathematics and Basic Science require C- or higher for courses fulfilling FA2 and D or higher otherwise, no S/U; Computing requires C- or higher in Gateway Computing and S in Bootcamp; CaSE Fundamentals require C- or higher with no S/U; Civil Engineering Fundamentals, CaSE Professional Practice, and CaSE Technical Electives require C- or higher but up to two courses with D grades may be applied, no S/U (technical electives may be S/U only with Director of Undergraduate Studies approval); Free Electives require D or higher and S grades are accepted.",
+  "double_count_policy": "Explicit double-counting stated in the catalogue: EN.661.110 Professional Writing and Ethics applies to both the FA1 Foundational Course in Writing requirement and the civil engineering core (CaSE Professional Practice); AS.110.108 Calculus I and AS.110.109 Calculus II apply to both FA2 and the Mathematics requirement; EN.560.240 Uncertainty, Reliability and Decision-making applies to both FA2 and the Core requirement; the Gateway Computing course applies to both FA2 and the major's computing requirement; one natural science lecture and its associated laboratory apply to both FA2 and the Basic Sciences requirement; EN.660.463 Engineering Management & Leadership satisfies both the FA5 Foundational Course in Ethical Reflection and the Core (CaSE Professional Practice) requirement.",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/civil-engineering/civil-engineering-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Requirements were extracted from the page's 'Requirements' tab, which states it applies to students entering JHU as degree-seeking students in Fall 2026 (i.e., the 2026-27 catalogue).",
+    "Two-course combinations (e.g., 'EN.500.112 & EN.500.133', 'AS.110.201 & AS.110.302', natural science lecture+lab pairs) are encoded as a single alternative with '&' joining the exact course codes because the catalogue presents them as an 'and' sequence within one 'or' line.",
+    "The catalogue lists no individual credit values for or-line alternatives (AS.110.211, AS.171.107, AS.171.108, AS.270.205, AS.270.220, AS.171.312, EN.520.370, and the two-course math sequences); credits are null for those entries.",
+    "The Mathematics group line for EN.553.291 shows '4-8' credits in the catalogue because the requirement may be met by one combined 4-credit course or a two-course sequence; group total is listed as 16-20 credits.",
+    "Basic Science group total is listed as 13-14 credits with the Basic Science Elective worth 3-4 credits; individual elective option credits are not shown in the catalogue table.",
+    "The 'Additional FA3/FA4 Credits' group is not a catalogue heading; it encodes the catalogue sentence requiring six additional FA3/FA4 credits beyond the tagged 3+3, for 12 total.",
+    "First-Year Seminar or Design Cornerstone requirement (2-3 credits) has no course list in the catalogue; FA3/FA4/ePortfolio requirements are defined by SIS tags rather than course lists.",
+    "Offered terms are not stated on the Requirements tab; the page's Sample Program tab implies typical term placement but was not treated as authoritative offering data, so offered_terms_known is empty.",
+    "The page also has an Accreditation tab (not requirements content); University requirements and WSE 'Requirements for a Bachelor's Degree' are incorporated by reference and not enumerated on this page."
+  ]
+}

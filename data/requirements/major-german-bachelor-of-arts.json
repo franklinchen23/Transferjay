@@ -1,0 +1,150 @@
+{
+  "schema_version": 2,
+  "program": "German, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 30,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Pre-Requisites to the Major (or appropriate placement)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.161", "title": "German Elements I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.162", "title": "German Elements II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.261", "title": "Intermediate German I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.262", "title": "Intermediate German II", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "May be satisfied by appropriate placement instead of coursework",
+        "Students with prior knowledge of German must take the departmental placement exam before registering for a German class"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "12 credits total. These prerequisite credits are in addition to the 30 credits of major requirements; the ten required major courses are counted beyond AS.210.262 Intermediate German II."
+    },
+    {
+      "name": "The Advanced German sequence",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.361", "title": "Advanced German I: Cultural Topics of the Modern German-speaking World", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "Additional AS.210.3xx course (only if waived from AS.210.361)", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.210.362", "title": "Advanced German II: Contemporary Issues in the German-speaking World", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "Additional AS.210.3xx course (only if waived from AS.210.362)", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "If waived from AS.210.361 and/or AS.210.362, students must complete an additional AS.210.3xx course per waived advanced language course to keep the number of required courses at ten",
+        "The sequence fulfills the Writing and Communication requirement for the major (6 credits of Writing and Communication Foundational Ability coursework); students waived from either course must complete electives in the major designated as Writing and Communication courses"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "6 credits."
+    },
+    {
+      "name": "Topics in German Literature (AS.213.3xx)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Any course with the heading 'Topics in German Literature' (AS.213.3xx)", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Must be an upper-level course in the AS.213.3xx 'Topics in German Literature' series"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "3 credits. Courses in this series are taught entirely in German and are offered every semester. Students are encouraged to take more than one course in this series."
+    },
+    {
+      "name": "Four upper-level classes in the German program (AS.210.3xx or AS.213.3xx)",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Any AS.210.3xx or AS.213.3xx upper-level German course", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Each of the four courses must carry an AS.210.3xx or AS.213.3xx course number",
+        "The AS.210.3xx courses that currently apply are AS.210.363 Business German and AS.210.365 German for Science and Engineering"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "12 credits."
+    },
+    {
+      "name": "Two electives in chosen track",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Elective in a field related to the student's chosen track", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "All electives must be approved by the Director of Undergraduate Studies",
+        "Electives are chosen in fields related to the student's concentration/track (example tracks: German Literature, Language, and Culture; Modern German Thought; Environmental Humanities; Media, Performance, and the Arts; Science, Technology, and the History of Knowledge; German in a Globalized World)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "6 credits."
+    },
+    {
+      "name": "Senior Capstone Seminar",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Senior Capstone Seminar", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "3 credits. Offered in the fall every year. Students work on a paper and a talk delivered at the end of the semester at a German section forum explaining their interdisciplinary project. No specific course code is given in the catalogue."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All major requirements must be completed with a grade of C- or better and may not be taken satisfactory/unsatisfactory. Honors in German requires a minimum GPA of 3.5, a faculty sponsor to advise the thesis, and a second reader (who may come from outside the German program).",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/modern-languages-literatures/german-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Overall rule: majors must complete a minimum of ten courses (at least 3 credits each) in German beyond AS.210.262 Intermediate German II; the Major Requirements table totals 30 credits.",
+    "The Senior Capstone Seminar is listed without a specific course code in the catalogue.",
+    "The 'Topics in German Literature' (AS.213.3xx) and the four-upper-level-courses requirements are defined by wildcard course-number series rather than enumerated course lists; only AS.210.363 and AS.210.365 are named as currently applicable AS.210.3xx options.",
+    "The sample program of study mentions a 'maximum number of credits for courses taught in English' but the page does not state that maximum.",
+    "Offering-term information exists only at series level (AS.213.3xx offered every semester; Senior Capstone offered every fall), so offered_terms_known is left empty since these are not specific course codes.",
+    "Alternatives recorded for AS.210.361/AS.210.362 apply only when a student is waived from the corresponding course."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "program": "Near Eastern Studies, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 18,
+  "requirement_groups": [
+    {
+      "name": "Introductory course to the ancient Near East (Select one of the following)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.130.101", "title": "Ancient Middle Eastern Civilizations", "credits": null },
+        { "code": "AS.130.126", "title": "Gods and Monsters in Ancient Egypt", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "One of the six minor courses must be from among the Department's regularly offered introductory courses to the ancient Near East. The catalogue course list shows 3 credits for this 'Select one of the following' row; per-course credit values are left blank in the table. All courses must be at least 3 credits."
+    },
+    {
+      "name": "5 Additional Near Eastern Studies Courses (AS.130.xxx)",
+      "rule": "choose_n_courses",
+      "n": 5,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "15 credits. The remaining five courses are selected, in consultation with the director of undergraduate studies in Near Eastern Studies, to meet the needs and interests of the student. Minors may wish to survey all of the different fields covered by the department or to focus on a single ancient language, culture, or methodology in more depth. Specific courses are not enumerated in the catalogue; any AS.130.xxx department offerings qualify. All courses must be at least 3 credits."
+    }
+  ],
+  "gpa_rules": "Students must earn a C- or higher grade in all courses used to satisfy minor requirements and courses may not be taken satisfactory/unsatisfactory.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/near-eastern-studies/near-eastern-studies-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Per-course credit values for AS.130.101 and AS.130.126 are blank in the catalogue table; the group row shows 3 credits, so nulls were kept rather than inventing per-course values.",
+    "Transfer credit: the catalogue states 'Courses taken at another institution that are not directly equivalent to a JHU course may not apply towards the minor without permission of the Director of Undergraduate Studies.' This is conditional, so allows_transfer_credit was left null.",
+    "No double-counting policy is stated on the minor page.",
+    "The 'retrieved' field was specified as the literal string 'undefined' by the orchestrator template; the actual fetch date (2026-07-21) was used instead.",
+    "The output path prefix 'undefined/' appears to be an unfilled template variable from the orchestrator; the file was written to that literal directory under the working directory."
+  ]
+}

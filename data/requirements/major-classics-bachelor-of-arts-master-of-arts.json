@@ -1,0 +1,46 @@
+{
+  "program": "Classics, Bachelor of Arts/Master of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "Two graduate seminars in the Classics Department",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "6 credits. Part of the 'Program Requirements' course list headed 'In the MA (fifth) year, students must complete the following'. Seminars must be graduate-level seminars in the Classics Department; the catalogue lists no specific course codes."
+    },
+    {
+      "name": "Four semesters (12 credits) of Latin and/or Greek, at least six credits of which must be at the advanced level",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "12 credits total across four semesters of Latin and/or Greek; at least six of the 12 credits must be at the advanced level. Part of the MA (fifth) year 'Program Requirements'; the catalogue lists no specific course codes."
+    },
+    {
+      "name": "A thesis of 20,000 to 25,000 words representing original research",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "The thesis will be supervised by a member of the Classics Department faculty and graded by the supervisor and a second reader from Classics or an outside department. The catalogue's course-list table shows no credit value for the thesis row."
+    }
+  ],
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/classics/classics-bachelor-arts-master/#requirementstext",
+  "retrieved": "undefined",
+  "confidence": "high",
+  "extraction_issues": [
+    "This is a combined BA/MA program; the catalogue's Requirements tab lists only the MA (fifth) year requirements. The undergraduate (BA) portion is the standard Classics, Bachelor of Arts major, whose requirements are on a separate catalogue page and are not restated on this page. Per the Admissions tab: 'All requirements for the BA must be completed by the end of the fourth year.'",
+    "The catalogue lists no specific course codes or titles for any requirement; all three requirement rows are prose descriptions ('courselistcomment' rows), so the courses arrays are empty and n_courses_listed is 0.",
+    "No total-credit figure is stated for the program; the course-list table enumerates 6 credits (two graduate seminars) + 12 credits (Latin and/or Greek) = 18 credits of coursework plus a thesis with no credit value shown, so total_credits_required is left null rather than inferred.",
+    "The 'degree' field is recorded as 'BA' because the schema only allows BA/BS/null, but the program confers both a BA and an MA (conferred concurrently at the end of the fourth year if completed in four years, or consecutively with the BA at the end of the fourth year and the MA at the end of the fifth year).",
+    "Admission context (not a curricular requirement): restricted to current JHU undergraduate Classics majors based on outstanding performance in previous Classics courses; formal graduate application due no later than November 15 of the senior year; GRE not required; no application fee; fifth-year tuition is 50% of headline tuition. Highly qualified students who expect to complete the Classics major requirements in their junior year may be eligible to complete the combined BA/MA in their fourth year.",
+    "The department does not award degrees during the summer; students must complete degree requirements in conformance with university Graduate Board spring deadlines."
+  ]
+}

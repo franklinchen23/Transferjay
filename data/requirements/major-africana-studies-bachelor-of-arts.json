@@ -1,0 +1,62 @@
+{
+  "program": "Africana Studies, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": 33,
+  "requirement_groups": [
+    {
+      "name": "Core Course",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.362.112", "title": "Introduction to Africana Studies", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Required core course for the major."
+    },
+    {
+      "name": "Africana Foundations",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "One course on the period of enslavement (courses tagged AFRS-ENSLAV, 3 credits) and one course focused on the African continent (courses tagged AFRS-AFRICA, 3 credits). The catalogue does not enumerate specific courses; eligible courses carry the AFRS-ENSLAV or AFRS-AFRICA program-of-study tag."
+    },
+    {
+      "name": "Electives - Fifteen credits of 300-level or higher Africana Studies courses",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Footnote 1: Courses must be AS.362.xxx or cross-listed with the Center for Africana Studies. Honors students: both semesters of Senior Thesis in Africana Studies (AS.362.510 Senior Honors in Africana Studies I and AS.362.511 Senior Honors in Africana Studies II) may count as electives toward the Africana Studies major or minor."
+    },
+    {
+      "name": "Electives - Nine credits at any level of Africana Studies courses",
+      "rule": "choose_n_credits",
+      "n": 9,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Footnote 1: Courses must be AS.362.xxx or cross-listed with the Center for Africana Studies."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major. For this major, students would be able to fulfill this requirement by selecting 6 credits of elective courses in the major that are designated as Writing and Communications courses (these 6 credits overlap with the elective requirements rather than adding to the 33-credit total)."
+    }
+  ],
+  "gpa_rules": "All courses must be taken for a letter grade and be completed with a grade of C- or better.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/africana-studies/africana-studies-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Program-wide transfer policy (not representable per-group, so allows_transfer_credit is null on all groups): 'Courses taken at another institution that are not directly equivalent to a JHU course may not apply towards the major without permission of the Director of Undergraduate Studies.'",
+    "Africana Foundations and Electives requirements are defined by course tags (AFRS-ENSLAV, AFRS-AFRICA) or subject prefix (AS.362.xxx / Center for Africana Studies cross-listed) rather than an enumerated course list, so their courses arrays are empty by design.",
+    "The catalogue's Electives area (24 credits total) was split into two groups to capture the distinct 15-credit 300-level-or-higher rule and the 9-credit any-level rule.",
+    "The target file path segment 'undefined' and the retrieved value came through as unresolved template placeholders from the orchestrator; the file was written to the literal 'undefined' directory as instructed, and retrieved was set to the actual fetch date 2026-07-21."
+  ]
+}

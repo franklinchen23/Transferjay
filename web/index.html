@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TransferJay — JHU Transfer Credit &amp; Graduation Estimator</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- icon sprite: stroke-based, inherits currentColor. Edit or add symbols here. -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m0 0L6 10m6-6 6 6M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M17 3l4 4L8 20l-5 1 1-5L17 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="18" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4M12 3a6 6 0 0 0-3.5 10.9c.6.5.9 1.2 1 2.1h5c.1-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M6 11.5V16c0 1.4 2.7 2.8 6 2.8s6-1.4 6-2.8v-4.5M22 9v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6V2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M15 2v5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M8 21h8M12 6 5 8m7-2 7 2M5 8l-2.5 6a3.5 3.5 0 0 0 5 0L5 8zm14 0-2.5 6a3.5 3.5 0 0 0 5 0L19 8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand-row">
+      <span class="brand-mark"><svg class="icon icon-lg"><use href="#i-cap"/></svg></span>
+      <h1>TransferJay</h1>
+      <span class="proto-badge">prototype</span>
+    </div>
+    <p class="tagline">See which of your credits will transfer to Johns Hopkins, which are worth
+    petitioning, and when you can graduate — before you commit.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card" id="plan-card">
+    <h2><span class="step">1</span> Your plan</h2>
+    <div class="plan-grid">
+      <label>Primary major
+        <select id="major1"><option value="">— select your major —</option></select>
+      </label>
+      <label>Second major <span class="opt">(optional)</span>
+        <select id="major2"><option value="">— none —</option></select>
+      </label>
+      <label>Minor 1 <span class="opt">(optional)</span>
+        <select id="minor1"><option value="">— none —</option></select>
+      </label>
+      <label>Minor 2 <span class="opt">(optional)</span>
+        <select id="minor2"><option value="">— none —</option></select>
+      </label>
+    </div>
+    <p class="hint" id="db-status"></p>
+  </section>
+
+  <section class="card" id="credits-card">
+    <h2><span class="step">2</span> Your credits</h2>
+    <div class="ingest-row">
+      <label class="btn btn-secondary file-btn">
+        <svg class="icon"><use href="#i-upload"/></svg> Upload transcript PDF
+        <input type="file" id="pdf-input" accept="application/pdf" hidden>
+      </label>
+      <span class="or">or</span>
+      <button id="manual-btn" class="btn btn-secondary">
+        <svg class="icon"><use href="#i-edit"/></svg> Enter courses manually
+      </button>
+    </div>
+    <label class="consent-row">
+      <input type="checkbox" id="consent-box" checked>
+      <span>Contribute my courses and results (de-identified — your name is never stored) to the
+      TransferJay research bank. This data improves predictions for future transfer students and
+      supports making the case to JHU for clearer transfer-credit rules. Uncheck to opt out —
+      everything still works.</span>
+    </label>
+    <p class="hint">Your courses always appear below for your review before anything runs.</p>
+    <p class="status-line" id="ingest-status" hidden></p>
+
+    <div id="review" hidden>
+      <p class="loaded-label">Review the extracted courses — fix anything that looks wrong, then confirm:</p>
+      <div class="review-meta">
+        <label>School <input id="school-input" list="school-list" autocomplete="off"
+               placeholder="start typing your college's name…"></label>
+        <datalist id="school-list"></datalist>
+        <label class="radio"><input type="radio" name="sys" value="quarter"> quarter units</label>
+        <label class="radio"><input type="radio" name="sys" value="semester" checked> semester credits</label>
+      </div>
+      <div class="table-scroll"><table id="course-editor"></table></div>
+      <div class="review-actions">
+        <button id="add-row" class="btn btn-ghost">+ add course</button>
+        <button id="evaluate-btn" class="btn btn-primary">Looks correct — run it</button>
+      </div>
+      <p class="hint" id="parse-warnings"></p>
+    </div>
+    <div id="student-loaded" hidden>
+      <p class="loaded-label" id="student-label"></p>
+      <div id="petitions"></div>
+      <details>
+        <summary id="credits-summary">Credit records</summary>
+        <div class="table-scroll"><table id="credits-table"></table></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="card" id="eval-card" hidden>
+    <h2><span class="step icon-step"><svg class="icon"><use href="#i-scale"/></svg></span> Model evaluation</h2>
+    <div id="eval-totals" class="bucket-bar"></div>
+    <div class="table-scroll"><table id="eval-table"></table></div>
+    <p class="hint" id="eval-notes"></p>
+    <button id="use-in-audit" class="btn btn-primary">Use these credits in the degree audit ↓</button>
+  </section>
+
+  <section class="card" id="results-card" hidden>
+    <h2><span class="step icon-step"><svg class="icon"><use href="#i-cap"/></svg></span> Degree audit</h2>
+    <div class="tiles" id="tiles"></div>
+    <div id="bucket-summary"></div>
+    <div id="checklists"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Not official.</strong> Estimates come from the public JHU e-catalogue (2026–27 edition)
+    and observed transfer outcomes. Final credit decisions belong to the JHU registrar and departments —
+    always confirm with your academic advisor.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

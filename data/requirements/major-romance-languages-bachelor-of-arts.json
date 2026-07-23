@@ -1,0 +1,507 @@
+{
+  "schema_version": 2,
+  "program": "Romance Languages, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Required of All Romance Languages Majors",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": {
+            "code": null,
+            "title": "One 400-level course with a focus on at least two languages, to be pre-approved by the DUS",
+            "credits": 3
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Program-wide: all major requirements must be completed with a grade of C- or better and may not be taken satisfactory/unsatisfactory",
+        "Program-wide: at least two upper-level courses (300- or 400-level) counting toward the major must be taken at JHU on the Homewood Campus",
+        "Program-wide: the major is completed in one of two configurations - a dual-language option (complete the full requirement sets for two of French, Italian, Portuguese, Spanish) or a three-language option (complete two languages from the 'Languages 1 and 2' sets plus one language from the 'Language 3' sets)"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits for this group: 3. Courses taken at another institution that are not directly equivalent to a JHU course may not apply towards requirements without permission of the DUS. Students interested in the major should get in touch with the Director of Undergraduate Studies for Romance Languages."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "at least 6 credits of Writing and Communication Foundational Ability coursework in one major; fulfilled by selecting 6 credits of courses in the major that are designated as Writing and Communication courses"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication Foundational Ability coursework in one major."
+    },
+    {
+      "name": "Dual Language Options - French",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.301", "title": "Advanced French for Writing", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.302", "title": "Advanced French for Speaking", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.212.333", "title": "Introduction à la littérature française I", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.212.334", "title": "Introduction à la littérature française II", "credits": null }
+          ]
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "Three upper-level French courses, one of which may be from the AS.210.3xx-4xx series OR 211.311 (Introduction to Romance Linguistics); and the two others from AS.212.3xx-4xx series; at least one must be at the 212.4xx level.",
+            "credits": 9
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "of the three upper-level French courses: at most one may be from the AS.210.3xx-4xx series or AS.211.311 (Introduction to Romance Linguistics); the others must be from the AS.212.3xx-4xx series",
+        "at least one of the three upper-level French courses must be at the AS.212.4xx level"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 18. Applies when French is one of the two languages chosen under the dual-language option."
+    },
+    {
+      "name": "Dual Language Options - Italian",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.251", "title": "Intermediate Italian I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.252", "title": "Intermediate Italian II", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.210.176", "title": "Accelerated Italian for Advanced Speakers of other Romance Languages II", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.210.351", "title": "Advanced Italian I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.352", "title": "Advanced Italian II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "One premodern Italian literature course at 300-level or above (POS Tag: MLL-PITAL)",
+            "credits": 3
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "One modern Italian literature or cinema course at 300-level or above (POS Tag: MLL-MITAL)",
+            "credits": 3
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "students placing out of Advanced Italian I and/or II must take an equivalent number of credits at the 300 or 400 level; these courses need to have the following numbers and tags: 211.3xx-4xx with POS TAG MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.3xx-4xx"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 18. Applies when Italian is one of the two languages chosen under the dual-language option. Premodern literature slot draws from POS Tag MLL-PITAL; modern literature/cinema slot draws from POS Tag MLL-MITAL."
+    },
+    {
+      "name": "Dual Language Options - Portuguese",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.271", "title": "Intermediate Portuguese I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.272", "title": "Intermediate Portuguese II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.371", "title": "Advanced Portuguese I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "Three Portuguese courses from the AS.211.3xx-4xx (POS-Tag MLL-POR), 210.37x-210.47x or 217.3xx-4xx series. One course may be an independent study with DUS permission.",
+            "credits": 9
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "of the three elective Portuguese courses, one may be an independent study with DUS permission"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 18. Applies when Portuguese is one of the two languages chosen under the dual-language option. Elective pool includes POS-Tag MLL-POR for the AS.211.3xx-4xx series."
+    },
+    {
+      "name": "Dual Language Options - Spanish",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.311", "title": "Advanced Spanish I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.312", "title": "Advanced Spanish II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "Three Spanish courses from the AS.211.3xx-4xx (POS-Tag MLL-SPAN) or AS.210.3xx-AS.210.4xx or 215.1xx-4xx series. One course may be an independent study with DUS permission.",
+            "credits": 9
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "One Spanish course from the AS.215.1xx-4xx series",
+            "credits": 3
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "of the three elective Spanish courses, one may be an independent study with DUS permission"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 18. Applies when Spanish is one of the two languages chosen under the dual-language option. Elective pool includes POS-Tag MLL-SPAN for the AS.211.3xx-4xx series."
+    },
+    {
+      "name": "Three Language Options - Languages 1 and 2 - French",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.301", "title": "Advanced French for Writing", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.302", "title": "Advanced French for Speaking", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.212.333", "title": "Introduction à la littérature française I", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.212.334", "title": "Introduction à la littérature française II", "credits": null }
+          ]
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "Two upper-level French courses, one of which may be from the AS.210.3xx-4xx series OR 211.311 (Introduction to Romance Linguistics); and the two others from AS.212.3xx-4xx series; at least one must be at the 212.4xx level.",
+            "credits": 6
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "of the two upper-level French courses: at most one may be from the AS.210.3xx-4xx series or AS.211.311 (Introduction to Romance Linguistics); the other must be from the AS.212.3xx-4xx series",
+        "at least one of the upper-level French courses must be at the AS.212.4xx level"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 15. Applies when French is chosen as Language 1 or Language 2 under the three-language option. Catalogue wording of the elective row is transcribed verbatim in the slot title, including its internal inconsistency ('Two upper-level French courses ... and the two others')."
+    },
+    {
+      "name": "Three Language Options - Languages 1 and 2 - Italian",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.251", "title": "Intermediate Italian I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.252", "title": "Intermediate Italian II", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.210.176", "title": "Accelerated Italian for Advanced Speakers of other Romance Languages II", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.210.351", "title": "Advanced Italian I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.352", "title": "Advanced Italian II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "One premodern Italian literature course at 300-level or above (POS Tag: MLL-PITAL)",
+            "credits": 3
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "One modern Italian literature or cinema course at 300-level or above (POS Tag: MLL-MITAL)",
+            "credits": 3
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "students placing out of Advanced Italian I and/or II must take an equivalent number of credits at the 300 or 400 level; these courses need to have the following numbers and tags: 211.3xx-4xx with POS TAG MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.3xx-4xx"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 18. Applies when Italian is chosen as Language 1 or Language 2 under the three-language option."
+    },
+    {
+      "name": "Three Language Options - Languages 1 and 2 - Portuguese",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.271", "title": "Intermediate Portuguese I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.272", "title": "Intermediate Portuguese II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.371", "title": "Advanced Portuguese I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "Two Portuguese courses from the AS.211.3xx-4xx (POS Tag MLL-POR), 210.37x-210.47x or 217.3xx-4xx series. One course may be an independent study with DUS permission.",
+            "credits": 6
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "of the two elective Portuguese courses, one may be an independent study with DUS permission"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 15. Applies when Portuguese is chosen as Language 1 or Language 2 under the three-language option."
+    },
+    {
+      "name": "Three Language Options - Languages 1 and 2 - Spanish",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.311", "title": "Advanced Spanish I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.312", "title": "Advanced Spanish II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "Two Spanish courses from the AS.211.3xx-4xx (POS-Tag MLL-SPAN) or AS.210.3xx-AS.210.4xx or AS.215.1xx-4xx series",
+            "credits": 6
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "One Spanish course from the AS.215.3xx-4xx series",
+            "credits": 3
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 15. Applies when Spanish is chosen as Language 1 or Language 2 under the three-language option."
+    },
+    {
+      "name": "Three Language Options - Language 3 - French",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.301", "title": "Advanced French for Writing", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.302", "title": "Advanced French for Speaking", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.212.333", "title": "Introduction à la littérature française I", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.212.334", "title": "Introduction à la littérature française II", "credits": null }
+          ]
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "One French course from the AS.212.3xx-4xx series",
+            "credits": 3
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 12. Applies when French is chosen as Language 3 under the three-language option."
+    },
+    {
+      "name": "Three Language Options - Language 3 - Italian",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.251", "title": "Intermediate Italian I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.252", "title": "Intermediate Italian II", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.210.176", "title": "Accelerated Italian for Advanced Speakers of other Romance Languages II", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.210.351", "title": "Advanced Italian I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.352", "title": "Advanced Italian II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "One premodern or one modern Italian literature course at 300-level or above (POS Tag: MLL-PITAL or MLL-MITAL)",
+            "credits": 3
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "students placing out of Advanced Italian I and/or II must take an equivalent number of credits at the 300 or 400 level; these courses need to have the following numbers and tags: 211.3xx-4xx with POS TAG MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.3xx-4xx"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 15. Applies when Italian is chosen as Language 3 under the three-language option."
+    },
+    {
+      "name": "Three Language Options - Language 3 - Portuguese",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.271", "title": "Intermediate Portuguese I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.272", "title": "Intermediate Portuguese II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.371", "title": "Advanced Portuguese I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "One Portuguese course from the AS.211.3xx-4xx (POS-Tag MLL-POR), 210.37x-210.47x or 217.3xx-4xx. One course may be an independent study with DUS permission.",
+            "credits": 3
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "the elective Portuguese course may be an independent study with DUS permission"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 12. Applies when Portuguese is chosen as Language 3 under the three-language option."
+    },
+    {
+      "name": "Three Language Options - Language 3 - Spanish",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.311", "title": "Advanced Spanish I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.312", "title": "Advanced Spanish II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "One Spanish course from the AS.215.1xx-4xx series",
+            "credits": 3
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "One Spanish Course from the AS.215.3xx-4xx series",
+            "credits": 3
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 12. Applies when Spanish is chosen as Language 3 under the three-language option."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All major requirements must be completed with a grade of C- or better and may not be taken satisfactory/unsatisfactory. Honors (dual-language option only): verification of a 3.5 or higher cumulative GPA and a 3.7 GPA in the student's major requirements is required at the time of graduation; for French as a primary language only, Honors in Romance Languages with a primary focus in French are conferred upon successful completion of the 3-credit Senior Thesis in French (notify the French advisor the semester prior to registering). No Honors track is available for the three-language option.",
+  "double_count_policy": "An Honors course cannot be double counted as an upper-level course.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/modern-languages-literatures/romance-languages-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue states no single program-wide total credit figure, so total_credits_required is null. Computed from the stated group totals: dual-language option = 39 credits (3 shared 400-level + 18 + 18); three-language option ranges 45-54 credits (3 shared 400-level + two of {French 15, Italian 18, Portuguese 15, Spanish 15} + one of {French 12, Italian 15, Portuguese 12, Spanish 12}). The sample program of study shows 61 total credits but that includes pre-major elementary/intermediate language coursework.",
+    "The major is a choose-one-configuration structure (dual-language OR three-language) that the flat requirement_groups schema cannot express directly; the selection rule is recorded in the sub_constraints of the 'Required of All Romance Languages Majors' group and in each group's notes. A student completes only the groups for their chosen configuration and languages.",
+    "The 'Three Language Options - Languages 1 and 2 - French' elective row is internally inconsistent in the catalogue ('Two upper-level French courses, one of which may be from the AS.210.3xx-4xx series OR 211.311 ...; and the two others from AS.212.3xx-4xx series'); it appears to be an incomplete edit of the dual-option three-course rule. Transcribed verbatim; sub_constraints give the most plausible reading (at most one from AS.210.3xx-4xx/AS.211.311, at least one at AS.212.4xx level).",
+    "Several requirement rows are defined by course-number ranges or POS tags (e.g. MLL-PITAL, MLL-MITAL, MLL-POR, MLL-SPAN, MLL-ITAL) rather than specific course codes; these are recorded as slots with code null and the pool description in the title. pool_tag was left null at group level because no group is defined by a single tag.",
+    "Credits for the 'or' alternatives AS.212.334 and AS.210.176 are shown blank in the catalogue tables, so credits: null was used (they are presumably 3 each, but the page does not state it).",
+    "The catalogue references courses '211.311', '210.37x-210.47x', '217.3xx-4xx', '215.1xx-4xx', '214.3xx-4xx' etc. without the 'AS.' prefix in some rows; transcribed as written.",
+    "allows_transfer_credit set to true per the program-wide rule that non-equivalent outside courses need DUS permission and at least two upper-level (300/400-level) courses counting toward the major must be taken at JHU Homewood; the catalogue does not give per-group transfer rules.",
+    "No term-offering (Fall/Spring) information appears on the requirements page, so offered_terms_known is empty."
+  ]
+}

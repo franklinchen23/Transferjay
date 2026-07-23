@@ -1,0 +1,68 @@
+{
+  "program": "East Asian Studies, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": 42,
+  "requirement_groups": [
+    {
+      "name": "East Asian Survey Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.010.290", "title": "Women, Gender, and Sexuality: An Introduction to the History of Chinese Art", "credits": 3 },
+        { "code": "AS.010.341", "title": "Asian Modernisms", "credits": null },
+        { "code": "AS.100.143", "title": "China: Neolithic to Song", "credits": null },
+        { "code": "AS.100.347", "title": "Early Modern China", "credits": null },
+        { "code": "AS.100.348", "title": "20th-Century China", "credits": null },
+        { "code": "AS.310.202", "title": "Introduction to Korean Culture", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Choose one survey course from the list. The catalogue credits column shows 3 credits for this selection; alternatives are listed with 'or' and no individual credit values."
+    },
+    {
+      "name": "Additional East Asian Studies Courses",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Two East Asian Studies courses at any level (6 credits) plus one East Asian Studies course at the 300- or 400-level (3 credits); 9 credits total. East Asian Studies courses are either offered by the department (AS.310.xxx) or cross-listed with the department."
+    },
+    {
+      "name": "East Asian Foreign Language",
+      "rule": "choose_n_courses",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Six courses in an East Asian Language (24-26 credits). Students must complete 6 courses in East Asian languages (Chinese, Japanese, and/or Korean) after high school graduation and while working towards their degree. At most two different languages may be used towards the 6-course requirement (courses in a third language may be used as electives). Alternative pathway for students with extensive prior training or native/heritage ability in Chinese, Japanese, or Korean: pass a Center for Language Education (CLE) placement exam verifying proficiency through the advanced level, then complete one of: Option 1 - an upper-level course (e.g., 300-level or higher) already counting towards the major with a research paper in which an East Asian language makes a substantive contribution; Option 2 - a 3-credit independent study incorporating language-based research components; or Option 3 - a senior thesis incorporating language-based research components. All options require approval from the EAS Director of Undergraduate Studies and a supervising faculty member. Students who fail to demonstrate advanced proficiency on the placement exam must complete additional courses to meet the proficiency requirement before enrolling in an independent study/project."
+    },
+    {
+      "name": "Focus Area - History, Political Science, Sociology, History of Art and Film, or History of Science, Medicine, and Technology",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Select one of the following focus areas (6 credits; two courses each). History focus area: one East Asian history course at any level and one at the 300- or 400-level. Political Science focus area: one East Asian political science or sociology course at any level and one at the 300- or 400-level. Sociology focus area: one East Asian sociology or political science course at any level and one at the 300- or 400-level. History of Art and Film focus area: one East Asian History of Art or History of Film class at any level and one at the 300- or 400-level. History of Science, Medicine, and Technology focus area: one East Asian history of science, medicine, and technology course at any level and one at the 300- or 400-level (courses taught by professors Yulia Frumer, Lijing Jiang, and Lan Li may be applicable even if not coded AS.140.xxx, pending permission). Individualized focus: requires approval of the EAS director; focus requirements to be determined in consultation with the director. AS.310.xxx courses cross-listed with History, Sociology, Political Science, History of Art, Film and Media Studies, or History of Science, Medicine, and Technology can be used to fulfill focus area requirements in the discipline for which they are cross-listed."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major. For this major, students can fulfill this requirement by selecting 6 credits of elective courses in the major that are designated as Writing and Communications courses. This is an overlay requirement satisfied by courses already counting toward the major, not additional credits."
+    }
+  ],
+  "gpa_rules": "No major requirements may be taken satisfactory/unsatisfactory. All courses required for the major must be passed with a grade of C- or higher. Honors in the major may be earned by maintaining a GPA of 3.7 in the major and writing a senior honors thesis via the two-semester seminar AS.310.431 and AS.310.432 (Senior Thesis Seminar: East Asian Studies, six credits total), which may count toward two of the required EAS courses.",
+  "double_count_policy": "AS.310.xxx courses cross-listed with History, Sociology, Political Science, History of Art, Film and Media Studies, or History of Science, Medicine, and Technology can be used to fulfill focus area requirements in the discipline for which they are cross-listed (e.g., an AS.310.xxx course cross-listed in Sociology is equivalent to a Sociology Department course for the Sociology track). The senior thesis seminar (AS.310.431/AS.310.432) may count toward two of the required EAS courses. No explicit policy stated regarding double-counting with other majors/minors.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/east-asian-studies/east-asian-studies-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalogue states Total Credits as a range of 42-44 (East Asian Foreign Language is 24-26 credits); schema requires a single number, so the minimum (42) was recorded in total_credits_required.",
+    "Survey course alternatives (AS.010.341, AS.100.143, AS.100.347, AS.100.348, AS.310.202) are listed as 'or' options without individual credit values; the credits column shows 3 for the selection, so their credits are recorded as null rather than assumed.",
+    "Program-wide residency/transfer policy (no per-group statement, so allows_transfer_credit left null): fifty percent of the courses for the major are required to be taken at JHU; foreign study courses and programs must be pre-approved by the program director.",
+    "The Additional East Asian Studies Courses, East Asian Foreign Language, Focus Area, and Writing and Communication groups list no specific course codes in the catalogue (open-ended course pools), so their courses arrays are empty by design.",
+    "The catalogue's sample program of study references specific Chinese language courses (AS.373.115, AS.373.116, AS.373.215, AS.373.216, AS.373.315, AS.373.316) as an example only; these are not fixed requirements and were not included as required courses."
+  ]
+}

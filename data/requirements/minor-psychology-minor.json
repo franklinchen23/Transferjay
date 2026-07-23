@@ -1,0 +1,51 @@
+{
+  "program": "Psychology, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 18,
+  "requirement_groups": [
+    {
+      "name": "Select three of the following:",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [
+        { "code": "AS.200.101", "title": "Introduction To Psychology", "credits": null },
+        { "code": "AS.200.110", "title": "Introduction to Cognitive Psychology", "credits": null },
+        { "code": "AS.200.132", "title": "Introduction to Developmental Psychology", "credits": null },
+        { "code": "AS.200.133", "title": "Introduction to Social Psychology", "credits": null },
+        { "code": "AS.200.141", "title": "Foundations of Brain, Behavior and Cognition", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Group carries 9 credits total in the course list. Individual course credits are not shown in the catalogue table (blank cells); the 9-credit group total implies 3 credits each but that is not stated per course."
+    },
+    {
+      "name": "One psychology course at any level",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "3 credits. Elective courses for the minor must be three-credit courses in the Psychology Department (AS.200) or cross-listed with Psychology. Psychology-related courses from the Carey Business School or School of Education may not count toward the minor."
+    },
+    {
+      "name": "Two psychology courses at the 300 or 600 level",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "6 credits. Elective courses for the minor must be three-credit courses in the Psychology Department (AS.200) or cross-listed with Psychology. Psychology-related courses from the Carey Business School or School of Education may not count toward the minor."
+    }
+  ],
+  "gpa_rules": "All classes taken for the minor must be taken for a grade and be completed with a grade of C- or better.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/psychological-brain-science/psychology-minor/#requirementstext",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Program-wide transfer policy (does not fit the group-level allows_transfer_credit boolean): 'Courses taken at another institution that are not directly equivalent to a JHU course may not apply toward the minor without permission of the Director of Undergraduate Studies.' Group-level allows_transfer_credit set to null accordingly.",
+    "Declaration note from catalogue: students should declare the minor directly to the Director of Undergraduate Studies in the Department of Psychological and Brain Sciences by the end of junior year.",
+    "The catalogue table does not list per-course credits for the five introductory options; only the group total of 9 credits is shown, so course-level credits are recorded as null rather than inferred.",
+    "The task template specified retrieved: 'undefined' (unfilled template variable); the actual retrieval date 2026-07-21 was used instead.",
+    "Page is from the 2026-27 edition of the JHU Academic Catalogue."
+  ]
+}

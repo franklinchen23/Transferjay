@@ -1,0 +1,90 @@
+{
+  "program": "Archaeology, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": 40,
+  "requirement_groups": [
+    {
+      "name": "Core Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.136.101", "title": "Introduction To Archaeology", "credits": 3 },
+        { "code": "AS.130.177", "title": "World Prehistory: An Anthropological Perspective", "credits": 3 },
+        { "code": "AS.130.354/AS.131.654", "title": "Archaeological Method and Theory", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students must take a core of three courses consisting of Introduction to Archaeology, World Prehistory, and Archaeological Method and Theory. Except for some field experiences, majors must complete all courses required for the major for a letter grade and receive a grade of C- or higher."
+    },
+    {
+      "name": "Any Anthropology course numbered AS.070.1xx-4xx",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "3 credits. Any Anthropology (AS.070) course numbered 100- through 400-level; no specific courses enumerated in the catalogue."
+    },
+    {
+      "name": "Six archaeology courses, at least four of which must be 300-level or higher (POS Tag ARCH-ARCH)",
+      "rule": "choose_n_courses",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "18 credits. At least four of the six courses must be 300-level or higher. Qualifying courses carry POS Tag ARCH-ARCH; no specific courses enumerated in the catalogue."
+    },
+    {
+      "name": "Three additional related courses, to be decided in conjunction with the student's advisor, pertinent to the archaeological issues the student has focused on. (POS-Tag ARCH-RELATE)",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "9 credits. Chosen in conjunction with the student's advisor; qualifying courses carry POS-Tag ARCH-RELATE; no specific courses enumerated in the catalogue."
+    },
+    {
+      "name": "Significant archaeological field experience (consult faculty advisor)",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.136.505", "title": "Archaeology Fieldwork", "credits": 1 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Footnote 1: All students must enroll in AS.136.505 Archaeology Fieldwork for 1 credit (Satisfactory/Unsatisfactory) during the term in which the fieldwork is conducted. Additional directions are found on the Archaeology program website. Fieldwork is commonly done during the summer(s) after sophomore and/or junior year(s)."
+    },
+    {
+      "name": "Writing in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [
+        { "code": "AS.130.177", "title": "World Prehistory: An Anthropological Perspective", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major. For this major, fulfilled by AS.130.177 World Prehistory: An Anthropological Perspective (a required 3-credit course of the major) plus one major elective (at least 3 credits) designated as a Writing and Communications course."
+    },
+    {
+      "name": "Honors Program",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.136.510", "title": "Archaeology Major Honors Thesis I", "credits": null },
+        { "code": "AS.136.511", "title": "Archaeology Major Honors Thesis II", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "OPTIONAL, not required for the major. Students must pass 6 credits (2 semesters: AS.136.510 and AS.136.511) of honors thesis to earn honors in the Archaeology Major; these credits are in addition to and exceed the number of credits needed for the major. Successful completion of the thesis (B+ or higher) results in a BA with honors. Thesis proposal must be approved by the faculty advisor no later than the end of the second semester of Junior year; full draft due by end of March of Senior year for commencement-program listing; final version due by the last day of classes."
+    }
+  ],
+  "gpa_rules": "Except for some field experiences, majors must complete all courses required for the major for a letter grade and receive a grade of C- or higher. No minimum overall GPA for the major is stated in the catalogue.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/archaeology-ugrad-major/archaeology-bachelor-arts/#requirementstext",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalogue edition is 2026-27.",
+    "Catalogue prose states 'Requirements for the major include 13 courses and a fieldwork requirement (40 credits)'; the course-list table totals exactly 40 credits including the 1-credit fieldwork enrollment. The Sample Program of Study grid totals 39 credits because the fieldwork credit is completed separately (typically in summer).",
+    "Three elective groups (Anthropology AS.070.1xx-4xx course, six ARCH-ARCH archaeology courses, three ARCH-RELATE related courses) are defined by POS tags / course-number ranges rather than enumerated course lists, so their courses arrays are empty by design.",
+    "Core course Archaeological Method and Theory is printed with the combined code 'AS.130.354/AS.131.654' in the catalogue table; transcribed exactly.",
+    "Honors Program is optional and its 6 credits are in addition to the 40 required credits; per-course credit values for AS.136.510 and AS.136.511 are not stated on the page (only the 6-credit two-semester total), so they are null.",
+    "Transfer credit policy is not stated on this program page, so allows_transfer_credit is null for all groups; double-counting policy is likewise not stated (double_count_policy null).",
+    "Output path 'undefined/major-archaeology-bachelor-of-arts.json' was taken literally relative to the working directory: file written to D:\\Transfer tool\\undefined\\major-archaeology-bachelor-of-arts.json."
+  ]
+}

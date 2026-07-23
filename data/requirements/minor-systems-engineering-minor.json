@@ -1,0 +1,73 @@
+{
+  "program": "Systems Engineering, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": 18,
+  "requirement_groups": [
+    {
+      "name": "Minor Prerequisites",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+        { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": "4-8" },
+        { "code": "AS.110.201 & AS.110.302", "title": "Linear Algebra and Differential Equations and Applications", "credits": null },
+        { "code": "AS.110.212 & AS.110.302", "title": "Honors Linear Algebra and Differential Equations and Applications", "credits": null },
+        { "code": "EN.553.295 & AS.110.302", "title": "Linear Algebra for Data Science and Differential Equations and Applications", "credits": null },
+        { "code": "EN.500.113 & EN.500.132", "title": "Gateway Computing: Python and Bootcamp: Java", "credits": 4 },
+        { "code": "EN.500.112 & EN.500.133", "title": "Gateway Computing: JAVA and Bootcamp: Python", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Prerequisites are in addition to the 18 credits required for the minor. The linear algebra/differential equations requirement (catalogue lists 4-8 credits) may be satisfied by EN.553.291 alone, OR by one of these two-course sequences: AS.110.201 & AS.110.302, AS.110.212 & AS.110.302, or EN.553.295 & AS.110.302. The computing requirement is satisfied by EN.500.113 & EN.500.132 (4 credits) OR EN.500.112 & EN.500.133."
+    },
+    {
+      "name": "Fundamental Systems Engineering",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "EN.560.101", "title": "Civilization Engineered: Data-driven Solutions for Communities", "credits": 3 },
+        { "code": "EN.560.240", "title": "Uncertainty, Reliability and Decision-making", "credits": 3 },
+        { "code": "EN.560.250", "title": "Intro to Mathematical Decision Making", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Three fundamental systems engineering courses. Total Credits: 9."
+    },
+    {
+      "name": "Systems Engineering Electives",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [
+        { "code": "EN.560.315", "title": "Data Science for Systems Engineers", "credits": null },
+        { "code": "EN.560.342", "title": "Smart and Resilient Cities (Smart Cities)", "credits": null },
+        { "code": "EN.560.352", "title": "Optimization for Decision Making", "credits": null },
+        { "code": "EN.560.355", "title": "Dynamical Systems", "credits": null },
+        { "code": "EN.560.410", "title": "Drivers of Technological Change", "credits": null },
+        { "code": "EN.560.411", "title": "Analytical Approaches for Sustainable Systems", "credits": null },
+        { "code": "EN.560.448", "title": "Energy Systems and Policy", "credits": null },
+        { "code": "EN.560.449", "title": "Energy Systems", "credits": null },
+        { "code": "EN.560.451", "title": "Smart Transportation and Autonomous Vehicles", "credits": null },
+        { "code": "EN.560.450", "title": "Operations Research", "credits": null },
+        { "code": "EN.560.453", "title": "An Introduction to Network Modeling", "credits": null },
+        { "code": "EN.560.457", "title": "System Dynamics", "credits": null },
+        { "code": "EN.560.458", "title": "Natural Disaster Risk Modeling", "credits": null },
+        { "code": "EN.560.459", "title": "Production Systems Analysis", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete three courses from the list; Total Credits: 9. Catalogue note: 'Newly-created and newly-approved courses for the Systems Engineering Electives may be applied to satisfy this requirement in prior catalogue years.' Individual course credits are not printed in the elective table."
+    }
+  ],
+  "gpa_rules": "Grades of C- or higher are required for all courses. No Satisfactory/Unsatisfactory (S/U) grade is accepted.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/civil-engineering/systems-engineering-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "EN.553.291 credits are printed as the range '4-8' in the catalogue (reflecting the alternative two-course sequences), so credits is a string rather than a number for that entry.",
+    "The Systems Engineering Electives table lists no per-course credit values; only the group total (9 credits) is stated, so per-course credits are null.",
+    "The catalogue does not state a double-counting policy on this page; general university minor policies may apply.",
+    "Requirements shown are for students entering JHU as degree-seeking students in Fall 2026; earlier cohorts should consult archived catalogues.",
+    "Output directory 'undefined/' was taken literally from the task instruction (an apparently uninterpolated variable); file written to D:\\Transfer tool\\undefined\\minor-systems-engineering-minor.json."
+  ]
+}

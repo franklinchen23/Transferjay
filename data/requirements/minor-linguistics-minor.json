@@ -1,0 +1,35 @@
+{
+  "program": "Linguistics, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 30,
+  "requirement_groups": [
+    {
+      "name": "Foreign Language",
+      "rule": "choose_n_credits",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "One modern foreign language through the intermediate level OR two foreign languages at the elementary level (12-20 credits). Footnote 1: Languages that currently apply automatically are: American Sign Language, Arabic, Chinese, French, German, Hebrew, Hindi, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Yiddish."
+    },
+    {
+      "name": "Linguistics Courses",
+      "rule": "choose_n_courses",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Six courses from the Linguistics focal area (18 credits). At least four courses must be at the 300-level or above, excluding research, readings, and practica. Footnote 2: Qualifying Linguistics courses are found on the departmental website; courses change over time and some are not offered every year. Offered linguistics courses are identifiable in SIS by the POS-Tag 'COGS-LING'. Questions about which courses qualify may be directed to the Cognitive Science Director of Undergraduate Studies."
+    }
+  ],
+  "gpa_rules": "The minor requires successful completion of the requirements with a grade of C- or better.",
+  "double_count_policy": "A minor in linguistics is available to undergraduates majoring in any department, except for cognitive science majors who choose linguistics as a focal area. Students intending to minor in linguistics should declare their intention, preferably by the beginning of junior year.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/cognitive-science/linguistics-minor/#requirementstext",
+  "retrieved": "undefined",
+  "confidence": "high",
+  "extraction_issues": [
+    "Total credits stated in the catalogue as a range '30-38' (depending on the foreign language path); recorded the minimum (30) in total_credits_required.",
+    "The catalogue lists no individual course codes for this minor: the Foreign Language requirement names qualifying languages rather than courses, and the Linguistics Courses requirement points to the departmental website / SIS POS-Tag 'COGS-LING' for the qualifying course list.",
+    "Foreign Language group rule is an either/or (one language through intermediate level OR two languages at elementary level, 12-20 credits) that does not map cleanly onto all/choose_n_courses/choose_n_credits; recorded as choose_n_credits with n null and details in notes."
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "program": "French, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 30,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Pre-Requisites to Major Requirements (or appropriate placement)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.101", "title": "French Elements I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.102", "title": "French Elements II", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.201", "title": "Intermediate French I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.202", "title": "Intermediate French II", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "May be satisfied by appropriate placement instead of coursework; students with previous exposure to French must take a web-based language placement test to determine the appropriate first course level"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Table total: 14 credits. These prerequisite credits are in addition to the 30 credits of the major proper (the catalogue's sample program of study totals 44 credits including prerequisites)."
+    },
+    {
+      "name": "Required Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.301", "title": "Advanced French for Writing", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.302", "title": "Advanced French for Speaking", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.212.333", "title": "Introduction à la littérature française I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.212.334", "title": "Introduction à la littérature française II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.417", "title": "Eloquent French", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.212.353", "title": "La France Contemporaine", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.212.354", "title": "Le monde francophone", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "AS.210.417 Eloquent French must be taken no later than fall of senior year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Table total: 18 credits (6 three-credit courses; the AS.212.353/AS.212.354 pair fills one slot)."
+    },
+    {
+      "name": "Four Elective Courses",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least one course numbered AS.212.4xx is required for the major",
+        "Up to one course numbered AS.210.3xx-4xx (in French) may be counted towards the major; courses that currently apply include AS.210.306 Medical French : Santé et Société and AS.210.309 The Sounds of French",
+        "Up to one course listed as AS.211.xxx with POS-Tag MLL-FREN may be counted towards the major",
+        "Any remaining electives must be AS.212.3xx-4xx",
+        "No more than one elective course may be taught in English"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "12 credits (four 3-credit electives). Electives are defined by course-number ranges and the MLL-FREN POS-Tag pool rather than an enumerated course list, so slots are empty."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.301", "title": "Advanced French for Writing", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.302", "title": "Advanced French for Speaking", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.212.333", "title": "Introduction à la littérature française I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.212.334", "title": "Introduction à la littérature française II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.417", "title": "Eloquent French", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must complete at least 6 credits of Writing and Communication Foundational Ability coursework in one major",
+        "Fulfilled by completing any two of the listed required courses for the major that are designated as Writing and Communication courses"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "This requirement double-counts with the Required Courses group: the two Writing and Communication courses are drawn from the major's own required courses, so it adds no extra credits."
+    },
+    {
+      "name": "Honors in the Major (optional)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.212.429", "title": "Honors Thesis Prep", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.212.430", "title": "French Honors Thesis", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Requires a minimum GPA of 3.7 in all French classes",
+        "The 4 credits of capstone thesis coursework are in addition to the 10 required three-credit courses of the major",
+        "Usually taken in the senior year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Optional honors track, not required for the degree."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All major requirements must be completed with a grade of C or better and may not be taken satisfactory/unsatisfactory. Optional Honors in French requires a 3.7 GPA in all French classes plus four credits of capstone thesis coursework (AS.212.429 and AS.212.430).",
+  "double_count_policy": "Of the ten courses required for the French major, only one may be a course taught in English (indicated under either the 211 and 212 prefixes with a MLL-ENGL POS-Tag). Six of the ten courses must be completed through the French Program at JHU on the Homewood campus (i.e., up to four courses may come from elsewhere, e.g., approved study abroad). The Writing and Communication Foundational Ability requirement (6 credits) is fulfilled by two of the major's own required courses. No policy about double-counting courses with other majors/minors is stated on this page.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/modern-languages-literatures/french-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Per-course credit values in the Required Courses table are not printed per row in the catalogue (only the group total of 18 credits); 3 credits per course is taken from the catalogue's own statements ('10 required three-credit courses of the major') and its sample program of study, not guessed.",
+    "total_credits_required is set to 30 (major requirements table total). The 14 credits of Pre-Requisites to Major Requirements are additional and can be satisfied by placement; the catalogue's sample program of study totals 44 credits.",
+    "offered_terms_known left empty: the sample program of study places courses in specific semesters (e.g., AS.210.301 fall, AS.210.302 spring, AS.210.417 fall) and AS.210.417 is annotated 'no later than fall of senior year', but the catalogue does not explicitly state offering terms, so none were recorded.",
+    "The Four Elective Courses group is defined by course-number ranges (AS.212.3xx-4xx, AS.210.3xx-4xx, AS.211.xxx with POS-Tag MLL-FREN) rather than an enumerated list, so its slots array is empty and the rules are captured in sub_constraints.",
+    "The page footer links to a '2025-2026 JHU Academic Catalogue' PDF, but the page header and edition banner clearly state '2026-27 Edition'; catalog_year recorded as 2026-27.",
+    "The Writing and Communication group double-counts with Required Courses; counting it separately would overstate credits — it is included as a group because the catalogue presents it as a distinct requirement heading."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "program": "Cognitive Science, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "Two Focal Areas",
+      "rule": "choose_n_courses",
+      "n": 8,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Four courses in each of the two chosen focal areas (24-32 credits). Research, readings, and practica courses do not qualify. At least two courses in each focal area must be at the 300-600 level. Focal areas are chosen from the five areas: Cognitive Psychology/Neuropsychology (COGS-COGPSY), Linguistics (COGS-LING), Computational Approaches to Cognition (COGS-COMPCG), Neuroscience (COGS-NEURO), Philosophy of Mind (COGS-PHLMND). Courses applying to each focal area are identified by their POS-Tags; no fixed course list is printed in the catalogue. Linguistics focal area note: one intermediate or advanced foreign language course may be used to partially satisfy the upper-level course requirement for the Linguistics focus area (qualifying language department numbers: 210, 370, 373, 375, 377, 378, 379, 380, 381, 383). COGS-COMPCG note: at most one of AS.250.205, EN.500.112, EN.500.113, and EN.601.220 may be used to fulfill the Computational Approaches to Cognition focal area."
+    },
+    {
+      "name": "Three 'Non-Focal' Areas",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "One course at any level from each of the three non-focal areas (9-12 credits). Research, readings, and practica courses do not qualify."
+    },
+    {
+      "name": "Additional Upper-Level Elective Courses",
+      "rule": "choose_n_credits",
+      "n": 9,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Nine credits at the 300-600 level chosen from any of the five areas or other cognitive science courses. Up to three credits of cognitive science research, readings, or practica may apply; research, readings, or practica courses (AS.050.5xx) may be taken graded S/U and apply towards this requirement. Linguistics focal area students may use one intermediate or advanced foreign language course to partially satisfy this requirement."
+    },
+    {
+      "name": "Math Option A",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [
+        { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": null },
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null },
+        { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": null },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": null },
+        { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": null },
+        { "code": "AS.110.201/212", "title": "Linear Algebra", "credits": null },
+        { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": null },
+        { "code": "AS.150.118", "title": "Introduction to Formal Logic", "credits": null },
+        { "code": "AS.150.420", "title": "Mathematical Logic I", "credits": null },
+        { "code": "AS.050.371", "title": "Bayesian Inference", "credits": null },
+        { "code": "AS.050.372", "title": "Foundations of Neural Network Theory", "credits": null },
+        { "code": "EN.553.171", "title": "Discrete Mathematics", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Math requirement: select Math Option A OR Math Option B (6-8 credits total). Option A: select two of the listed courses. Alternatives grouped in the catalogue: AS.110.106 or AS.110.108 (Calculus I); AS.110.107 or AS.110.109 or AS.110.113 (Calculus II); AS.110.201/212 or EN.553.291 (Linear Algebra). For students with Cognitive Psychology/Neuropsychology as one of their focal areas, Math Option B is required instead and should be completed, if possible, by the end of the sophomore year."
+    },
+    {
+      "name": "Math Option B: Statistics Sequence",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.200.200", "title": "Research Methods in Psychology", "credits": 4 },
+        { "code": "AS.200.300", "title": "Design & Statistical Analysis for Psychology", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Alternative to Math Option A (student completes Option A or Option B; Math requirement totals 6-8 credits). Required option for students with Cognitive Psychology/Neuropsychology as a focal area. Students who would like to substitute a different statistics course for one of the two Math Option B courses should consult with their Cognitive Science faculty advisor, then seek approval from the Director of Undergraduate Studies. Students who have taken the previous iteration of Design & Statistical Analysis for Psychology (AS.200.201) may count the course towards the Cognitive Science major in lieu of its replacement (AS.200.300). Credits (4 each) are taken from the catalogue's sample program table; the requirements table itself does not print per-course credits."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major. For this major, students would be able to fulfill this requirement by taking two 100-300 level Cognitive Science courses that hold the Writing and Communication designation."
+    }
+  ],
+  "gpa_rules": "A grade of C- or better must be earned in all major requirements. Departmental requirements may not be taken Satisfactory/Unsatisfactory, with the exception of research and practica. Departmental Honors: graduating seniors must have a major GPA of 3.5 or higher; only courses directly applied to the cognitive science major (including math and any language courses) factor into the major GPA calculation.",
+  "double_count_policy": "No general double-counting policy stated on the requirements page. Restriction noted: students pursuing the Linguistics focus area in the major are not eligible to complete the Linguistics minor.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/cognitive-science/cognitive-science-bachelor-arts/#requirementstext",
+  "retrieved": "undefined",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalogue edition is 2026-27.",
+    "Total Credits is printed as a range '48-61' in the requirements table; schema requires a single number, so total_credits_required is null with the range recorded here.",
+    "Focal-area and non-focal-area groups have no enumerated course list in the catalogue; qualifying courses are identified by POS tags (COGS-COGPSY, COGS-LING, COGS-COMPCG, COGS-NEURO, COGS-PHLMND) and listed on the department website, so their courses arrays are empty.",
+    "The requirements table does not print per-course credit values; credits for AS.200.200 and AS.200.300 (4 each) were taken from the catalogue's sample program table on the same page. All other course credits are null.",
+    "The Math requirement is an either/or between Option A and Option B; it is modeled as two separate groups (Math Option A, Math Option B: Statistics Sequence) with the choose-one relationship documented in notes, since the schema has no explicit alternative-group construct.",
+    "'AS.110.201/212' is transcribed exactly as printed (the catalogue lists Linear Algebra with a combined code).",
+    "The 'Two Focal Areas' group n=8 is the total course count (four courses in each of two areas); the per-area distribution is in notes.",
+    "Transfer credit applicability is not addressed on this page (allows_transfer_credit set to null throughout)."
+  ]
+}

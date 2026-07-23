@@ -1,0 +1,221 @@
+{
+  "schema_version": 2,
+  "program": "History, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 36,
+  "total_credits_max": 54,
+  "requirement_groups": [
+    {
+      "name": "Introductory Courses",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": {
+            "code": "AS.100.1xx or AS.100.2xx",
+            "title": "100- or 200-level introductory course offered by the History Department",
+            "credits": 3
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": "AS.100.1xx or AS.100.2xx",
+            "title": "100- or 200-level introductory course offered by the History Department",
+            "credits": 3
+          },
+          "alternatives": [
+            {
+              "code": "AS.001.1xx",
+              "title": "First Year Seminar cross-listed with the History Department",
+              "credits": 3
+            }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Option A: two 100- or 200-level introductory courses offered by the History Department (AS.100.1xx or AS.100.2xx)",
+        "Option B: one 100- or 200-level introductory History course plus one First Year Seminar cross-listed with History (AS.001.1xx); at most one AS.001.1xx seminar may be used",
+        "A First-Year Seminar (AS.001.xxx) cross-listed with History earning an S grade may apply toward major requirements despite being graded satisfactory/unsatisfactory"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists this as 'Select one of the following options' worth 6 credits total."
+    },
+    {
+      "name": "Method Requirement",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": {
+            "code": "AS.100.293",
+            "title": "Historical Methods, Archives and Interpretations",
+            "credits": 3
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": "AS.100.388",
+            "title": "Practicing Historical Research",
+            "credits": 3
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "AS.100.293 taken year 2 fall or year 3 fall",
+        "AS.100.388 taken year 2 spring or year 3 spring"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "These two required 3-credit courses also fulfill the Writing and Communication in the Major requirement (at least 6 credits of Writing and Communication foundational ability coursework in one major)."
+    },
+    {
+      "name": "Elective Courses",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "slots": [
+        {
+          "primary": {
+            "code": null,
+            "title": "History course at any level",
+            "credits": 3
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "History course at any level",
+            "credits": 3
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "300-level or higher history course",
+            "credits": 3
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "300-level or higher history course",
+            "credits": 3
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "300-level or higher history course",
+            "credits": 3
+          },
+          "alternatives": []
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "300-level or higher history course",
+            "credits": 3
+          },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Two history courses at any level (6 credits)",
+        "Four 300-level or higher history courses (12 credits)",
+        "At least 4 of the 8 history electives/upper-level courses (this group plus Additional Upper-Level Courses) must normally be completed with courses taken directly from the JHU History department (AS.100.xxx)",
+        "Up to four of the 8 electives/upper-level courses may be (1) courses cross-listed in History offered by other JHU departments and/or (2) courses taken at another institution that are directly equivalent to JHU history courses or approved by the Director of Undergraduate Studies"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Catalogue lists this group as two lines under the heading 'Elective Courses': 'Two history courses at any level' (6 credits) and 'Four 300-level or higher history courses' (12 credits)."
+    },
+    {
+      "name": "Additional Upper-Level Courses",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": {
+            "code": null,
+            "title": "300-level or higher history course",
+            "credits": 3
+          },
+          "alternatives": [
+            {
+              "code": "AS.100.507",
+              "title": "Senior Honors Thesis",
+              "credits": 3
+            }
+          ]
+        },
+        {
+          "primary": {
+            "code": null,
+            "title": "300-level or higher history course",
+            "credits": 3
+          },
+          "alternatives": [
+            {
+              "code": "AS.100.508",
+              "title": "Senior Honors Thesis",
+              "credits": 3
+            }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Option A: two 300-level or higher history courses",
+        "Option B: AS.100.507 & AS.100.508 Senior Thesis, taken as a fall/spring pair",
+        "Senior thesis option (Option B): students must have a cumulative GPA of 3.25 and a cumulative GPA in history of 3.5 or higher by December of their junior year to be eligible for the senior thesis option to graduate with honors in history",
+        "AS.100.507/AS.100.508 enrollment is by instructor's permission and granted only to students who have obtained a commitment from a faculty thesis advisor (normally no later than April 30 of junior year)",
+        "The 'at least 4 of the 8 from AS.100.xxx' constraint listed under Elective Courses spans this group as well"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists this as 'Select one of the following options' worth 6 credits total."
+    },
+    {
+      "name": "Second Language Requirement",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Language proficiency in a second language is required through the completion of the intermediate level (0-18 credits depending on placement)",
+        "Proficiency may be demonstrated by coursework or by special permission of the History Director of Undergraduate Studies (DUS)",
+        "Languages taught at JHU that automatically apply: American Sign Language, Ancient Greek, Arabic, Chinese, French, German, Hebrew, Hindi, Italian, Japanese, Korean, Latin, Portuguese, Russian, Sanskrit, Spanish, Yiddish"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Credits listed in catalogue as 0-18; no specific courses enumerated."
+    }
+  ],
+  "offered_terms_known": {
+    "AS.100.293": "Fall",
+    "AS.100.388": "Spring",
+    "AS.100.507": "Fall",
+    "AS.100.508": "Spring"
+  },
+  "gpa_rules": "Students must normally earn a 'C-' or higher grade in all courses used to satisfy major requirements and may not generally count courses graded satisfactory/unsatisfactory (exception: a First-Year Seminar AS.001.xxx cross-listed with History earning an S grade may apply). Honors track/senior thesis: a general cumulative GPA of 3.25 and a cumulative GPA in history of 3.5 (by December of junior year) are normally prerequisites for undertaking the senior thesis, and to obtain honors students are normally expected to complete the thesis with a grade of A- or better.",
+  "double_count_policy": "Writing and Communication in the Major: students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major; for this major, AS.100.293 and AS.100.388 (both required) fulfill it. No explicit policy on double-counting courses between two majors is stated on the page.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/history/history-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Introductory and elective slots are defined by level patterns (e.g., 'AS.100.1xx or AS.100.2xx', '300-level or higher history course') rather than specific course codes; pattern text transcribed from the catalogue, code set to null where the catalogue names no code.",
+    "Second Language Requirement credits are variable (0-18) depending on placement, which is why total credits range 36-54; total_credits_required recorded as the 36 minimum and total_credits_max as 54.",
+    "The constraint 'at least 4 of the 8 history electives/upper-level courses must be AS.100.xxx' spans both the Elective Courses and Additional Upper-Level Courses groups; recorded in both groups' sub_constraints.",
+    "Offered terms inferred from the catalogue's own parenthetical scheduling notes ('year 2 fall or year 3 fall', etc.) and the honors sample program (AS.100.507 fall, AS.100.508 spring).",
+    "Optional add-ons not modeled as requirement groups: Law and History Focus Area (12 credits, at least 6 within the History department, POS tag HIST-LAW) and the Honors Program in History (senior thesis track); both are optional, not core major requirements.",
+    "The catalogue's 'Sample Program' totals 48 credits, which is one illustrative path, not a requirement."
+  ]
+}

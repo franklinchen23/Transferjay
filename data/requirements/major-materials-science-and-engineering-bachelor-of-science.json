@@ -1,0 +1,521 @@
+{
+  "schema_version": 2,
+  "program": "Materials Science and Engineering, Bachelor of Science",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 125,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "First-Year Seminar or Design Cornerstone Requirement",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "One First-Year Seminar (FYS) or Design Cornerstone course", "credits": 2 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Must be completed with a grade of Satisfactory (S)",
+        "Course carries 2-3 credits (range)"
+      ],
+      "allows_transfer_credit": false,
+      "notes": "WSE school requirement. Waived for students who transfer into the university after the first year; those students must still complete the minimum number of required credits to graduate."
+    },
+    {
+      "name": "FA1 Writing and Communication",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.661.250", "title": "Oral Presentations", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Part 2: assessed at least Proficient in one or more writing ePortfolio assignments (courses tagged FA1.1eP in SIS)",
+        "Part 4: assessed at least Proficient in one or more oral communication ePortfolio assignments (courses tagged FA1.2eP in SIS)",
+        "Foundational Abilities: grades of C- or higher required; no S/U grades accepted except courses offered S/U only"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Four parts: one foundational writing course (choose AS.004.101 or EN.661.110), writing ePortfolio assignment, one foundational oral communication course (EN.661.250), oral communication ePortfolio assignment."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python (preferred)", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112 & EN.500.133", "title": "Gateway Computing: JAVA and Bootcamp: Python", "credits": 4 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.101 & AS.030.105", "title": "Introductory Chemistry I and Introductory Chemistry Laboratory I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.030.102 & AS.030.106", "title": "Introductory Chemistry II and Introductory Chemistry Laboratory II", "credits": 4 },
+            { "code": "AS.171.101 & AS.173.111", "title": "General Physics: Physical Science Major I and General Physics Laboratory I", "credits": 5 },
+            { "code": "AS.171.102 & AS.173.112", "title": "General Physics: Physical Science Major II and General Physics Laboratory II", "credits": 5 },
+            { "code": "AS.171.107 & AS.173.111", "title": "General Physics for Physical Sciences Majors (AL) and General Physics Laboratory I", "credits": 5 },
+            { "code": "AS.171.108 & AS.173.112", "title": "General Physics for Physical Science Majors (AL) and General Physics Laboratory II", "credits": 5 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Calculus I and Calculus II apply to both the FA2 requirement and the MSE Mathematics requirement",
+        "Probability and Statistics applies to both the FA2 requirement and the MSE Mathematics requirement",
+        "The computing course applies to both the FA2 requirement and the MSE Basic Science and Engineering requirement",
+        "One natural science lecture and its associated laboratory apply to both the FA2 requirement and the MSE Basic Sciences requirement; additional natural science lectures/labs are required by the major",
+        "Foundational Abilities: grades of C- or higher required; no S/U grades accepted except courses offered S/U only (e.g., Bootcamp Computing)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Five parts; all courses in this group double-count with MSE major requirement groups (Mathematics, Basic Sciences, Basic Engineering)."
+    },
+    {
+      "name": "FA3 Creative Expression",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA3",
+      "sub_constraints": [
+        "At least 3 credits must be earned through a course tagged FA3 (EN Foundational Ability tag FA3 in SIS)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of a combined minimum of 12 credits across FA3 and FA4."
+    },
+    {
+      "name": "FA4 Engagement with Society",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA4",
+      "sub_constraints": [
+        "At least 3 credits must be earned through a course tagged FA4 (EN Foundational Ability tag FA4 in SIS)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of a combined minimum of 12 credits across FA3 and FA4."
+    },
+    {
+      "name": "Additional FA3/FA4 credits (to reach combined 12-credit total)",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Six additional credits from any combination of FA3- or FA4-tagged courses, for a total of 12 credits in FA3 and FA4"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Group name synthesized: the catalogue states this rule inside the FA3 and FA4 sections rather than under its own heading."
+    },
+    {
+      "name": "FA5 Ethical Reflection",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.660.463", "title": "Engineering Management & Leadership", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Part 2: assessed at least Proficient in one or more ethical reflection ePortfolio assignments (courses tagged FA5eP in SIS)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The MSE department has specified EN.660.463 as the course satisfying the ethical reflection course requirement. EN.660.463 also counts toward the Basic Engineering requirement."
+    },
+    {
+      "name": "FA6 Conceiving of and Realizing Projects",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA6eP",
+      "sub_constraints": [
+        "Assessed at least Proficient in two or more conceiving of and realizing projects ePortfolio assignments (courses tagged FA6eP in SIS)",
+        "For MSE majors: EN.510.429 Materials Science Laboratory II carries FA6eP - Project 1; the two-semester design sequence carries FA6eP - Project 2"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "ePortfolio-based requirement; no separate credits."
+    },
+    {
+      "name": "Mathematics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering) (FA2 Requirement)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering) (FA2 Requirement)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.201 & AS.110.302", "title": "Linear Algebra and Differential Equations and Applications", "credits": null },
+            { "code": "AS.110.212 & AS.110.302", "title": "Honors Linear Algebra and Differential Equations and Applications", "credits": null },
+            { "code": "EN.553.295 & AS.110.302", "title": "Linear Algebra for Data Science and Differential Equations and Applications", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.311", "title": "Intermediate Probability and Statistics (FA2 Requirement)", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 20 credits in mathematics is required",
+        "Grades of C- or higher required; no S/U grades accepted",
+        "Students who receive a waiver for Calculus I and/or II, or transfer in courses with fewer credits than the corresponding JHU course, must make up the difference with additional mathematics coursework"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 20."
+    },
+    {
+      "name": "Basic Sciences",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": 1 },
+          "alternatives": [
+            { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.205", "title": "Introductory Organic Chemistry I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 22 credits in basic sciences is required",
+        "Grades of C- or higher required; no S/U grades accepted",
+        "Footnote 1: Students with exam credits for Chemistry I and its lab must take AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab instead of BOTH AS.030.102 Introductory Chemistry II and AS.030.106 Introductory Chemistry Laboratory II (the AS.030.103 alternative applies to those two slots together, only for students with the exam credit)",
+        "Students who receive laboratory course waivers from Physics I and/or II exam credit, or transfer courses with fewer credits than the equivalent JHU offerings, must make up the difference with additional coursework carrying a Natural Sciences (N) area designation",
+        "One natural science lecture and its associated laboratory apply to both the FA2 requirement and the MSE Basic Sciences requirement"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 22."
+    },
+    {
+      "name": "Basic Engineering",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python (FA2 Requirement)", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112 & EN.500.133", "title": "Gateway Computing: JAVA and Bootcamp: Python", "credits": 4 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.660.463", "title": "Engineering Management & Leadership (FA5 Requirement)", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grades of C- or higher required; no S/U grades accepted",
+        "Footnote 1: EN.500.113 Gateway Computing: Python is strongly preferred. If EN.500.112 Gateway Computing: JAVA is taken, EN.500.133 Bootcamp: Python is required"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 6."
+    },
+    {
+      "name": "MSE Core Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "EN.510.311", "title": "Structure Of Materials", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.510.312", "title": "Thermodynamics/Materials", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.510.313", "title": "Mechanical Properties of Materials (FA5eP)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.510.314", "title": "Electronic Properties of Materials (FA1.2eP)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.510.315", "title": "Physical Chemistry of Materials II", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.510.316", "title": "Foundations of Biomaterials", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.510.428", "title": "Materials Science Laboratory I", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.510.429", "title": "Materials Science Laboratory II (FA6eP - Project 1)", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grades of C or higher required for Core Requirements (MSE Core Courses, Upper-Level Materials Science Electives, and Design); no S/U grades accepted",
+        "A 600-level version of a 400-level course may be substituted to satisfy the requirement without the need for an exception"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 24."
+    },
+    {
+      "name": "Upper-Level Materials Science Electives",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 15 credits of Upper-Level Materials Science & Engineering courses at 300-level or higher (EN.510.3xx - EN.510.4xx)",
+        "A maximum of three materials-based Customized Academic Learning or Design Team (510.3xx) credits may be applied",
+        "Grades of C or higher required; no S/U grades accepted (Core Requirements rule)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Umbrella requirement; the specific composition depends on the chosen Track or Concentration (Standard Track, Biomaterials Concentration, or Nanotechnology Concentration) - see the track-specific groups. Total Credits: 15."
+    },
+    {
+      "name": "Design",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Two semesters of design sequence courses (6 credits)",
+        "Both semesters of the design sequence must be taken to fulfill one of the FA6eP project requirements and to complete the design requirement for the major",
+        "Grades of C or higher required; no S/U grades accepted (Core Requirements rule)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Umbrella requirement; the specific design sequence options depend on the chosen Track or Concentration - see the track-specific Design groups. Total Credits: 6."
+    },
+    {
+      "name": "Upper-Level Materials Science Electives for Standard Track",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Upper-Level Materials Sciences & Engineering courses (EN.510.3xx - EN.510.4xx) or courses with SIS POS tags MATS-BIO or MATS-NANO",
+        "Up to 3 credits of materials-based Customized Academic Learning (xx.xxx.5xx) or Design Team (510.3xx) credits can be applied",
+        "Grades of C or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Applies only to students on the Standard Track (general materials science interests; electives may be selected from biomaterials or nanomaterials upper-level electives). Total Credits: 15."
+    },
+    {
+      "name": "Design for Standard Track",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.510.433 & EN.510.434", "title": "Senior Design Research and Senior Design/Research II", "credits": 6 },
+          "alternatives": [
+            { "code": "EN.510.445 & EN.510.446", "title": "MSE Design Team I and MSE Design Team II", "credits": 6 },
+            { "code": "EN.510.447 & EN.510.448", "title": "MSE Design Team Leader and MSE Design Team II Leader", "credits": 6 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Complete one of the listed two-semester design sequences (both semesters required)",
+        "EN.510.433, EN.510.445, and EN.510.447 carry Foundational Abilities ePortfolio components FA1.1eP and FA6eP - Project 2",
+        "EN.510.434, EN.510.446, and EN.510.448 carry Foundational Abilities ePortfolio components FA5eP and FA6eP - Project 2",
+        "Grades of C or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 6."
+    },
+    {
+      "name": "Required Course(s) for Biomaterials Concentration",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.580.231", "title": "Biochemistry and Molecular Engineering", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.020.305 & AS.020.306", "title": "Biochemistry and Cell Biology", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grades of C- or higher required if taken for a letter grade; S grades required if taken S/U",
+        "Footnote 1: If EN.580.231 is taken, students must complete 9 credits of unrestricted electives; if AS.020.305 and AS.020.306 are taken, students must complete 6 credits of unrestricted electives",
+        "Footnote 2: Both AS.020.305 Biochemistry and AS.020.306 Cell Biology must be completed in order to substitute for EN.580.231 Biochemistry and Molecular Engineering"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Applies only to the Biomaterials Concentration. Total Credits: 3-6 (3 if EN.580.231; 6 if the AS.020.305 & AS.020.306 pair). Concentration requires eight courses total: EN.580.231, five upper-level electives including EN.510.430 Biomaterials Lab, and two biomaterials-related senior design courses. Transcript may be annotated with the concentration."
+    },
+    {
+      "name": "Upper-Level Materials Science Electives for Biomaterials Concentration",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "slots": [
+        {
+          "primary": { "code": "EN.510.430", "title": "Biomaterials Lab", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": "MATS-BIO",
+      "sub_constraints": [
+        "EN.510.430 Biomaterials Lab (3 credits) is required within the 15 credits",
+        "The remaining 12 credits: 4 Upper-Level Materials Sciences & Engineering courses (EN.510.3xx - EN.510.4xx) with SIS POS tag MATS-BIO",
+        "EN.580.352 Cell and Tissue Engineering Lab may not be used to satisfy this requirement",
+        "Up to 3 credits of biomaterials-based Customized Academic Learning (xx.xxx.5xx) or Design Team (510.3xx) credits can be applied",
+        "Electives that do not carry the MATS-BIO POS tag require pre-approval from the Director of Undergraduate Studies prior to registration (also applies to the 2025-2026 catalogue year)",
+        "Grades of C or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Applies only to the Biomaterials Concentration. Total Credits: 15."
+    },
+    {
+      "name": "Design for Biomaterials Concentration",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.510.438 & EN.510.439", "title": "Biomaterials Senior Design I and Biomaterials Senior Design II", "credits": 6 },
+          "alternatives": [
+            { "code": "EN.510.445 & EN.510.446", "title": "MSE Design Team I and MSE Design Team II", "credits": 6 },
+            { "code": "EN.510.447 & EN.510.448", "title": "MSE Design Team Leader and MSE Design Team II Leader", "credits": 6 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Complete one of the listed two-semester design sequences (both semesters required)",
+        "EN.510.438, EN.510.445, and EN.510.447 carry Foundational Abilities ePortfolio components FA1.1eP and FA6eP - Project 2",
+        "EN.510.439, EN.510.446, and EN.510.448 carry Foundational Abilities ePortfolio components FA5eP and FA6eP - Project 2",
+        "Grades of C or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Applies only to the Biomaterials Concentration. Total Credits: 6."
+    },
+    {
+      "name": "Upper-Level Materials Science Electives for Nanotechnology Concentration",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "slots": [
+        {
+          "primary": { "code": "EN.510.442", "title": "Nanomaterials Lab", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": "MATS-NANO",
+      "sub_constraints": [
+        "EN.510.442 Nanomaterials Lab (3 credits) is required within the 15 credits",
+        "The remaining 12 credits: 4 Upper-Level Materials Sciences & Engineering courses (EN.510.3xx - EN.510.4xx) with POS tag MATS-NANO",
+        "Up to 3 credits of nanomaterials-based Customized Academic Learning (xx.xxx.5xx) or Design Team (510.3xx) credits can be applied",
+        "Electives that do not carry the MATS-NANO POS tag require pre-approval from the Director of Undergraduate Studies prior to registration",
+        "Grades of C or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Applies only to the Nanotechnology Concentration. Concentration requires seven courses total: five upper-level electives including EN.510.442 Nanomaterials Lab, and two nanotechnology-related senior design courses. Transcript may be annotated with the concentration. Total Credits: 15."
+    },
+    {
+      "name": "Design for Nanotechnology Concentration",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.510.440 & EN.510.441", "title": "Nanomaterials Senior Design I and Nanomaterials Senior Design II", "credits": 6 },
+          "alternatives": [
+            { "code": "EN.510.445 & EN.510.446", "title": "MSE Design Team I and MSE Design Team II", "credits": 6 },
+            { "code": "EN.510.447 & EN.510.448", "title": "MSE Design Team Leader and MSE Design Team II Leader", "credits": 6 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Complete one of the listed two-semester design sequences (both semesters required)",
+        "EN.510.440, EN.510.445, and EN.510.447 carry Foundational Abilities ePortfolio components FA1.1eP and FA6eP - Project 2",
+        "EN.510.441, EN.510.446, and EN.510.448 carry Foundational Abilities ePortfolio components FA5eP and FA6eP - Project 2",
+        "Grades of C or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Applies only to the Nanotechnology Concentration. Total Credits: 6."
+    },
+    {
+      "name": "Unrestricted Electives",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "6-12 credits of unrestricted elective courses (range; exact amount depends on track/concentration and course choices)",
+        "Grades of C- or higher required if taken for a letter grade; S grade required if taken S/U",
+        "Footnote 2: Biomaterials Concentration students must complete either 6 credits of unrestricted electives (if AS.020.305 and AS.020.306 are taken) or 9 credits (if EN.580.231 is taken), as those biochemistry courses count toward the unrestricted elective requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Footnote 1: While not required, students are encouraged to take EN.510.106 Foundations of Materials Science & Engineering during the fall semester of their first year, which counts toward the unrestricted elective. Total Credits: 6-12."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Departmental Honors are awarded to students with a cumulative GPA of 3.80 or higher (primary or additional MSE majors are evaluated). Grade minimums by area: Foundational Abilities, Mathematics, Basic Sciences, and Basic Engineering require C- or higher with no S/U grades (except courses offered S/U only, such as Bootcamp Computing); Core Requirements (MSE Core Courses, Upper-Level Materials Science Electives, Design) require C or higher with no S/U grades; Unrestricted Electives and the Biomaterials Concentration required course require C- or higher if letter-graded, or S if taken S/U; the First-Year Seminar/Design Cornerstone requires a grade of Satisfactory (S). For Foundational Abilities requiring ePortfolio assignments, a minimum assessment of Proficient is required.",
+  "double_count_policy": "Calculus I (AS.110.108), Calculus II (AS.110.109), and Intermediate Probability and Statistics (EN.553.311) apply to both the FA2 requirement and the MSE Mathematics requirement. The computing course (EN.500.113, or EN.500.112 & EN.500.133) applies to both the FA2 requirement and the MSE Basic Science and Engineering requirement. One natural science lecture and its associated laboratory apply to both the FA2 requirement and the MSE Basic Sciences requirement. EN.660.463 satisfies both the FA5 course requirement and the Basic Engineering requirement. For the Biomaterials Concentration, the required biochemistry course(s) (EN.580.231, or AS.020.305 & AS.020.306) count toward the unrestricted elective requirement.",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/materials-science-engineering/materials-engineering-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The requirements tab states it describes requirements for students entering JHU as degree-seeking students in Fall 2026 (i.e., the 2026-27 catalogue); students entering earlier should consult archived catalogues.",
+    "Convention: a code containing ' & ' (e.g., 'EN.500.112 & EN.500.133') denotes a pair/sequence of courses that must both be taken together to fill that slot, matching the catalogue's combined rows.",
+    "The catalogue does not print credit values on 'or' alternative rows; alternative credits are recorded as null where not stated (design-sequence alternatives are recorded as 6 because the catalogue gives 6 total credits for whichever sequence is chosen).",
+    "First-Year Seminar / Design Cornerstone is 2-3 credits; recorded as credits 2 with the range noted in sub_constraints/notes.",
+    "The 'Additional FA3/FA4 credits' group has no separate heading in the catalogue; it was synthesized from text repeated in the FA3 and FA4 sections (3 + 3 + 6 = 12 combined credits).",
+    "AS.030.103 substitutes for BOTH AS.030.102 and AS.030.106, and only for students with exam credit for Chemistry I and its lab; it is listed as an alternative on both slots with the condition in sub_constraints.",
+    "Students complete exactly one of: Standard Track, Biomaterials Concentration, or Nanotechnology Concentration. The umbrella 'Upper-Level Materials Science Electives' and 'Design' groups are the general statements; the track-specific groups give the applicable details, so those credits should not be counted twice.",
+    "Biomaterials Concentration 'Required Course(s)' total is 3-6 credits depending on which option is chosen; Unrestricted Electives total is 6-12 credits (recorded with n at the minimum).",
+    "The requirements page does not state which terms courses are offered, so offered_terms_known is empty; the separate Sample Program tab shows a typical semester placement but is not an authoritative statement of term offerings.",
+    "Overall total is fixed at 125 credits; the program-level total has no stated maximum despite per-group credit ranges."
+  ]
+}

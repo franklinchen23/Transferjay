@@ -1,0 +1,92 @@
+{
+  "program": "Energy, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "Minor Prerequisites",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null },
+        { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": 4 },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": null },
+        { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+        { "code": "AS.171.103", "title": "General Physics I for Biological Science Majors", "credits": null },
+        { "code": "AS.171.105", "title": "Classical Mechanics I", "credits": null },
+        { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null },
+        { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+        { "code": "AS.173.115", "title": "Classical Mechanics Laboratory", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 13. Four requirements, each satisfiable by alternatives: Calculus I (AS.110.106 or AS.110.108); Calculus II (AS.110.107 or AS.110.109); Physics I (AS.171.101 or AS.171.103 or AS.171.105 or AS.171.107); Physics Lab I (AS.173.111 or AS.173.115). The catalogue table shows credits only on the first course of each or-group; alternatives' credits are recorded as null rather than assumed."
+    },
+    {
+      "name": "Fundamental Required Course",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "EN.520.370", "title": "Introduction to Renewable Energy Engineering", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of the 17-19 credits required beyond prerequisites. Grades of C- or higher are required for the minor; no Satisfactory (S) grades will be accepted."
+    },
+    {
+      "name": "Fundamental Science Courses",
+      "rule": "choose_n_courses",
+      "n": null,
+      "courses": [
+        { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+        { "code": "AS.171.104", "title": "General Physics/Biology Majors II", "credits": null },
+        { "code": "AS.171.106", "title": "Electricity and Magnetism I", "credits": null },
+        { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null },
+        { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 },
+        { "code": "AS.173.116", "title": "Electricity and Magnetism Laboratory", "credits": null },
+        { "code": "EN.560.312", "title": "Electromagnetism & Sensors Lab", "credits": null },
+        { "code": "AS.030.301", "title": "Physical Chemistry I", "credits": null },
+        { "code": "AS.171.312", "title": "Statistical Physics/Thermodynamics", "credits": null },
+        { "code": "AS.250.372", "title": "Biophysical Chemistry", "credits": null },
+        { "code": "EN.510.312", "title": "Thermodynamics/Materials", "credits": null },
+        { "code": "EN.530.231", "title": "Mechanical Engineering Thermodynamics", "credits": null },
+        { "code": "EN.540.203", "title": "Engineering Thermodynamics", "credits": null },
+        { "code": "EN.580.241", "title": "Statistical Physics", "credits": null }
+      ],
+      "allows_transfer_credit": false,
+      "notes": "Complete Option One OR Option Two. Option One (footnote 1: recommended for students completing a major that does not require a thermodynamics course): Physics II (AS.171.102 or AS.171.104 or AS.171.106 or AS.171.108, 4 credits) plus Physics Lab II (AS.173.112 or AS.173.116 or EN.560.312, 1 credit). Option Two (footnote 2: recommended for students completing a major that requires a thermodynamics course): one thermodynamics course (AS.030.301 or AS.171.312 or AS.250.372 or EN.510.312 or EN.530.231 or EN.540.203 or EN.580.241, listed as 3-4 credits). Footnote 3 (attached to AS.173.112): Exam credits and waivers cannot be used to satisfy the requirements; course must be taken at JHU."
+    },
+    {
+      "name": "Science and Policy Context Electives",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "At least 6 credits of approved electives with the POS Tag: ENGY-SCIPOL. Footnote: Students should select electives that fit their particular interests and career goals. No enumerated course list in the catalogue; eligibility is defined by the POS Tag."
+    },
+    {
+      "name": "Technical Energy Electives",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "At least 6 credits of approved electives with POS Tag: ENGY-TECH. Footnote: Students should select electives that fit their particular interests and career goals. No enumerated course list in the catalogue; eligibility is defined by the POS Tag."
+    }
+  ],
+  "gpa_rules": "Grades of C- or higher are required. No Satisfactory (S) grades will be accepted.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/electrical-computer-engineering/energy-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue states the minor requires 17-19 credits beyond the 13-credit prerequisites (range depends on Option One vs Option Two in Fundamental Science Courses); total_credits_required is left null because the schema requires a single number.",
+    "Catalogue tables show credits only for the first course of each or-group; alternative courses' credits are recorded as null rather than assumed equal.",
+    "Option Two thermodynamics group is listed with a credit range of 3-4; individual course credits are not itemized in the catalogue table.",
+    "The 'Fundamental Science Courses' group is an Option One/Option Two choice that does not map cleanly to choose_n_courses; n is null and the structure is fully described in notes.",
+    "The minor is jointly administered by the Department of Earth and Planetary Sciences (KSAS) and the Department of Electrical and Computer Engineering (WSE); school recorded as WSE per this catalogue page's location.",
+    "No double-counting policy is stated on this page.",
+    "Task template specified retrieved as 'undefined'; actual retrieval date (2026-07-21) was used instead.",
+    "Output directory 'undefined' was taken literally from the task instructions; file written to D:\\Transfer tool\\undefined\\minor-energy-minor-wse.json."
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Music in Performance - Piano",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2026-27",
+  "total_credits_required": 139,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Major Area",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.100.100", "title": "Major Lesson 1 HR", "credits": 32 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.109", "title": "Piano 109 Jury", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.209", "title": "Piano 209 Jury", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.309", "title": "Piano 309 Jury", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.701", "title": "Piano Recital (UG)", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.910.xxx", "title": "Large Ensemble", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.950.531", "title": "Chamber Ensemble", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.950.532", "title": "Chamber Ensemble", "credits": 1 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.100.100 Major Lesson 1 HR: Eight (8) semesters required, 32 credits total (4 credits per semester per sample plan)",
+        "Juries PY.450.109, PY.450.209, PY.450.309 are listed in the catalogue as a combined 3-credit sequence (1 credit each per sample plan)",
+        "PY.910.xxx Large Ensemble: 4 credits total from any PY.910 large-ensemble course (sample plan shows 2 credits per semester across two semesters of sophomore year)",
+        "Chamber Ensemble PY.950.531 & PY.950.532: Four (4) semesters required, 4 credits total (1 credit per semester; sample plan takes PY.950.531 and PY.950.532 twice each across junior and senior years)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists the three juries as one '&'-joined row worth 3 credits and the two chamber-ensemble numbers as one '&'-joined row worth 4 credits; they are split into per-course slots here."
+    },
+    {
+      "name": "The Breakthrough Curriculum",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.123.111", "title": "Exploring Arts Careers", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.123.311", "title": "Building a Brand and Portfolio", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.123.312", "title": "Pitching Your Creative Idea (UG)", "credits": 2 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.123.111 may be taken either semester of sophomore year (per sample plan note)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Supportive Courses in Music",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.715.123", "title": "Ear Training 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.124", "title": "Ear Training 2", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.223", "title": "Ear Training 3", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.224", "title": "Ear Training 4", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.211", "title": "Keyboard Skills 1 - Piano Majors", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.212", "title": "Keyboard Skills 2 - Piano Majors", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.311", "title": "Keyboard Skills 3 - Piano Majors", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.312", "title": "Keyboard Skills 4 - Piano Majors", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.111", "title": "Theory 1", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.112", "title": "Theory 2", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.211", "title": "Theory 3", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.3xx", "title": "Topics in Music Theory", "credits": 6 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.450", "title": "Music Theory Capstone", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.111", "title": "Sightreading 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.112", "title": "Sightreading 2", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.213", "title": "Accompanying 1", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.214", "title": "Accompanying 2", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.411", "title": "Keyboard Literature: Baroque", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.412", "title": "Keyboard Literature: Classical", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.413", "title": "Keyboard Literature: 19th Century", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.414", "title": "Keyboard Literature: 20th/21st C.", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.667", "title": "Piano Pedagogy 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.610.210", "title": "Introduction to Musicology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.610.215", "title": "Western Art Music, 1600-1950", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.610.3xx", "title": "Topics in Musicology", "credits": 6 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.710.3xx Topics in Music Theory: 6 credits from 300-level music theory topics courses (sample plan shows two 3-credit courses)",
+        "PY.610.3xx Topics in Musicology: 6 credits from 300-level musicology topics courses (sample plan shows two 3-credit courses)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists the Ear Training (8 cr), Keyboard Skills (8 cr), Theory 1-3 (9 cr), Sightreading (4 cr), Accompanying (2 cr), and Keyboard Literature (8 cr) sequences as '&'-joined rows with combined credit totals; per-course credits here are taken from the Sample Program of Study tab on the same page."
+    },
+    {
+      "name": "General Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.260.115", "title": "Core 1", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.260.216", "title": "Core 2", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.260.xxx", "title": "Liberal Arts Elective Courses", "credits": 18 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.260.xxx Liberal Arts Elective Courses: 18 credits from Peabody liberal arts (PY.260) offerings (sample plan spreads these as 3 credits per semester)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "3 credits of free electives. Catalogue footnote: 'Recommended Electives include: Second Semester of PY.450.668 Piano Pedagogy 2 and PY.330.311 Conducting' — these are recommendations, not required alternatives."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/piano-bachelor-music/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The Requirements tab states 'For common requirements, please see the Bachelor of Music Degree page' — school-wide BM requirements (e.g., GPA, residency, academic regulations) are not on this program page and are not captured here.",
+    "Per-course credits for '&'-joined sequence rows (Ear Training, Keyboard Skills, Theory 1-3, Sightreading, Accompanying, Keyboard Literature, juries, Major Lesson per-semester value) were derived from the Sample Program of Study tab on the same catalogue page; the Requirements tab itself only shows combined totals per row.",
+    "Wildcard codes (PY.910.xxx, PY.710.3xx, PY.610.3xx, PY.260.xxx) are catalogue placeholders for course pools, not real course numbers; they are transcribed exactly as printed and their 'credits' value is the required credit total for the pool.",
+    "No GPA rules, double-counting policy, or term-offering information is stated on this page, so those fields are null/empty.",
+    "Chamber Ensemble four-semester requirement is printed against the PY.950.531/PY.950.532 pair as a whole; the exact per-number enrollment split (twice each) comes from the sample plan."
+  ]
+}

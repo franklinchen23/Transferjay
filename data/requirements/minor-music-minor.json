@@ -1,0 +1,64 @@
+{
+  "program": "Music, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 19,
+  "requirement_groups": [
+    {
+      "name": "Music Minor Requirements (required core courses)",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.376.231", "title": "Western Classical Music", "credits": 3 },
+        { "code": "AS.376.211", "title": "Music Theory I", "credits": 3 },
+        { "code": "AS.376.221", "title": "Musicianship I", "credits": 2 },
+        { "code": "AS.376.212", "title": "Music Theory II", "credits": 3 },
+        { "code": "AS.376.222", "title": "Musicianship II", "credits": 2 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students must earn a grade of C- or better in all courses applied towards the minor."
+    },
+    {
+      "name": "One music elective (200-, 300-, 400-level)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "One music elective at the 200-, 300-, or 400-level; 3 credits. No specific course list given in the catalogue."
+    },
+    {
+      "name": "One upper-level music elective (300- or 400-level)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "One upper-level music elective at the 300- or 400-level; 3 credits. No specific course list given in the catalogue."
+    },
+    {
+      "name": "Applied music experience (lessons/ensembles)",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [
+        { "code": "PY.010.100", "title": null, "credits": null },
+        { "code": "PY.010.101", "title": null, "credits": null },
+        { "code": "PY.020.100", "title": null, "credits": null },
+        { "code": "PY.020.101", "title": null, "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "0-2 credits. Two semesters of lessons or ensembles with the approval of the music minor advisor; courses PY.010.100, PY.010.101, PY.020.100, and PY.020.101 can automatically apply here. Per the catalogue's Applied Music Experience section: students must participate in an applied music experience for at least two semesters, selected in consultation with and approved by their advisor; these experiences are not required to be for academic credit. Most students select private instrument lessons at Peabody or participation in an ensemble at Peabody or on the Homewood campus."
+    }
+  ],
+  "gpa_rules": "Students must earn a grade of C- or better in all courses applied towards the minor. Courses cannot be taken satisfactory/unsatisfactory without a formal appeal in writing and approvals by the program director and vice dean of undergraduate education.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/music/music-minor/music-minor.pdf",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalogue states Total Credits as a range '19-21' (applied music experience is 0-2 credits); the minimum (19) is recorded in total_credits_required.",
+    "The two elective requirements have no enumerated course lists in the catalogue; any music course at the stated levels qualifies.",
+    "Titles and credit values for PY.010.100, PY.010.101, PY.020.100, PY.020.101 are not stated on the minor page and were left null rather than guessed.",
+    "The HTML page truncated during fetch (large navigation menu); requirements were extracted from the official CourseLeaf PDF version of the same catalogue page (created 2026-06-11).",
+    "The applied music experience 'n: 2' denotes two semesters of participation, not two distinct courses; participation need not be for academic credit."
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Music in Performance - Historical Performance",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2026-27",
+  "total_credits_required": 147,
+  "total_credits_max": 150,
+  "requirement_groups": [
+    {
+      "name": "Major Area",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.100.100", "title": "Major Lesson 1 HR", "credits": 32 }, "alternatives": [] },
+        { "primary": { "code": "PY.380.109", "title": "Historical Performance 109 Jury", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.380.209", "title": "Historical Performance 209 Jury", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.380.309", "title": "Historical Performance 309 Jury", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.380.701", "title": "Historical Performance Recital (UG)", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.010.100", "title": "Minor Lesson 1/2 Hour", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "PY.950.527", "title": "Baroque Ensemble", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.950.528", "title": "Baroque Ensemble", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.910.527", "title": "Baltimore Baroque Band", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.910.528", "title": "Baltimore Baroque Band", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.100.100 Major Lesson 1 HR: eight (8) semesters required, 32 credits total (4 credits per semester per sample program)",
+        "PY.380.109, PY.380.209, PY.380.309 juries listed in catalogue as one combined row worth 3 credits total (1 credit each per sample program)",
+        "PY.010.100 Minor Lesson 1/2 Hour: four (4) semesters required, 4 credits total (1 credit per semester)",
+        "Baroque Ensemble (PY.950.527 and PY.950.528): seven (7) semesters required, 7 credits total (1 credit per semester)",
+        "Baltimore Baroque Band (PY.910.527 and PY.910.528): six (6) semesters required, 12 credits total (2 credits per semester)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Major Area totals 60 credits in the base curriculum. PY.950.527/PY.950.528 and PY.910.527/PY.910.528 are the fall/spring course numbers of the same ensembles, taken repeatedly across the required semesters. Ensemble requirements are replaced for certain instruments — see the Variation groups."
+    },
+    {
+      "name": "The Breakthrough Curriculum",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.123.111", "title": "Exploring Arts Careers", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.311", "title": "Building a Brand and Portfolio", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.312", "title": "Pitching Your Creative Idea (UG)", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Sample program note: PY.123.111 Exploring Arts Careers may be taken either semester of sophomore year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Supportive Courses in Music",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.715.123", "title": "Ear Training 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.124", "title": "Ear Training 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.223", "title": "Ear Training 3", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.224", "title": "Ear Training 4", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.155", "title": "Keyboard Studies 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.156", "title": "Keyboard Studies 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.255", "title": "Keyboard Studies 3", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.256", "title": "Keyboard Studies 4", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.111", "title": "Theory 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.112", "title": "Theory 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.211", "title": "Theory 3", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.3xx", "title": "Topics in Music Theory", "credits": 6 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.450", "title": "Music Theory Capstone", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.380.4xx", "title": "Music Instrument Literature (See Variations below for specifics)", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "PY.380.441", "title": "Baroque Ornamentation 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.380.442", "title": "Baroque Ornamentation 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.330.311", "title": "Conducting", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.210", "title": "Introduction to Musicology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.215", "title": "Western Art Music, 1600-1950", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.3xx", "title": "Topics in Musicology", "credits": 6 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.710.3xx Topics in Music Theory: 6 credits required from the PY.710.3xx level (two 3-credit courses per sample program)",
+        "PY.610.3xx Topics in Musicology: 6 credits required from the PY.610.3xx level (two 3-credit courses per sample program)",
+        "PY.380.4xx Music Instrument Literature: 4 credits in the base curriculum; the specific literature courses (and their credit totals, which may be 2 rather than 4) are set by instrument — see the Variation groups"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Per-course credits for Ear Training, Keyboard Studies, Theory, and Baroque Ornamentation are taken from the Sample Program of Study; the catalogue requirements table lists them only as combined sequence totals (Ear Training 1-4 = 8, Keyboard Studies 1-4 = 8, Theory 1-3 = 9, Baroque Ornamentation 1-2 = 4)."
+    },
+    {
+      "name": "General Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.260.115", "title": "Core 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.216", "title": "Core 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.xxx", "title": "Liberal Arts Elective Courses", "credits": 18 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "18 credits of Liberal Arts Elective Courses chosen from the PY.260.xxx pool (six 3-credit courses per sample program)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [
+        { "primary": { "code": null, "title": "Electives", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "3 credits of free electives in the base curriculum. Waived (\"No Elective Required, -3 credits\") for Baroque Lute/Theorbo and Recorder & Baroque Flute majors — see Variation groups."
+    },
+    {
+      "name": "Variations: Baroque Lute/Theorbo Majors",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.380.433", "title": "Lute Literature & Notation 1", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.380.434", "title": "Lute Literature & Notation 2", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.380.315", "title": "Continuo 1: Figured Bass", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.380.445", "title": "Continuo 2: Advanced Continuo", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.380.433 & PY.380.434 Lute Literature & Notation 1-2: 4 credits combined; satisfies the Major Instrument Literature (PY.380.4xx) requirement",
+        "PY.380.315 & PY.380.445 Continuo 1-2: 4 credits combined",
+        "No Elective Required (-3 credits): the 3-credit Electives group is waived"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Applies only to Baroque Lute/Theorbo majors. Total for this variation: 148 credits."
+    },
+    {
+      "name": "Variations: Renaissance Lute",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.380.433", "title": "Lute Literature & Notation 1", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.380.434", "title": "Lute Literature & Notation 2", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.910.529", "title": "Renaissance Ensemble", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.910.530", "title": "Renaissance Ensemble", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.950.553", "title": "Renaissance Chamber Ensemble", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.950.554", "title": "Renaissance Chamber Ensemble", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.380.433 & PY.380.434 Lute Literature & Notation 1-2: 4 credits combined; satisfies the Major Instrument Literature (PY.380.4xx) requirement",
+        "Baltimore Baroque Band (PY.910.527 & PY.910.528) is removed (-12 credits) and replaced by Renaissance Ensemble (PY.910.529 & PY.910.530), six (6) semesters required, 12 credits",
+        "Baroque Ensemble (PY.950.527 & PY.950.528) is removed (-7 credits) and replaced by Renaissance Chamber Ensemble (PY.950.553 & PY.950.554), seven (7) semesters required, 7 credits"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Applies only to Renaissance Lute majors. Total for this variation: 147 credits."
+    },
+    {
+      "name": "Variations: Baroque Cello Majors",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.380.435", "title": "Viola da Gamba Literature", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.380.436", "title": "Early Cello Literature", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.380.351", "title": "Viola Da Gamba Class", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.950.531", "title": "Chamber Ensemble", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.950.532", "title": "Chamber Ensemble (Viol Consort)", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.380.435 & PY.380.436 Viola da Gamba Literature and Early Cello Literature: 2 credits combined; satisfies the Major Instrument Literature (PY.380.4xx) requirement",
+        "Chamber Ensemble (Viol Consort) (PY.950.531 & PY.950.532): four (4) semesters required, 4 credits"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Applies only to Baroque Cello majors. Total for this variation: 150 credits."
+    },
+    {
+      "name": "Variations: Recorder & Baroque Flute",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.380.449", "title": "Early Wind Literature 1 & 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.950.531", "title": "Chamber Ensemble", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.950.532", "title": "Chamber Ensemble ((90) Recorder)", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.380.449 Early Wind Literature 1 & 2: 2 credits; satisfies the Major Instrument Literature (PY.380.4xx) requirement",
+        "Chamber Ensemble ((90) Recorder) (PY.950.531 & PY.950.532): six (6) semesters required, 6 credits",
+        "No Elective Required (-3 credits): the 3-credit Electives group is waived"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Applies only to Recorder & Baroque Flute majors. Total for this variation: 148 credits."
+    },
+    {
+      "name": "Variations: Gamba Majors",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.380.435", "title": "Viola da Gamba Literature", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.380.436", "title": "Early Cello Literature", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.950.531", "title": "Chamber Ensemble", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.950.532", "title": "Chamber Ensemble (Viol Consort)", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.380.435 & PY.380.436 Viola da Gamba Literature and Early Cello Literature: 2 credits combined; satisfies the Major Instrument Literature (PY.380.4xx) requirement",
+        "Baroque Ensemble (PY.950.527 & PY.950.528) is removed (-7 credits) and replaced by Chamber Ensemble (Viol Consort) (PY.950.531 & PY.950.532), seven (7) semesters required, 7 credits"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Applies only to Gamba majors. Total for this variation: 145 credits."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/historical-performance-bachelor-music/historical-performance-bachelor-music.pdf",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Requirements were extracted from the catalogue's official PDF version of the program page (the HTML tab content was not returned by the fetcher); the PDF is generated from the same catalogue page.",
+    "Total credits vary by instrument variation: base curriculum 147; Baroque Lute/Theorbo 148; Renaissance Lute 147; Baroque Cello 150; Recorder & Baroque Flute 148; Gamba 145. total_credits_required is the base 147 and total_credits_max is the highest variation (150).",
+    "The catalogue lists several requirements as combined 'A & B' rows with a single credit total (juries, ensembles, Ear Training, Keyboard Studies, Theory, Baroque Ornamentation). These were split into per-course slots; per-course credits were taken from the Sample Program of Study where shown, otherwise left null with the combined total recorded in sub_constraints.",
+    "Ensemble pairs (e.g., PY.950.527/PY.950.528) are fall/spring numbers of the same ensemble taken repeatedly, not alternatives; semester counts and credit totals are recorded in sub_constraints.",
+    "Common Bachelor of Music degree requirements (including any GPA rules) are on a separate page referenced by the catalogue (https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/) and are not included here; gpa_rules is therefore null.",
+    "In the Sample Program of Study, PY.380.441 Baroque Ornamentation 1 carries the annotation '(Topics in Musicology)', suggesting it may double-count toward or be scheduled alongside Topics in Musicology; the requirements table itself lists Baroque Ornamentation 1-2 as its own 4-credit requirement.",
+    "Placeholder codes PY.710.3xx, PY.610.3xx, PY.380.4xx, and PY.260.xxx are pools defined by course-number level, transcribed exactly as printed in the catalogue.",
+    "The sample program's fall/spring placements are advisory, so offered_terms_known was left empty rather than inferred."
+  ]
+}

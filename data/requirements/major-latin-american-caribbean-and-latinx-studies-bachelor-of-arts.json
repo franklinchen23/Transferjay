@@ -1,0 +1,108 @@
+{
+  "schema_version": 2,
+  "program": "Latin American, Caribbean, and Latinx Studies, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 36,
+  "total_credits_max": 56,
+  "requirement_groups": [
+    {
+      "name": "Core Course Requirement (LACLxS Introductory Course)",
+      "rule": "all",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.361.100", "title": "Introduction to Latin American, Caribbean, and Latinx Studies", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "This is the introductory core course for the major and is offered every spring."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "One required course. Part of the 12 courses required for the major (1 core course + 11 LACLxS electives)."
+    },
+    {
+      "name": "LACLxS Coursework - Five 300-level or higher courses relating to Latin America, Caribbean, and Latinx Studies",
+      "rule": "choose_n_courses",
+      "n": 5,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "All five courses must be at the 300-level or above.",
+        "Courses must be focused on Latin America, the Caribbean, or Latinx Studies.",
+        "No more than two courses can be from any single department or program.",
+        "Across the 11 electives, students must take courses from at least three different departments or programs.",
+        "No more than four courses from the Modern Languages and Literatures Department may count toward the major.",
+        "Cross-listed courses count toward the home department (defined by the department number) of the person teaching the course.",
+        "For students on the honors track, the two thesis seminars count toward this requirement."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "15 credits. Defined by level/topic/department-spread criteria rather than a fixed course list, so no specific course codes are enumerated in the catalogue. Seven of the 12 courses required for the major must be taken at JHU. No more than two independent studies are acceptable toward the major."
+    },
+    {
+      "name": "LACLxS Coursework - Six additional courses at any level related to Latin America, the Caribbean, or Latinx Studies",
+      "rule": "choose_n_courses",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Courses may be at any level, relevant to or with reference to Latin America, the Caribbean, or Latinx Studies.",
+        "Up to three of these courses may be at the 100-level.",
+        "Across the 11 electives, students must take courses from at least three different departments or programs.",
+        "No more than four courses from the Modern Languages and Literatures Department may count toward the major.",
+        "Cross-listed courses count toward the home department (defined by the department number) of the person teaching the course.",
+        "Two language study courses (AS.210.xxx) can count toward these course requirements for the major."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "18 credits. AS.190.304 Latinos and the American Political Landscape is a recommended (not required) course that counts toward this elective requirement."
+    },
+    {
+      "name": "Language Proficiency",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Language proficiency (reading fluidity and basic conversational skills) through the intermediate level in Spanish, Portuguese, Kreyol, or an Indigenous language.",
+        "Language requirements can be waived for those who demonstrate suitable proficiency by passing a proficiency exam from the relevant language department.",
+        "Two language study courses (AS.210.xxx) can count toward the overall course requirements for the major.",
+        "Language courses that were waived cannot count toward the 12 courses required for the major, only toward the language proficiency requirement."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Course List table lists this as 10-20 credits; when waived it contributes 0 credits, which is why the program total minimum is 36 credits."
+    },
+    {
+      "name": "Writing in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 6 credits of coursework designated as Writing and Communications (Writing and Communication foundational ability) courses.",
+        "Courses may be at any level.",
+        "These courses may overlap with two of the 12 required LACLxS courses."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Fulfills the Writing and Communication foundational ability requirement within the major."
+    }
+  ],
+  "offered_terms_known": {
+    "AS.361.100": "Spring"
+  },
+  "gpa_rules": "All courses counted toward the major must be taken for a letter grade and completed with a grade of C- or better. For honors: students must maintain at least a 3.3 GPA in their major courses and complete an honors thesis; they must receive a B+ or better in both semesters of the thesis course. Honors application (including a research topic proposal) is due by May of the junior year, and approval depends on meeting the 3.3 GPA requirement.",
+  "double_count_policy": "Two language study courses (AS.210.xxx) can count toward the overall course requirements for the major; waived language courses count only toward the language proficiency requirement, not the 12 courses. The 6 credits of Writing and Communications coursework may overlap with two of the 12 required LACLxS courses. Both semesters of the Senior Thesis in LACLxS may count as electives toward the LACLxS major or minor. Students taking a departmental honors thesis must write separate theses for each major. The major is particularly well suited to double majors with International Studies, Modern Languages and Literatures, and other social sciences and humanities departments.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/program-latin-american-caribbean-latinx-studies/latin-american-caribbean-latinx-studies-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue Course List table lists Language Coursework as 10-20 credits, but the Total Credits row (36-56) implies language contributes 0-20 credits (0 when fully waived); the 36-credit minimum assumes the language requirement is entirely waived. This is an internal inconsistency in the source table.",
+    "The two elective groups (five 300+ courses and six additional courses) are defined by descriptive criteria (course level, topical focus on Latin America/Caribbean/Latinx Studies, and department-spread rules) rather than a fixed enumerated course list, so no specific course codes/slots are provided in the catalogue for those slots.",
+    "The major requires 12 courses total (1 core + 11 electives) plus a language proficiency requirement; slot 'n' values (1 + 5 + 6 = 12) reflect the course count, while credits per group are taken from the Course List table.",
+    "Honors thesis courses are given as placeholders in the catalogue: 'AS.361.XXX Senior Honors in LACLxS I' and 'AS.361.XXX Senior Honors in LACLxS II' (specific course numbers not stated).",
+    "Sample Plan of Study course codes (e.g., AS.210.111/112/211/212/311/312 language sequence and AS.190.304) are illustrative examples/recommendations, not fixed major requirements, so they are not recorded as required slots."
+  ]
+}

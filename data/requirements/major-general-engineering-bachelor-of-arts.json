@@ -1,0 +1,603 @@
+{
+  "schema_version": 2,
+  "program": "General Engineering, Bachelor of Arts",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 120,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "University Requirements",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must meet the University requirements (described in the 'Requirements for a Bachelor's Degree' section of the catalogue). No specific course list is enumerated on this program page."
+    },
+    {
+      "name": "WSE School Requirements: First-Year Seminar or Design Cornerstone Requirement",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "One FYS or Design Cornerstone course", "credits": 2 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Course is 2-3 credits (credits: 2 recorded, range 2-3)",
+        "Must be completed with a grade of Satisfactory (S)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "All WSE primary majors must complete a First-Year Seminar (FYS) or a Design Cornerstone course with a grade of Satisfactory. Requirement is waived for students who transfer into the university after the first year, but they must still complete the minimum required credits to graduate. Total Credits 2-3."
+    },
+    {
+      "name": "FA1 Writing and Communication - Part 1: Foundational Course in Writing",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required (Foundational Abilities requirement)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete one from the listed courses."
+    },
+    {
+      "name": "FA1 Writing and Communication - Part 2: Writing ePortfolio Assignment",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA1.1eP",
+      "sub_constraints": [
+        "Must be assessed as at least 'Proficient' in one or more writing ePortfolio assignments"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Courses that include at least one eligible writing ePortfolio assignment are identified in SIS by the 'EN Foundational Ability tag FA1.1eP'."
+    },
+    {
+      "name": "FA1 Writing and Communication - Part 3: Foundational Course in Oral Communication",
+      "rule": "all",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.661.250", "title": "Oral Presentations", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required (Foundational Abilities requirement)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The single course listed satisfies the oral communication course requirement."
+    },
+    {
+      "name": "FA1 Writing and Communication - Part 4: Oral Communication ePortfolio Assignment",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA1.2eP",
+      "sub_constraints": [
+        "Must be assessed as at least 'Proficient' in one or more oral communication ePortfolio assignments"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Courses identified in SIS by the 'EN Foundational Ability tag FA1.2eP'."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning - Part 1: Calculus I",
+      "rule": "all",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required to apply for FA2; otherwise grade of D or higher required"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Calculus I applies to both the FA2 requirement and the General Engineering Mathematics requirement. Alternative course credits not printed on the catalogue line."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning - Part 2: Calculus II",
+      "rule": "all",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required to apply for FA2; otherwise grade of D or higher required"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Calculus II applies to both the FA2 requirement and the General Engineering Mathematics requirement. Alternative course credits not printed on the catalogue line."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning - Part 3: Probability and Statistics",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.553.420", "title": "Probability", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.553.421", "title": "Honors Probability", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "One Combined Course Option: complete one of EN.553.211 or EN.553.311 (4 credits)",
+        "Two Separate Courses Option: complete EN.553.420 Probability AND EN.553.430 Mathematical Statistics (8 credits total), OR complete EN.553.421 Honors Probability AND EN.553.431 Honors Mathematical Statistics (8 credits total)",
+        "Grade of C- or higher required to apply for FA2; otherwise grade of D or higher required"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students may choose either one combined course or two separate courses. The paired 'Two Separate Courses' options (EN.553.420+EN.553.430 or EN.553.421+EN.553.431) are each 8 credits and require both courses; only the first course of each pair is listed as the slot primary, with the required companion recorded in sub_constraints. This Probability and Statistics course(s) applies to both the FA2 requirement and the General Engineering Mathematics requirement."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning - Part 4: Computing and Data Science",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "The computing course applies to both the FA2 requirement and the General Engineering Computer Language requirement (same slot as the Core Computer Language group)."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning - Part 5: Natural Science and Laboratory",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.020.151", "title": "General Biology I and General Biology Laboratory I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.020.152", "title": "General Biology II and General Biology Lab II", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I and Introductory Chemistry Laboratory I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.102", "title": "Introductory Chemistry II and Introductory Chemistry Laboratory II", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I and General Physics Laboratory I", "credits": 5 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II and General Physics Laboratory II", "credits": 5 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL) and General Physics Laboratory I", "credits": 5 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL) and General Physics Laboratory II", "credits": 5 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Each option is a lecture + associated laboratory pairing (both courses required); slot primary lists the lecture code and combined credits, companion lab codes: AS.020.151&AS.020.153; AS.020.152&AS.020.154; AS.030.101&AS.030.105; AS.030.102&AS.030.106; AS.171.101&AS.173.111; AS.171.102&AS.173.112; AS.171.107&AS.173.111; AS.171.108&AS.173.112",
+        "Grade of C- or higher required to apply for FA2; otherwise grade of D or higher required"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The natural science course with its associated laboratory satisfies both the FA2 requirement and the General Engineering Basic Sciences requirement. Additional natural science lectures and labs are required for the major (see Basic Sciences group)."
+    },
+    {
+      "name": "FA3 Creative Expression",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Course tagged FA3", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": "FA3",
+      "sub_constraints": [
+        "At least 3 credits must be earned through a course tagged FA3",
+        "A minimum of 12 credits total across FA3 (Creative Expression) and FA4 (Engagement with Society) is required",
+        "At least one 3-credit 300-level course in an FA3 or FA4 area must be completed as part of the 12 credits",
+        "Six additional credits from any combination of FA3 or FA4 courses are required to reach the 12-credit FA3+FA4 total"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Courses with the FA3 tag identified in SIS by 'EN Foundational Ability tag FA3'."
+    },
+    {
+      "name": "FA4 Engagement with Society",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Course tagged FA4", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": "FA4",
+      "sub_constraints": [
+        "At least 3 credits must be earned through a course tagged FA4",
+        "A minimum of 12 credits total across FA3 (Creative Expression) and FA4 (Engagement with Society) is required",
+        "At least one 3-credit 300-level course in an FA3 or FA4 area must be completed as part of the 12 credits",
+        "Six additional credits from any combination of FA3 or FA4 courses are required to reach the 12-credit FA3+FA4 total"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Courses with the FA4 tag identified in SIS by 'EN Foundational Ability tag FA4'."
+    },
+    {
+      "name": "FA5 Ethical Reflection - Part 1: Foundational Course in Ethical Reflection",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "FA5",
+      "sub_constraints": [
+        "Complete one foundational course in ethical reflection"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Courses identified in SIS by 'EN Foundational Ability tag FA5'. No fixed course list; tag-defined pool."
+    },
+    {
+      "name": "FA5 Ethical Reflection - Part 2: Ethical Reflection ePortfolio Assignment",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA5eP",
+      "sub_constraints": [
+        "Must be assessed as at least 'Proficient' in one or more ethical reflection ePortfolio assignments"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Courses identified in SIS by 'EN Foundational Ability tag FA5eP'."
+    },
+    {
+      "name": "FA6 Conceiving of and Realizing Projects",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA6eP",
+      "sub_constraints": [
+        "Must be assessed as at least 'Proficient' in two or more conceiving-of-and-realizing-projects ePortfolio assignments"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Courses identified in SIS by 'EN Foundational Ability tag FA6eP'."
+    },
+    {
+      "name": "Major Requirements: Mathematics",
+      "rule": "all",
+      "n": 5,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering) (FA2 Requirement)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering) (FA2 Requirement)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+            { "code": "EN.553.420", "title": "Probability (paired with EN.553.430 Mathematical Statistics, 8 credits)", "credits": 4 },
+            { "code": "EN.553.421", "title": "Honors Probability (paired with EN.553.431 Honors Mathematical Statistics, 8 credits)", "credits": 4 }
+          ]
+        },
+        {
+          "primary": { "code": null, "title": "One course from Math (AS.110.xxx) or Applied Math & Statistics (EN.553.xxx) department at any level", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One course from Math (AS.110.xxx) or Applied Math & Statistics (EN.553.xxx) department at 200-level or higher", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of five courses (at least 3 credits each) in mathematics is required",
+        "One Probability and Statistics Course row is worth 4-8 credits depending on the option chosen",
+        "If a math course (e.g. Calculus I and/or Calculus II) is waived, waived credits must be made up with additional advisor-approved mathematics courses",
+        "A transfer mathematics course without a direct equivalency to a JHU course may be used to satisfy the requirement without an exception",
+        "Grade of C- or higher required to apply for FA2; otherwise grade of D or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Calculus I, Calculus II, and the Probability & Statistics course(s) also count toward FA2. Probability & Statistics 'Two Separate Courses' pairs (EN.553.420+EN.553.430 or EN.553.421+EN.553.431) each require both courses for 8 credits."
+    },
+    {
+      "name": "Major Requirements: Basic Sciences",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.103", "title": "General Physics I for Biological Science Majors", "credits": 4 },
+            { "code": "AS.171.105", "title": "Classical Mechanics I", "credits": 4 },
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": 4 },
+            { "code": "EN.530.123", "title": "Introduction to Mechanics I", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.020.151", "title": "General Biology I", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.020.153", "title": "General Biology Laboratory I", "credits": 1 },
+          "alternatives": [
+            { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 },
+            { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 }
+          ]
+        },
+        {
+          "primary": { "code": null, "title": "Two additional natural science lectures with N area designation", "credits": 6 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One additional laboratory with N area designation", "credits": 1 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A total of four lecture courses and two laboratory courses in basic sciences are required",
+        "Complete one physics lecture (from AS.171.101 / AS.171.103 / AS.171.105 / AS.171.107 / EN.530.123)",
+        "Complete one natural science lecture (from AS.020.151 / AS.030.101)",
+        "Complete one laboratory (from AS.020.153 / AS.030.105 / AS.173.111)",
+        "Course waivers will not fulfill lab requirements",
+        "If a student takes AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab, it can satisfy one of the additional lectures AND one additional required lab course",
+        "A transfer science course without a direct equivalency to a JHU course may be used to satisfy the requirement without an exception",
+        "Grade of C- or higher required to apply for FA2; otherwise grade of D or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "One physics or natural science lecture and its associated laboratory apply to both the FA2 requirement and the General Engineering Basic Sciences requirement. The 'N area designation' rows are pools defined by the KSAS Natural Sciences (N) distribution area rather than fixed course codes."
+    },
+    {
+      "name": "Major Requirements: International Dimensions of Engineering",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Option One: Study abroad for a semester (fall or spring) in any foreign country (except Canada); transfer a minimum of 12 Study Abroad credits to JHU", "credits": 12 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "Option Two: Two semesters of a beginner/elementary foreign language plus one cultural course", "credits": 9 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "Option Three: One intermediate foreign language course plus two cultural courses", "credits": 9 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Complete one of the three options to demonstrate competence in addressing technical issues within the context of another society",
+        "Option One study abroad courses may satisfy other degree requirements (Mathematics, Natural Sciences, Fundamentals of Engineering Science, Free Electives)",
+        "Option Two: students may not use their native language to satisfy the language requirement",
+        "Option Three: students may use their native language to satisfy the language requirement",
+        "A cultural course covers the culture, economy, social structure, or politics of a country that uses the relevant foreign language"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "No specific course codes are listed; options are described narratively."
+    },
+    {
+      "name": "Core Requirements: Introduction to Engineering",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.101", "title": "What Is Engineering?", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.510.106", "title": "Foundations of Materials Science & Engineering", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.520.137", "title": "First Year ECE Design", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.107", "title": "MechE Undergraduate Seminar I and MechE Undergraduate Seminar II and Intro to MechE Design and CAD", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.540.101", "title": "Chemical Engineering Today", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.560.100", "title": "Civilization Engineered: Structures and Systems", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.108", "title": "Introduction to Environmental Engineering and Design", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "If EN.530.107 MechE Undergraduate Seminar I is taken, EN.530.108 MechE Undergraduate Seminar II and EN.530.111 Intro to MechE Design and CAD must also be completed to fulfill the requirement",
+        "Grade of D or higher required (Core Requirement)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The MechE option is a three-course sequence (EN.530.107 + EN.530.108 + EN.530.111) totaling 3 credits; only the first code is the slot primary, with the companions recorded in sub_constraints."
+    },
+    {
+      "name": "Core Requirements: Computer Language",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.112", "title": "Gateway Computing: JAVA (FA2 Requirement)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python (FA2 Requirement)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of D or higher required (Core Requirement)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Same course also satisfies the FA2 Computing and Data Science requirement."
+    },
+    {
+      "name": "Core Requirements: Fundamentals of Engineering",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [
+        {
+          "primary": { "code": "EN.520.230", "title": "Mastering Electronics and Mastering Electronics Laboratory (Circuits/Electronics Option; paired with EN.520.231)", "credits": 5 },
+          "alternatives": [
+            { "code": "EN.530.241", "title": "Electronics and Instrumentation and Electronics and Instrumentation Laboratory (paired with EN.530.243)", "credits": 4 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.560.201", "title": "Statics & Mechanics of Materials (Statics Option)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.510.311", "title": "Structure Of Materials (Materials Science Option)", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.530.352", "title": "Materials Selection", "credits": 4 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.510.312", "title": "Thermodynamics/Materials (Thermodynamics Option)", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.530.231", "title": "Mechanical Engineering Thermodynamics", "credits": 3 },
+            { "code": "EN.540.203", "title": "Engineering Thermodynamics", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Complete three of the four options (Circuits/Electronics, Statics, Materials Science, Thermodynamics)",
+        "Circuits/Electronics Option requires both parts of the chosen pair: either EN.520.230 Mastering Electronics AND EN.520.231 Mastering Electronics Laboratory (5 credits), OR EN.530.241 Electronics and Instrumentation AND EN.530.243 Electronics and Instrumentation Laboratory (4 credits)",
+        "Grade of D or higher required (Core Requirement)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The four slots correspond to the four options; choose any three. Within-option choices are recorded as slot alternatives; the Circuits/Electronics option's companion lab courses (EN.520.231 / EN.530.243) are noted in sub_constraints."
+    },
+    {
+      "name": "Core Requirements: Engineering Focus Area",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Three courses that are related thematically or departmentally at any level", "credits": 9 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "Three courses from the chosen theme or department that are at 300-level or higher", "credits": 9 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Six courses of at least three credits each (a minimum of 18 credits) are required",
+        "Courses must be centralized thematically or departmentally to an engineering discipline",
+        "A 600-level version of a 400-level course may be substituted to satisfy the requirement without an exception",
+        "Grade of D or higher required (Core Requirement)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students develop their focus areas in consultation with their academic advisor. No fixed course list."
+    },
+    {
+      "name": "Free Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Elective courses as needed to reach the 120 credits required for the degree", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grades of D or higher are required; Satisfactory (S) grades will be accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Number of free-elective credits is variable, taken as needed to reach the 120-credit total."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "The B.A. in General Engineering requires 120 credits. Grades of C- or higher are required to fulfill the Foundational Abilities (FA) requirements; otherwise a maximum of 12 credits with grades of D may be applied toward degree completion. For FA requirements, no Satisfactory/Unsatisfactory (S/U) grades are accepted except where a course is offered on an S/U basis only (e.g., Bootcamp Computing courses). FA ePortfolio requirements require a minimum assessment of 'Proficient'. The First-Year Seminar or Design Cornerstone must be completed with a grade of Satisfactory (S). Mathematics and Basic Sciences: grade of C- or higher to apply for FA2, otherwise grade of D or higher; no S/U accepted. Core Requirements (Introduction to Engineering, Computer Language, Fundamentals of Engineering Science, Engineering Focus Area): grade of D or higher required. Free Electives: grade of D or higher; S accepted. No Departmental Honors are granted.",
+  "double_count_policy": "Students completing the B.A. degree in General Engineering are not permitted to double-count courses in a WSE combined bachelor's/master's program. Separately, several FA2 (Scientific and Quantitative Reasoning) courses are intentionally applied to more than one requirement: Calculus I and II and the Probability & Statistics course(s) count toward both FA2 and the Mathematics requirement; the computing course counts toward both FA2 and the Computer Language requirement; and one natural science lecture with its associated laboratory counts toward both FA2 and the Basic Sciences requirement.",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/general-engineering/general-engineering-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Paired lecture+lab and two-course options could not be expressed as two separate codes in the single-code slot model. Convention used: slot primary = the first/lecture course code with the combined credit value, and companion course codes recorded in sub_constraints (affects FA2.5 Natural Science + Lab, Mathematics Probability & Statistics pairs EN.553.420+EN.553.430 / EN.553.421+EN.553.431, Introduction to Engineering MechE sequence EN.530.107+EN.530.108+EN.530.111, and Fundamentals of Engineering Circuits/Electronics pairs EN.520.230+EN.520.231 / EN.530.241+EN.530.243).",
+    "For Calculus I/II, the 'or' alternative courses (AS.110.106 / AS.110.107) have no credit value printed on the catalogue's alternative line, so alternative credits are set to null (both are 4-credit courses at JHU but this was not stated on the page and was not invented).",
+    "The Mathematics group's Probability & Statistics row is stated as 4-8 credits; the group also lists two additional AS.110.xxx/EN.553.xxx courses with no fixed code (department/level-defined pools). Group 'n' set to 5 (minimum five courses) even though rule is 'all'.",
+    "Basic Sciences 'Two additional natural science lectures with N area designation' and 'One additional laboratory with N area designation' are pools defined by the KSAS Natural Sciences (N) distribution area, not by a Schedule-of-Classes POS tag, so pool_tag is null and the constraint is captured in the slot title/sub_constraints.",
+    "FA-tag groups (FA1.1eP, FA1.2eP, FA3, FA4, FA5, FA5eP, FA6eP) are defined by SIS 'EN Foundational Ability' tags with no enumerated course list; captured via pool_tag where a tag string is given.",
+    "FA3 and FA4 share a combined 12-credit minimum with a required 300-level 3-credit course in FA3 or FA4; this cross-group constraint is duplicated in each group's sub_constraints/notes.",
+    "University Requirements and WSE 'Requirements for a Bachelor's Degree' are referenced but detailed on other catalogue pages, not enumerated here.",
+    "Total degree credits are a fixed 120 (total_credits_max left null); the First-Year Seminar/Design Cornerstone row is a 2-3 credit range (credits recorded as 2).",
+    "Catalogue footer download boilerplate reads '2025-2026 JHU Academic Catalogue', but the program page header states '2026-27 Edition' and applies to students entering Fall 2026; catalog_year set to 2026-27 accordingly."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "program": "Direct Matriculation: International Studies B.A./M.A. Program with the Paul H. Nitze School of Advanced International Studies (SAIS)",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "Required courses at Homewood",
+      "rule": "all",
+      "n": 3,
+      "courses": [
+        { "code": null, "title": "Macroeconomics", "credits": null },
+        { "code": null, "title": "Microeconomics", "credits": null },
+        { "code": null, "title": "a statistics course", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue text: 'Students admitted to SAIS through the BA/MA DMP are required to complete the following courses at Homewood: Macroeconomics, Microeconomics, and a statistics course.' No course codes or credit values are given on the catalogue page."
+    },
+    {
+      "name": "Progress toward the B.A./M.A. Degree",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "3+2 model: students complete most of the undergraduate degree requirements at Homewood in years one through three and the MAIR at SAIS in years four and five. Students may spend both SAIS years at the Johns Hopkins Bloomberg Center in Washington, DC, or attend one of SAIS' international campuses for the first year (SAIS Europe in Bologna, Italy or the Hopkins-Nanjing Center in Nanjing, China) followed by two to three semesters at the DC campus. The BA is awarded after completion of the fourth year of study and the MAIR after the fifth year. Study abroad during the Homewood years is considered on a case-by-case basis in consultation with the International Studies Program Director before applying to the Global Education Office."
+    }
+  ],
+  "gpa_rules": "Students must maintain a minimum undergraduate cumulative GPA of 3.5 to remain in the program.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/international-studies/ba-ma-sais/",
+  "retrieved": "undefined",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue page (2026-27 edition) is a program-description entry, not a course-table page: it lists no course codes, no per-course credits, and no total credit count for the program. The three required Homewood courses are named only as 'Macroeconomics, Microeconomics, and a statistics course'.",
+    "Admission notes from the page: students must indicate the SAIS BA/MA DMP on their admissions application and complete the Direct Matriculation: International Studies supplemental form by the application deadline; acceptance occurs upon admission to the University. In years with capacity, JHU may offer admission to qualified first-semester sophomore International Studies or Political Science majors.",
+    "The underlying undergraduate major requirements (International Studies B.A.) are published on a separate catalogue page and are not enumerated on this Direct Matriculation page; this page only says students 'complete most of the undergraduate degree requirements at Homewood in years one through three'.",
+    "Content was extracted from the CourseLeaf-generated PDF of the same catalogue page because the HTML fetch returned only navigation; the PDF contained the complete page text (single page, no separate Requirements tab content).",
+    "The 'degree' field is set to BA per the program (BA awarded after year four); the program also confers an MAIR at SAIS after year five, which the schema cannot represent."
+  ]
+}

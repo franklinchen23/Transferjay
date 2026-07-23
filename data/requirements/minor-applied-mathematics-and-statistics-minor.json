@@ -1,0 +1,178 @@
+{
+  "program": "Applied Mathematics and Statistics, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": 14,
+  "requirement_groups": [
+    {
+      "name": "Minor Prerequisites",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        {
+          "code": "AS.110.106 & AS.110.107",
+          "title": "Calculus I (Biology and Social Sciences) and Calculus II (For Biological and Social Science)",
+          "credits": 8
+        },
+        {
+          "code": "AS.110.108 & AS.110.109",
+          "title": "Calculus I (Physical Sciences & Engineering) and Calculus II (For Physical Sciences and Engineering)",
+          "credits": 8
+        },
+        {
+          "code": "AS.110.113",
+          "title": "Honors Single Variable Calculus",
+          "credits": 4
+        }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete one of the following (a two-course sequence or the single honors course) to fulfill the Calculus I and II requirement. Total Credits: 4-8. Grades of C- or higher are required. No Satisfactory/Unsatisfactory (S/U) grade will be accepted. Prerequisite credits are in addition to the 14-credit minimum for the minor itself."
+    },
+    {
+      "name": "Linear Algebra and Differential Equations",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        {
+          "code": "EN.553.291",
+          "title": "Linear Algebra and Differential Equations",
+          "credits": 4
+        },
+        {
+          "code": "EN.553.295 & AS.110.302",
+          "title": "Linear Algebra for Data Science and Differential Equations and Applications",
+          "credits": 8
+        },
+        {
+          "code": "AS.110.201 & AS.110.302",
+          "title": "Linear Algebra and Differential Equations and Applications",
+          "credits": 8
+        },
+        {
+          "code": "AS.110.212 & AS.110.302",
+          "title": "Honors Linear Algebra and Differential Equations and Applications",
+          "credits": 8
+        }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete one from the following (a single course or a two-course sequence). Total Credits: 4-8. General minor rules: courses must be either 3 or 4 credits; a 600-level version of a 400-level course and an honors-level version of a standard-level course may be substituted to satisfy any requirement (no exception form required); grades of C- or higher required; no S/U grades accepted."
+    },
+    {
+      "name": "Probability and Statistics",
+      "rule": "choose_n_courses",
+      "n": null,
+      "courses": [
+        {
+          "code": "EN.553.211",
+          "title": "Probability and Statistics for the Life Sciences",
+          "credits": 4
+        },
+        {
+          "code": "EN.553.311",
+          "title": "Intermediate Probability and Statistics",
+          "credits": 4
+        },
+        {
+          "code": "EN.553.420",
+          "title": "Probability",
+          "credits": 4
+        },
+        {
+          "code": "EN.553.421",
+          "title": "Honors Probability",
+          "credits": null
+        },
+        {
+          "code": "EN.553.430",
+          "title": "Mathematical Statistics",
+          "credits": 4
+        },
+        {
+          "code": "EN.553.431",
+          "title": "Honors Mathematical Statistics",
+          "credits": null
+        }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Choose either the One-Course Option or the Two-Course Option. One-Course Option (complete one course): EN.553.211 or EN.553.311. Two-Course Option (complete one Probability course and one Statistics course): EN.553.420 Probability (or EN.553.421 Honors Probability) AND EN.553.430 Mathematical Statistics (or EN.553.431 Honors Mathematical Statistics). Total Credits: 4-8."
+    },
+    {
+      "name": "Scientific Computing Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        {
+          "code": "AS.110.445",
+          "title": "Mathematical and Computational Foundations of Data Science",
+          "credits": 3
+        },
+        {
+          "code": "EN.553.385",
+          "title": "Introduction to Computational Mathematics",
+          "credits": 4
+        },
+        {
+          "code": "EN.553.400",
+          "title": "Mathematical Modeling and Consulting",
+          "credits": 4
+        },
+        {
+          "code": "EN.553.436",
+          "title": "Introduction to Data Science",
+          "credits": 3
+        },
+        {
+          "code": "EN.553.463",
+          "title": "Network Models in Operations Research",
+          "credits": 4
+        },
+        {
+          "code": "EN.553.480",
+          "title": "Numerical Linear Algebra",
+          "credits": 4
+        },
+        {
+          "code": "EN.553.481",
+          "title": "Numerical Analysis",
+          "credits": 4
+        },
+        {
+          "code": "EN.553.488",
+          "title": "Computing for Applied Mathematics",
+          "credits": 3
+        },
+        {
+          "code": "EN.553.493",
+          "title": "Mathematical Image Analysis",
+          "credits": 4
+        }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete one from the following. Total Credits: 3-4."
+    },
+    {
+      "name": "Additional Course in Applied Mathematics and Statistics",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "One upper-level AMS course (EN.553.3xx or higher), 3-4 credits. Total Credits: 3-4. Footnote: One upper-level AMS course must be 3-4 credits, and Customized Academic Learning cannot be used to satisfy this requirement. No specific course list is given for this group."
+    }
+  ],
+  "gpa_rules": "Grades of C- or higher are required for all minor prerequisite and minor requirement courses. No Satisfactory/Unsatisfactory (S/U) grade will be accepted.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/applied-mathematics-statistics/applied-mathematics-statistics-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalogue page states: 'The information below describes the academic requirements for students entering JHU as degree-seeking students in Fall 2026. Students who entered JHU as degree-seeking students prior to Fall 2026 should view the appropriate archived catalogue.' (2025-2026 JHU Academic Catalogue edition.)",
+    "The catalogue lists no credit value on the 'or' lines for EN.553.421 Honors Probability and EN.553.431 Honors Mathematical Statistics (credits shown only on the primary courses EN.553.420 and EN.553.430, each 4 credits); credits left null rather than inferred.",
+    "Two-course sequences (e.g., 'AS.110.106 & AS.110.107') are transcribed as a single combined entry with the combined 8-credit total, exactly as the catalogue's course list presents them.",
+    "Probability and Statistics group is a compound choice (One-Course Option vs. Two-Course Option), which does not map cleanly to a single choose_n rule; n set to null with the full rule spelled out in notes.",
+    "total_credits_required = 14 refers to the stated 'minimum of 14 credits' for the minor requirements; Calculus prerequisites (4-8 credits) are listed separately under Minor Prerequisites and are not part of the 14-credit minimum as worded.",
+    "No double-counting policy and no transfer-credit policy specific to this minor are stated anywhere on the page; both left null.",
+    "General minor rule stated on page: 'Courses must be either 3 or 4 credits. A 600-level version of a 400-level course and an honors-level version of a standard-level course may be substituted to satisfy any requirement. An exception form is not required in these instances.'",
+    "Output directory 'undefined' in the requested file path appears to be an unset variable in the calling workflow; file written to D:/Transfer tool/undefined/minor-applied-mathematics-and-statistics-minor.json as instructed."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "program": "Physics, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "Physics Minor Requirements",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "To earn a minor in Physics, a student must complete four (4) courses (at least 3 credits each) at the 200-level or above. The catalogue does not enumerate a list of eligible courses."
+    },
+    {
+      "name": "Contemporary Physics Seminar",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        {
+          "code": "AS.172.203",
+          "title": "Contemporary Physics Seminar",
+          "credits": null
+        }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Required in addition to the four 200-level-or-above courses."
+    }
+  ],
+  "gpa_rules": "A grade of \"C-\" or better must be earned in required courses, which may not be taken S/U.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/physics-astronomy/physics-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue page does not enumerate specific eligible courses for the four 200-level-or-above courses; only the rule is stated.",
+    "Credit value for AS.172.203 Contemporary Physics Seminar is not stated on the requirements page (set to null).",
+    "Total credits required for the minor is not stated (courses must be at least 3 credits each, so a minimum of roughly 12 credits plus the seminar is implied but not explicit).",
+    "The requirements text does not explicitly restrict the four courses to the Physics department (AS.171/AS.172), though context implies physics courses."
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "schema_version": 2,
+  "program": "Computer Engineering, Bachelor of Science",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 126,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "First-Year Seminar or Design Cornerstone Requirement",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "One First-Year Seminar (FYS) or Design Cornerstone course", "credits": 2 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Must be completed with a grade of Satisfactory (S)",
+        "Credit value is 2-3 credits",
+        "Requirement is waived for students who transfer into the university after the first year, but such students must still complete the minimum number of required credits to graduate"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "WSE school requirement for all WSE primary majors. Catalogue lists total credits for this group as 2-3."
+    },
+    {
+      "name": "FA1 Writing and Communication",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.661.250", "title": "Oral Presentations", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Part 2: must be assessed as at least proficient in one or more writing ePortfolio assignments (courses identified in SIS by EN Foundational Ability tag FA1.1eP)",
+        "Part 4: must be assessed as at least proficient in one or more oral communication ePortfolio assignments (courses identified in SIS by EN Foundational Ability tag FA1.2eP)",
+        "Foundational Abilities require grades of C- or higher; no S/U grades accepted except courses offered only S/U",
+        "ePortfolio assignments in an engineering discipline require a minimum assessment of 'Proficient'"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Four-part requirement: (1) one foundational writing course, (2) writing ePortfolio assignment, (3) one foundational oral communication course, (4) oral communication ePortfolio assignment. EN.520.499 Capstone Design Project II carries FA1.1eP and FA1.2eP."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python (preferred)", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.171.101 & AS.173.111", "title": "General Physics: Physical Science Major I and General Physics Laboratory I", "credits": 5 },
+          "alternatives": [
+            { "code": "AS.171.102 & AS.173.112", "title": "General Physics: Physical Science Major II and General Physics Laboratory II", "credits": 5 },
+            { "code": "AS.171.107 & AS.173.111", "title": "General Physics for Physical Sciences Majors (AL) and General Physics Laboratory I", "credits": 5 },
+            { "code": "AS.171.108 & AS.173.112", "title": "General Physics for Physical Science Majors (AL) and General Physics Laboratory II", "credits": 5 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Calculus I, Calculus II, and the Probability and Statistics course apply to both the FA2 requirement and the CE Mathematics requirement",
+        "The computing course applies to both the FA2 requirement and the CE CS Courses requirement",
+        "One natural science lecture and its associated laboratory apply to both the FA2 requirement and the CE Basic Sciences requirement; additional natural science lectures and labs are required for the major",
+        "If EN.500.112 Gateway Computing: JAVA is taken, then EN.500.133 Bootcamp: Python is highly recommended"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Five parts: Calculus I, Calculus II, Probability and Statistics, Computing and Data Science, Natural Science and Laboratory. The ECE department specified these courses to satisfy FA2."
+    },
+    {
+      "name": "FA3 Creative Expression",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA3",
+      "sub_constraints": [
+        "At least three credits must be earned through a course tagged FA3 (identified in SIS by EN Foundational Ability tag FA3)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of a combined minimum of 12 credits across FA3 and FA4 coursework."
+    },
+    {
+      "name": "FA4 Engagement with Society",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA4",
+      "sub_constraints": [
+        "At least three credits must be earned through a course tagged FA4 (identified in SIS by EN Foundational Ability tag FA4)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of a combined minimum of 12 credits across FA3 and FA4 coursework."
+    },
+    {
+      "name": "FA3/FA4 Additional Credits",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Six additional credits from any combination of FA3 or FA4 tagged courses, for a total of 12 credits in FA3 and FA4"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue states: 'In addition to the required FA3 and FA4 courses, students must complete six additional credits from any combination of FA3 or FA4 courses, for a total of 12 credits in FA3 and FA4.'"
+    },
+    {
+      "name": "FA5 Ethical Reflection",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.660.412", "title": "Cases in Workplace Ethics", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.660.455", "title": "Reimagining The City to Resist Climate Change", "credits": 3 },
+            { "code": "EN.660.463", "title": "Engineering Management & Leadership", "credits": 3 },
+            { "code": "EN.661.315", "title": "Culture of the Engineering Profession", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Part 2: must be assessed as at least proficient in one or more ethical reflection ePortfolio assignments (courses identified in SIS by EN Foundational Ability tag FA5eP)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Two-part requirement: (1) one foundational course in ethical reflection from the list, (2) ethical reflection ePortfolio assignment. EN.520.498 Capstone Design Project I carries FA5eP."
+    },
+    {
+      "name": "FA6 Conceiving of and Realizing Projects",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA6eP",
+      "sub_constraints": [
+        "Must be assessed as at least proficient in two or more conceiving of and realizing projects ePortfolio assignments (courses identified in SIS by EN Foundational Ability tag FA6eP)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Within the CE major, EN.520.142 Digital Systems Fundamentals carries FA6eP (project 1) and EN.520.498/EN.520.499 Capstone Design Project I/II carry FA6eP (project 2)."
+    },
+    {
+      "name": "Mathematics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.201", "title": "Linear Algebra", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": null },
+            { "code": "EN.553.295", "title": "Linear Algebra for Data Science", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.171", "title": "Discrete Mathematics", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.601.230", "title": "Mathematical Foundations for Computer Science", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.420", "title": "Probability", "credits": null },
+            { "code": "EN.553.421", "title": "Honors Probability", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 24 credits in mathematics is required",
+        "Grades of C- or higher are required; no Satisfactory/Unsatisfactory (S/U) grades accepted",
+        "Students who receive a waiver for Calculus I and/or II, or transfer in courses with fewer credits than the corresponding JHU courses, must complete additional mathematics coursework to meet the 24-credit requirement",
+        "EN.601.230 Mathematical Foundations for Computer Science can be used to fulfill the Mathematics or ECE/CS Elective Courses requirement, but not both"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "AS.110.108 Calculus I, AS.110.109 Calculus II, and EN.553.311 Intermediate Probability and Statistics also satisfy the FA2 requirement. Table total: 24 credits."
+    },
+    {
+      "name": "Basic Sciences",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "Basic Science Elective with N, EN, or QN area designation(s)", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 16 credits in basic sciences is required",
+        "Grades of C- or higher are required; no Satisfactory/Unsatisfactory (S/U) grades accepted",
+        "Students who receive exam credits for Physics I and Physics II and are waived from the corresponding labs, or who transfer science courses with fewer credits than the equivalent JHU courses, must complete additional coursework with a Natural Sciences (N) area designation to fulfill the credit requirement",
+        "A transfer chemistry course without a direct equivalency to AS.030.101 Introductory Chemistry I may be used to satisfy the requirement without an exception",
+        "For the Basic Science Elective: courses coded NS are not allowed; Introduction to Computing courses may not be used to fulfill the requirement"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "One physics lecture and its associated laboratory apply to both the FA2 requirement and the Computer Engineering Basic Sciences requirement. Table total: 16 credits."
+    },
+    {
+      "name": "ECE Core Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.520.137", "title": "First Year ECE Design", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.520.142", "title": "Digital Systems Fundamentals", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.520.214", "title": "Signals and Systems", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.520.230", "title": "Mastering Electronics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.520.231", "title": "Mastering Electronics Laboratory", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.520.498", "title": "Capstone Design Project I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.520.499", "title": "Capstone Design Project II", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grades of C- or higher are required; no Satisfactory/Unsatisfactory (S/U) grades accepted",
+        "Students must obtain a 2.0 GPA in the 42 required ECE credits, which include ECE Core Courses, CS Courses, Advanced Labs, and ECE/CS Electives"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Table total: 22 credits. EN.520.142 carries FA6eP (project 1); EN.520.498 carries FA5eP and FA6eP (project 2); EN.520.499 carries FA1.1eP, FA1.2eP, and FA6eP (project 2). Catalogue titles the capstones as 'Capstone Design Project l' and 'Capstone Design Project ll'."
+    },
+    {
+      "name": "CS Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.226", "title": "Data Structures", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "Additional CS course(s) to reach the 15 CS credit requirement", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A total of 15 CS credits is required",
+        "Computer Engineering students should register for the ECE section of EN.500.113 Gateway Computing: Python; if EN.500.112 Gateway Computing: JAVA is taken, then EN.500.133 Bootcamp: Python is highly recommended",
+        "If a student takes EN.601.229 Computer System Fundamentals for the Intermediate Computing requirement, it will count towards the 15 CS credit requirement",
+        "Bootcamp (EN.500.13x) courses will be counted as CS credits; these courses are only offered on an S/U basis, however one Bootcamp course may be applied toward core requirements",
+        "If a student transferring into the CE major has already taken EN.500.112 Gateway Computing: JAVA, they are strongly encouraged to take EN.500.133 Bootcamp: Python",
+        "Grades of C- or higher are required (core requirement); no S/U grades accepted except Bootcamp exception above"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Table total: 15 credits. The Gateway Computing course also satisfies the FA2 requirement."
+    },
+    {
+      "name": "Intermediate Computing",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.601.229", "title": "Computer System Fundamentals", "credits": null },
+          "alternatives": [
+            { "code": "EN.520.225", "title": "Advanced Digital Systems", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "EN.601.229 Computer System Fundamentals counts towards the 15 CS credit requirement; EN.520.225 Advanced Digital Systems counts towards the ECE credit requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue table lists no credit values for these two courses."
+    },
+    {
+      "name": "Advanced Labs",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        { "primary": { "code": "EN.520.363", "title": "ECE Ideation and Design Lab", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.412", "title": "Machine Learning for Signal Processing", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.424", "title": "FPGA Synthesis Lab", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.427", "title": "Design of Advanced Instruments and Systems", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.433", "title": "Medical Image Analysis", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.440", "title": "Machine Intelligence on Embedded Systems", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.450", "title": "Advanced Micro-Processor Lab", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.454", "title": "Control Systems Design", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.463", "title": "ECE Ideation and Design Lab", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.468", "title": "Electronics Design Lab", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.483", "title": "Bio-Photonics Laboratory", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.487", "title": "Clinical Diagnostic Devices and Methods", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.491", "title": "CAD Design of Digital VLSI Systems I (Seniors)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.492", "title": "Mixed-Mode VLSI Systems", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.495", "title": "Microfabrication Laboratory", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.315", "title": "Databases", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.411", "title": "Computer Science Innovation & Entrepreneurship II", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.415", "title": "Databases", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.421", "title": "Object Oriented Software Engineering", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.443", "title": "Security & Privacy in Computing", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.447", "title": "Computational Genomics: Sequences", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.454", "title": "Introduction to Augmented Reality", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.456", "title": "Computer Integrated Surgery II", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.461", "title": "Computer Vision", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.466", "title": "Information Retrieval and Web Agents", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.468", "title": "Machine Translation", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.471", "title": "Natural Language Processing: Self-Supervised Models", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.482", "title": "Machine Learning: Deep Learning", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.484", "title": "Explainable AI Design & Human-AI Interaction", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.496", "title": "Computer Integrated Surgery II - Teams", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.510.433", "title": "Senior Design Research", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.510.434", "title": "Senior Design/Research II", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.530.403", "title": "MechE Senior Design Project I", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.530.404", "title": "MechE Senior Design Project II", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.530.420", "title": "Robot Sensors/Actuators", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.530.421", "title": "Mechatronics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.530.474", "title": "Effective and Economic Design for Biomedical Instrumentation", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.540.418", "title": "Projects in the Design of a Chemical Car", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "EN.540.419", "title": "Projects in the Design of a Chemical Car", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "EN.540.421", "title": "Project in Design: Pharmacodynamics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.540.432", "title": "Project in Design: Pharmacokinetics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.311", "title": "Design Team Health-Tech Project I", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.312", "title": "Design Team Health-Tech Project II", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.411", "title": "Design Team Health-Tech Project I", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.412", "title": "Design Team Health-Tech Project II", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.437", "title": "Biomedical Data Design", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.438", "title": "Biomedical Data Design II", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.471", "title": "Principles of Design of BME Instrumentation", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.472", "title": "Advanced Projects in Biomedical Instrumentation", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.480", "title": "Precision Care Medicine I", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.481", "title": "Precision Care Medicine II", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.493", "title": "Imaging Instrumentation", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.494", "title": "Build an Imager", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of six credits is required",
+        "Advanced Lab courses must be selected from the ECE & CS Advanced Labs list (EN.520.363 through EN.601.496 above) or the Other Engineering Advanced Labs list (EN.510.433 through EN.580.494 above)",
+        "Courses from the Other Engineering Advanced Lab list may also count toward the Other Engineering Courses requirement",
+        "Newly-created and newly-approved courses for the ECE & CS Advanced Labs or Other Engineering Advanced Labs may be applied to satisfy this requirement in prior catalogue years",
+        "Grades of C- or higher are required; counts within the 42 required ECE credits subject to the 2.0 GPA rule"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue presents this as one 6-credit requirement drawing from two lists: 'ECE & CS Advanced Labs' (first 30 slots) and 'Other Engineering Advanced Labs' (last 24 slots). EN.520.363 and EN.520.463 both appear with the title 'ECE Ideation and Design Lab'; EN.601.315 and EN.601.415 both appear with the title 'Databases', exactly as printed in the catalogue."
+    },
+    {
+      "name": "ECE/CS Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Additional ECE or CS Courses to reach the 42 ECE credit requirement", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "The total number of required credits may vary depending on whether courses from the Other Engineering Advanced Lab list are also applied to the Other Engineering Courses requirement",
+        "A maximum of six credits of Customized Academic Learning (CAL) may be applied toward either the ECE/CS Electives requirement or the Other Engineering Courses requirement",
+        "CAL coursework from Electrical Engineering (EN.520) or Computer Science (EN.601) may only be applied toward the ECE/CS Electives requirement",
+        "Grades of C- or higher are required; counts within the 42 required ECE credits subject to the 2.0 GPA rule"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Fills out the 42 required ECE credits (ECE Core Courses + CS Courses + Advanced Labs + ECE/CS Electives)."
+    },
+    {
+      "name": "Other Engineering Courses",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Engineering Courses outside of AMS, CLE, CS, ECE, or Gen Eng", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of six credits of Other Engineering Courses is required",
+        "Eligible courses must carry an E area designation and may be from the Krieger School of Arts & Sciences (AS.xxx) or from outside the following Whiting School of Engineering departments/centers: Applied Mathematics & Statistics (EN.553), Center for Leadership Education (EN.66x), Computer Science (EN.601), Electrical & Computer Engineering (EN.520), and General Engineering (EN.500)",
+        "Other Engineering Advanced Lab courses can fulfil both the Advanced Lab and the Other Engineering Courses requirements",
+        "A maximum of six credits of Customized Academic Learning (CAL) may be applied toward either the ECE/CS Electives requirement or the Other Engineering Courses requirement",
+        "CAL coursework from engineering departments outside of AMS, CLE, ECE, CS, or General Engineering may only be applied toward the Other Engineering Courses requirement",
+        "Grades of C- or higher are required; no Satisfactory/Unsatisfactory (S/U) grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Table total: 6 credits."
+    },
+    {
+      "name": "Free Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Elective courses to reach 126 credits", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grades of D or higher are required; Satisfactory (S) grades will be accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Any CAL credits beyond the six-credit CAL cap (see ECE/CS Electives and Other Engineering Courses) count towards the Free Electives."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Departmental Honors are awarded to students with a GPA of 3.50 or higher in courses used to satisfy the Computer Engineering Requirements (only for students whose primary major is Computer Engineering). For core requirements: grades of C- or higher are required and students must obtain a 2.0 GPA in the 42 required ECE credits (ECE Core Courses, CS Courses, Advanced Labs, and ECE/CS Electives); no S/U grades accepted. Mathematics and Basic Sciences: C- or higher, no S/U. Other Engineering Courses: C- or higher, no S/U. Free Electives: D or higher, S grades accepted. Foundational Abilities: C- or higher, no S/U except courses offered only on an S/U basis (e.g., Bootcamp Computing courses); ePortfolio assignments in an engineering discipline require minimum assessment of 'Proficient'. First-Year Seminar/Design Cornerstone: grade of Satisfactory (S).",
+  "double_count_policy": "Calculus I (AS.110.108), Calculus II (AS.110.109), and Intermediate Probability and Statistics (EN.553.311) apply to both the FA2 requirement and the CE Mathematics requirement. The Gateway Computing course applies to both the FA2 requirement and the CE CS Courses requirement. One physics lecture and its associated laboratory apply to both the FA2 requirement and the CE Basic Sciences requirement. EN.601.230 Mathematical Foundations for Computer Science can be used to fulfill the Mathematics or ECE/CS Elective Courses requirement, but not both. Courses from the Other Engineering Advanced Lab list can fulfill both the Advanced Lab and the Other Engineering Courses requirements. A maximum of six Customized Academic Learning (CAL) credits may be counted toward either the ECE/CS Elective requirement or the Other Engineering Courses requirement, but not both; any CAL credits beyond six count towards Free Electives. For Intermediate Computing: EN.601.229 counts towards the 15 CS credit requirement while EN.520.225 counts towards the ECE credit requirement.",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/electrical-computer-engineering/computer-engineering-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "First-Year Seminar/Design Cornerstone credits are listed as a range '2-3' in the catalogue; recorded as credits: 2 with the range noted in sub_constraints and notes.",
+    "EN.520.495 Microfabrication Laboratory carries a footnote marker (1) in the ECE & CS Advanced Labs table, but no corresponding footnote text appears on the page.",
+    "The Intermediate Computing table lists no credit values for EN.601.229 or EN.520.225; credits left null.",
+    "The 'Additional CS course(s) to reach the 15 CS credit requirement' row shows 4 in the credits column; recorded as credits: 4, but the operative rule is reaching 15 total CS credits.",
+    "FA2 natural science slots pair a lecture with its laboratory (e.g., 'AS.171.101 & AS.173.111'); the combined code string is transcribed exactly as the catalogue prints the pairing.",
+    "The catalogue prints capstone titles as 'Capstone Design Project l' and 'Capstone Design Project ll' (lowercase L characters); normalized to I/II in slot titles with the original noted in the ECE Core group notes.",
+    "EN.520.363/EN.520.463 share the title 'ECE Ideation and Design Lab' and EN.601.315/EN.601.415 share the title 'Databases' in the Advanced Labs list, exactly as printed.",
+    "FA3/FA4 combined 12-credit rule modeled as three groups (FA3 3 credits, FA4 3 credits, FA3/FA4 additional 6 credits) per the catalogue's wording.",
+    "The Requirements tab HTML container is internally named 'twozerotwofourrequirementstext', but the content states it applies to students entering JHU in Fall 2026 (2026-27 catalogue edition).",
+    "The page notes requirements apply to students entering Fall 2026; students who entered earlier should consult archived catalogues.",
+    "University requirements and WSE 'Requirements for a Bachelor's Degree' are referenced but detailed elsewhere in the catalogue; only the WSE school-level and major-level requirements printed on this page are captured here."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "program": "Applied Mathematics and Statistics, Bachelor of Arts",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [],
+  "offered_terms_known": {},
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/applied-mathematics-statistics/applied-mathematics-statistics-bachelors-degrees/",
+  "retrieved": "2026-07-21",
+  "confidence": "low",
+  "extraction_issues": [
+    "The 2026-27 e-catalogue page for this program (whose breadcrumb confirms it is the 'Applied Mathematics and Statistics, Bachelor of Arts' page) states on its overview, Requirements, and sample-program tabs: 'The Bachelor of Arts degree in Applied Mathematics and Statistics is not available to students entering Fall 2024 or later.'",
+    "No requirement groups, courses, credit totals, GPA rules, or double-count policies are published in the 2026-27 catalogue for this degree; requirement_groups is therefore empty rather than reconstructed from other years.",
+    "The catalogue directs students who entered JHU as degree-seeking students prior to Fall 2024 to the appropriate archived catalogue at https://e-catalogue.jhu.edu/archive/ for the BA requirements that still apply to them; those archived requirements were not transcribed here because they belong to earlier catalog years, not 2026-27.",
+    "The Bachelor of Science in Applied Mathematics and Statistics remains an active WSE degree in the 2026-27 catalogue and is a separate program page; for new/entering students that BS (not this BA) is the available AMS major."
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "program": "Computational Medicine, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": 20,
+  "requirement_groups": [
+    {
+      "name": "Minor Prerequisites: Mathematics Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of the Mathematics Courses prerequisite block (total 14-20 credits across the calculus courses, one additional Math/AMS course, and one probability and statistics course). Prerequisites are required in addition to the 20 credits of minor requirements."
+    },
+    {
+      "name": "Minor Prerequisites: Mathematics Courses - One additional course from Math (AS.110) or Applied Math & Statistics (EN.553) department",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "3-4 credits. The catalogue does not enumerate specific courses; any additional course from the Math (AS.110) or Applied Mathematics & Statistics (EN.553) department satisfies this."
+    },
+    {
+      "name": "Minor Prerequisites: Mathematics Courses - Probability and Statistics Course. Choose one from the following",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "EN.540.382", "title": "Statistical Modeling and Analysis with Python", "credits": null },
+        { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": null },
+        { "code": "EN.553.420", "title": "Probability", "credits": null },
+        { "code": "EN.553.430", "title": "Mathematical Statistics", "credits": null },
+        { "code": "EN.553.421", "title": "Honors Probability", "credits": null },
+        { "code": "EN.553.431", "title": "Honors Mathematical Statistics", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "3-8 credits (catalogue shows the credit range on the choice row only, not per course). Options are: EN.540.382; or EN.553.311; or the two-course sequence EN.553.420 & EN.553.430 (Probability and Mathematical Statistics); or the two-course sequence EN.553.421 & EN.553.431 (Honors Probability and Honors Mathematical Statistics)."
+    },
+    {
+      "name": "Minor Prerequisites: Biological Science Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.020.303", "title": "Genetics", "credits": 3 },
+        { "code": "AS.020.305", "title": "Biochemistry", "credits": 3 },
+        { "code": "AS.080.305", "title": "Neuroscience: Cellular and Systems I", "credits": 3 },
+        { "code": "AS.171.310", "title": "Biological Physics", "credits": 4 },
+        { "code": "AS.250.253", "title": "Protein Engineering and Biochemistry Lab", "credits": 3 },
+        { "code": "AS.250.315", "title": "Biochemistry I", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete one of the listed courses. Total credits: 3-4."
+    },
+    {
+      "name": "Minor Prerequisites: Computer Programming",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 },
+        { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": null },
+        { "code": "EN.553.385", "title": "Introduction to Computational Mathematics", "credits": 4 },
+        { "code": "EN.601.220", "title": "Intermediate Programming", "credits": 4 },
+        { "code": "EN.601.226", "title": "Data Structures", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete one of the listed courses. EN.500.113 is listed as an 'or' alternative to EN.500.112 (the catalogue prints the 3 credits on the EN.500.112 row only). Total credits: 3-4."
+    },
+    {
+      "name": "Core Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "EN.580.431", "title": "Introduction to Computational Medicine: Imaging", "credits": 2 },
+        { "code": "EN.580.433", "title": "Introduction to Computational Medicine: The Physiome", "credits": 2 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Grades of C- or higher are required. No Satisfactory/Unsatisfactory (S/U) grade is accepted. Core Courses total 7-8 credits including one selective course (see next group). A 600-level version of a 400-level course may be substituted to satisfy a requirement without the need for an exception."
+    },
+    {
+      "name": "Core Courses - Complete one course from the following",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.110.445", "title": "Mathematical and Computational Foundations of Data Science", "credits": null },
+        { "code": "EN.553.450", "title": "Computational Molecular Medicine", "credits": null },
+        { "code": "EN.580.430", "title": "Systems Pharmacology and Personalized Medicine", "credits": null },
+        { "code": "EN.580.447", "title": "Computational Stem Cell Biology", "credits": null },
+        { "code": "EN.580.458", "title": "Computing the Transcriptome", "credits": null },
+        { "code": "EN.580.488", "title": "Foundations of Computational Biology and Bioinformatics", "credits": null },
+        { "code": "EN.601.649", "title": "Computational Genomics: Applied Comparative Genomics", "credits": null },
+        { "code": "PH.140.628", "title": "Data Science for Public Health in Python", "credits": null },
+        { "code": "PH.140.629", "title": "AI for Public Health in Python", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "3-4 credits (catalogue shows the credit range on the choice row only, not per course). PH.140.629 is listed as an 'or' alternative to PH.140.628. Grades of C- or higher required; no S/U."
+    },
+    {
+      "name": "Elective Courses - At least two courses from M Designation (Significant Biology/Medicine Component (M))",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [
+        { "code": "EN.520.621", "title": "Introduction To Nonlinear Systems", "credits": 3 },
+        { "code": "EN.530.343", "title": "Design and Analysis of Dynamical Systems", "credits": 3 },
+        { "code": "EN.530.410", "title": "Biomechanics of the Cell", "credits": 3 },
+        { "code": "EN.530.616", "title": "Introduction to Linear Systems Theory", "credits": 3 },
+        { "code": "EN.530.676", "title": "Locomotion Dynamics & Control", "credits": 3 },
+        { "code": "EN.540.414", "title": "Computational Protein Structure Prediction and Design", "credits": 3 },
+        { "code": "EN.540.421", "title": "Project in Design: Pharmacodynamics", "credits": 3 },
+        { "code": "EN.540.433", "title": "Pharmacokinetics and Pharmacodynamics", "credits": 3 },
+        { "code": "EN.540.438", "title": "Advanced Topics in Pharmacokinetics and Pharmacodynamics I", "credits": 3 },
+        { "code": "EN.553.426", "title": "Introduction to Stochastic Processes", "credits": 4 },
+        { "code": "EN.580.430", "title": "Systems Pharmacology and Personalized Medicine", "credits": 4 },
+        { "code": "EN.580.435", "title": "Applied Bioelectrical Engineering", "credits": 3 },
+        { "code": "EN.580.439", "title": "Models of the Neuron", "credits": 4 },
+        { "code": "EN.580.447", "title": "Computational Stem Cell Biology", "credits": 3 },
+        { "code": "EN.580.448", "title": "Computational Genomics: Data Analysis", "credits": 3 },
+        { "code": "EN.580.460", "title": "Epigenetics at the Crossroads of Genes and the Environment", "credits": 2 },
+        { "code": "EN.580.464", "title": "Advanced Data Science for Biomedical Engineering", "credits": 4 },
+        { "code": "EN.580.473", "title": "Dynamic Modeling of Infectious Diseases in Patients and Populations", "credits": 2 },
+        { "code": "EN.580.480", "title": "Precision Care Medicine I", "credits": 4 },
+        { "code": "EN.580.481", "title": "Precision Care Medicine II", "credits": 4 },
+        { "code": "EN.580.483", "title": "Annotate a Genome", "credits": 3 },
+        { "code": "EN.580.488", "title": "Foundations of Computational Biology and Bioinformatics", "credits": 3 },
+        { "code": "EN.580.561", "title": "Advanced Focus Area Research", "credits": 3 },
+        { "code": "EN.580.689", "title": "Modern Optical Microscopy: Theory and Practice", "credits": 3 },
+        { "code": "EN.601.350", "title": "Genomic Data Science", "credits": 3 },
+        { "code": "EN.601.447", "title": "Computational Genomics: Sequences", "credits": 3 },
+        { "code": "EN.601.449", "title": "Computational Genomics: Applied Comparative Genomics", "credits": 3 },
+        { "code": "EN.601.649", "title": "Computational Genomics: Applied Comparative Genomics", "credits": 3 },
+        { "code": "EN.660.347", "title": "Action Lab", "credits": 3 },
+        { "code": "ME.250.771", "title": "Introduction to Precision Medicine Data Analysis", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Elective Courses overall: between 10 and 11 credits required depending on course selection; grades of C- or higher required; S/U grading not accepted. A course may not fulfill more than one requirement within the minor. At least one course must be completed outside of the student's primary major department. No more than three credits of Customized Academic Learning (specifically independent research) in Computational Medicine may be applied toward the minor, at the advisor's discretion. Newly-created and newly-approved courses for Elective Courses may be applied to satisfy this requirement in prior catalogue years."
+    },
+    {
+      "name": "Elective Courses - At least one course from C Designation (Significant Computational Component (C))",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.050.375", "title": "Probabilistic Models of the Visual Cortex", "credits": 3 },
+        { "code": "AS.250.302", "title": "Modeling the Living Cell", "credits": 4 },
+        { "code": "EN.520.353", "title": "Control Systems", "credits": 4 },
+        { "code": "EN.520.432", "title": "Medical Imaging Systems", "credits": 3 },
+        { "code": "EN.520.433", "title": "Medical Image Analysis", "credits": 3 },
+        { "code": "EN.520.439", "title": "Machine Learning for Medical Applications", "credits": 3 },
+        { "code": "EN.520.621", "title": "Introduction To Nonlinear Systems", "credits": 3 },
+        { "code": "EN.530.343", "title": "Design and Analysis of Dynamical Systems", "credits": 3 },
+        { "code": "EN.530.410", "title": "Biomechanics of the Cell", "credits": 3 },
+        { "code": "EN.530.616", "title": "Introduction to Linear Systems Theory", "credits": 3 },
+        { "code": "EN.540.409", "title": "Dynamic Modeling and Control", "credits": 4 },
+        { "code": "EN.540.414", "title": "Computational Protein Structure Prediction and Design", "credits": 3 },
+        { "code": "EN.540.421", "title": "Project in Design: Pharmacodynamics", "credits": 3 },
+        { "code": "EN.540.433", "title": "Pharmacokinetics and Pharmacodynamics", "credits": 3 },
+        { "code": "EN.540.438", "title": "Advanced Topics in Pharmacokinetics and Pharmacodynamics I", "credits": 3 },
+        { "code": "EN.540.638", "title": "Advanced Topics in Pharmacokinetics and Pharmacodynamics I", "credits": 3 },
+        { "code": "EN.553.361", "title": "Introduction to Optimization I", "credits": 4 },
+        { "code": "EN.553.426", "title": "Introduction to Stochastic Processes", "credits": 4 },
+        { "code": "EN.553.430", "title": "Mathematical Statistics", "credits": 4 },
+        { "code": "EN.553.436", "title": "Introduction to Data Science", "credits": 3 },
+        { "code": "EN.553.492", "title": "Mathematical Biology", "credits": 3 },
+        { "code": "EN.580.430", "title": "Systems Pharmacology and Personalized Medicine", "credits": 4 },
+        { "code": "EN.580.437", "title": "Biomedical Data Design", "credits": 4 },
+        { "code": "EN.580.438", "title": "Biomedical Data Design II", "credits": 4 },
+        { "code": "EN.580.439", "title": "Models of the Neuron", "credits": 4 },
+        { "code": "EN.580.447", "title": "Computational Stem Cell Biology", "credits": 3 },
+        { "code": "EN.580.460", "title": "Epigenetics at the Crossroads of Genes and the Environment", "credits": 2 },
+        { "code": "EN.580.464", "title": "Advanced Data Science for Biomedical Engineering", "credits": 4 },
+        { "code": "EN.580.473", "title": "Dynamic Modeling of Infectious Diseases in Patients and Populations", "credits": 2 },
+        { "code": "EN.580.480", "title": "Precision Care Medicine I", "credits": 4 },
+        { "code": "EN.580.481", "title": "Precision Care Medicine II", "credits": 4 },
+        { "code": "EN.580.488", "title": "Foundations of Computational Biology and Bioinformatics", "credits": 3 },
+        { "code": "EN.580.491", "title": "Learning, Estimation and Control", "credits": 3 },
+        { "code": "EN.580.689", "title": "Modern Optical Microscopy: Theory and Practice", "credits": 3 },
+        { "code": "EN.601.350", "title": "Genomic Data Science", "credits": 3 },
+        { "code": "EN.601.447", "title": "Computational Genomics: Sequences", "credits": 3 },
+        { "code": "EN.601.455", "title": "Computer Integrated Surgery I", "credits": 4 },
+        { "code": "EN.601.461", "title": "Computer Vision", "credits": 3 },
+        { "code": "EN.601.475", "title": "Machine Learning", "credits": 3 },
+        { "code": "EN.601.482", "title": "Machine Learning: Deep Learning", "credits": 4 },
+        { "code": "EN.601.649", "title": "Computational Genomics: Applied Comparative Genomics", "credits": 3 },
+        { "code": "EN.601.456", "title": "Computer Integrated Surgery II", "credits": 3 },
+        { "code": "EN.601.496", "title": "Computer Integrated Surgery II - Teams", "credits": 3 },
+        { "code": "PH.340.677", "title": "Infectious Disease Dynamics: Theoretical and Computational Approaches", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "See Elective Courses notes on the M Designation group: 10-11 total elective credits, C- or higher, no S/U, no double-fulfillment within the minor, at least one course outside the primary major department, max 3 credits of Customized Academic Learning independent research."
+    },
+    {
+      "name": "Distinguished Seminar Series",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "EN.580.336", "title": "Distinguished Seminar Series in Computational Medicine", "credits": 1 },
+        { "code": "EN.580.337", "title": "Distinguished Seminar Series in Computational Medicine (Spring continuation)", "credits": 1 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Two semesters required: one in the fall semester (EN.580.336) and one in the spring semester (EN.580.337). These courses are offered only on a Satisfactory/Unsatisfactory (S/U) grading basis. Total credits: 2. The catalogue annotates EN.580.337 as '(future course number for the Spring continuation)'."
+    }
+  ],
+  "gpa_rules": "Core Courses and Elective Courses: grades of C- or higher are required; Satisfactory/Unsatisfactory (S/U) grading is not accepted. Distinguished Seminar Series courses (EN.580.336/EN.580.337) are offered only on an S/U grading basis. No overall minor GPA requirement is stated.",
+  "double_count_policy": "A course may not fulfill more than one requirement within the minor. At least one course must be completed outside of the student's primary major department. No stated policy on double-counting with majors or other minors beyond these rules.",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/computational-medicine/computational-medicine-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "total_credits_required (20) covers only the Minor Requirements (Core + Electives + Seminar; catalogue: 'In addition to the prerequisite course, the Computational Medicine minor requires 20 credits'). The Minor Prerequisites (Mathematics 14-20 cr, Biological Science 3-4 cr, Computer Programming 3-4 cr) are additional and not counted in the 20.",
+    "The catalogue does not print per-course credits for the option rows in the 'Probability and Statistics Course' prerequisite (group range 3-8 credits) or the Core 'Complete one course from the following' group (range 3-4 credits); credits are null for those entries rather than invented.",
+    "EN.500.113 Gateway Computing: Python is an 'or' alternative to EN.500.112; the catalogue shows the 3 credits only on the EN.500.112 row, so its credits are null.",
+    "EN.601.455 Computer Integrated Surgery I appears twice in the C Designation table in the catalogue (after EN.601.447 and again after EN.601.649); it was deduplicated to a single entry here.",
+    "EN.580.337 has no separate title in the catalogue; it is listed as 'EN.580.337 (future course number for the Spring continuation)'. The title given here is descriptive.",
+    "The 'One additional course from Math (AS.110) or Applied Math & Statistics (EN.553) department' prerequisite (3-4 credits) does not enumerate specific courses, so its courses array is empty.",
+    "Page states these requirements apply to students entering JHU as degree-seeking students in Fall 2026; students who entered earlier should consult archived catalogues.",
+    "The general statement 'A 600-level version of a 400-level course may be substituted to satisfy the requirement without the need for an exception' applies to the 20-credit minor requirements.",
+    "Transfer credit policy is not stated on the page; allows_transfer_credit is null throughout."
+  ]
+}

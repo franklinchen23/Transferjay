@@ -1,0 +1,888 @@
+{
+ "generated": "2026-07-21",
+ "requirements_dir": "../data/requirements/",
+ "programs": [
+  {
+   "file": "major-africana-studies-bachelor-of-arts.json",
+   "program": "Africana Studies, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-anthropology-bachelor-of-arts.json",
+   "program": "Anthropology, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-applied-mathematics-and-statistics-bachelor-of-arts.json",
+   "program": "Applied Mathematics and Statistics, Bachelor of Arts",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "low"
+  },
+  {
+   "file": "major-applied-mathematics-and-statistics-bachelor-of-science.json",
+   "program": "Applied Mathematics and Statistics, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-archaeology-bachelor-of-arts.json",
+   "program": "Archaeology, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-fine-arts-in-dance.json",
+   "program": "Bachelor of Fine Arts in Dance",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-composition.json",
+   "program": "Bachelor of Music in Composition",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-hip-hop.json",
+   "program": "Bachelor of Music in Hip Hop",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-jazz-performance.json",
+   "program": "Bachelor of Music in Jazz Performance",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-music-education.json",
+   "program": "Bachelor of Music in Music Education",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-music-for-new-media.json",
+   "program": "Bachelor of Music in Music for New Media",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-performance-computer-music.json",
+   "program": "Bachelor of Music in Performance - Computer Music",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-performance-guitar.json",
+   "program": "Bachelor of Music in Performance - Guitar",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-performance-harpsichord.json",
+   "program": "Bachelor of Music in Performance - Harpsichord",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-performance-historical-performance.json",
+   "program": "Bachelor of Music in Performance - Historical Performance",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-performance-piano.json",
+   "program": "Bachelor of Music in Performance - Piano",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-performance-voice.json",
+   "program": "Bachelor of Music in Performance - Voice",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-performance.json",
+   "program": "Bachelor of Music in Performance",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-bachelor-of-music-in-recording-arts-sciences.json",
+   "program": "Bachelor of Music in Recording Arts & Sciences",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "major-behavioral-biology-bachelor-of-arts.json",
+   "program": "Behavioral Biology, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-biology-bachelor-of-arts-master-of-science.json",
+   "program": "Biology, Bachelor of Arts/Master of Science",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-biology-bachelor-of-arts.json",
+   "program": "Biology, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-biomedical-engineering-bachelor-of-science.json",
+   "program": "Biomedical Engineering, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-biophysics-bachelor-of-science.json",
+   "program": "Biophysics, Bachelor of Science",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-chemical-and-biomolecular-engineering-bachelor-of-science.json",
+   "program": "Chemical and Biomolecular Engineering, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-chemistry-bachelor-of-science-master-of-science.json",
+   "program": "Chemistry, Bachelor of Science/Master of Science",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-chemistry-bachelor-of-science.json",
+   "program": "Chemistry, Bachelor of Science",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-civil-engineering-bachelor-of-science.json",
+   "program": "Civil Engineering, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-classics-bachelor-of-arts-master-of-arts.json",
+   "program": "Classics, Bachelor of Arts/Master of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-classics-bachelor-of-arts.json",
+   "program": "Classics, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-cognitive-science-bachelor-of-arts.json",
+   "program": "Cognitive Science, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-computer-engineering-bachelor-of-science.json",
+   "program": "Computer Engineering, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-computer-science-bachelor-of-arts.json",
+   "program": "Computer Science, Bachelor of Arts",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "medium"
+  },
+  {
+   "file": "major-computer-science-bachelor-of-science.json",
+   "program": "Computer Science, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-critical-diaspora-studies-bachelor-of-arts.json",
+   "program": "Critical Diaspora Studies, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-direct-matriculation-international-studies-b-a-m-a-program-with-the-paul-h-nitze-school-of-advanced-international-studies-sais.json",
+   "program": "Direct Matriculation: International Studies B.A./M.A. Program with the Paul H. Nitze School of Advanced International Studies (SAIS)",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-earth-and-planetary-sciences-bachelor-of-arts.json",
+   "program": "Earth and Planetary Sciences, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-east-asian-studies-bachelor-of-arts.json",
+   "program": "East Asian Studies, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-economics-bachelor-of-arts.json",
+   "program": "Economics, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-electrical-engineering-bachelor-of-science.json",
+   "program": "Electrical Engineering, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-engineering-mechanics-bachelor-of-science.json",
+   "program": "Engineering Mechanics, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-english-bachelor-of-arts.json",
+   "program": "English, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-environmental-engineering-bachelor-of-science.json",
+   "program": "Environmental Engineering, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-environmental-science-bachelor-of-science.json",
+   "program": "Environmental Science, Bachelor of Science",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-environmental-studies-bachelor-of-arts.json",
+   "program": "Environmental Studies, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-film-and-media-studies-bachelor-of-arts.json",
+   "program": "Film and Media Studies, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-five-year-bm-mm-program.json",
+   "program": "Five-Year BM/MM Program",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "medium"
+  },
+  {
+   "file": "major-five-year-bmra-ma-program.json",
+   "program": "Five-Year BMRA/MA Program",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "medium"
+  },
+  {
+   "file": "major-french-bachelor-of-arts.json",
+   "program": "French, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-general-engineering-bachelor-of-arts.json",
+   "program": "General Engineering, Bachelor of Arts",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-german-bachelor-of-arts-master-of-arts.json",
+   "program": "German Bachelor of Arts/Master of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "medium"
+  },
+  {
+   "file": "major-german-bachelor-of-arts.json",
+   "program": "German, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-history-bachelor-of-arts-master-of-arts-four-year-program.json",
+   "program": "History, Bachelor of Arts/Master of Arts Four-Year Program",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "medium"
+  },
+  {
+   "file": "major-history-bachelor-of-arts.json",
+   "program": "History, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-history-of-art-bachelor-of-arts-master-of-arts.json",
+   "program": "History of Art, Bachelor of Arts/Master of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "medium"
+  },
+  {
+   "file": "major-history-of-art-bachelor-of-arts.json",
+   "program": "History of Art, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-history-of-science-medicine-and-technology-bachelor-of-arts.json",
+   "program": "History of Science, Medicine, and Technology, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-interdisciplinary-studies-bachelor-of-arts.json",
+   "program": "Interdisciplinary Studies, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-international-studies-bachelor-of-arts.json",
+   "program": "International Studies, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-italian-bachelor-of-arts.json",
+   "program": "Italian, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-latin-american-caribbean-and-latinx-studies-bachelor-of-arts.json",
+   "program": "Latin American, Caribbean, and Latinx Studies, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-materials-science-and-engineering-bachelor-of-science.json",
+   "program": "Materials Science and Engineering, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-mathematics-bachelor-of-arts-master-of-arts.json",
+   "program": "Mathematics, Bachelor of Arts/Master of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-mathematics-bachelor-of-arts.json",
+   "program": "Mathematics, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-mechanical-engineering-bachelor-of-science.json",
+   "program": "Mechanical Engineering, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-medicine-science-and-the-humanities-bachelor-of-arts.json",
+   "program": "Medicine, Science, and the Humanities, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-molecular-cellular-biology.json",
+   "program": "Molecular and Cellular Biology, Bachelor of Science",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-moral-and-political-economy-bachelor-of-arts.json",
+   "program": "Moral and Political Economy, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-natural-sciences-area-bachelor-of-arts.json",
+   "program": "Natural Sciences Area, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-near-eastern-studies-bachelor-of-arts.json",
+   "program": "Near Eastern Studies, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-neuroscience-bachelor-of-science-master-of-science.json",
+   "program": "Neuroscience, Bachelor of Science/Master of Science",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-neuroscience-bachelor-of-science.json",
+   "program": "Neuroscience, Bachelor of Science",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-peabody-homewood-double-degree-program.json",
+   "program": "Peabody-Homewood Double Degree Program",
+   "type": "major",
+   "school": "Peabody",
+   "confidence": "medium"
+  },
+  {
+   "file": "major-philosophy-bachelor-of-arts-master-of-arts.json",
+   "program": "Philosophy, Bachelor of Arts/Master of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "medium"
+  },
+  {
+   "file": "major-philosophy-bachelor-of-arts.json",
+   "program": "Philosophy, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-physics-bachelor-of-arts.json",
+   "program": "Physics, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-physics-bachelor-of-science-master-of-arts.json",
+   "program": "Physics, Bachelor of Science/Master of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-physics-bachelor-of-science.json",
+   "program": "Physics, Bachelor of Science",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-political-science-bachelor-of-arts.json",
+   "program": "Political Science, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-psychology-bachelor-of-arts.json",
+   "program": "Psychology, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-public-health-studies-bachelor-of-arts.json",
+   "program": "Public Health Studies, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-romance-languages-bachelor-of-arts.json",
+   "program": "Romance Languages, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-sociology-bachelor-of-arts.json",
+   "program": "Sociology, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-spanish-bachelor-of-arts.json",
+   "program": "Spanish, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "major-systems-engineering-bachelor-of-science.json",
+   "program": "Systems Engineering, Bachelor of Science",
+   "type": "major",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "major-writing-seminars-bachelor-of-arts.json",
+   "program": "Writing Seminars, Bachelor of Arts",
+   "type": "major",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-accounting-and-financial-management-minor-center-for-leadership-education.json",
+   "program": "Accounting and Financial Management, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-anthropology-minor.json",
+   "program": "Anthropology, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-applied-mathematics-and-statistics-minor.json",
+   "program": "Applied Mathematics and Statistics, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-business-of-music-minor.json",
+   "program": "Business of Music, Minor",
+   "type": "minor",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-business.json",
+   "program": "Business, Minor",
+   "type": "minor",
+   "school": "Carey",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-civil-engineering-minor.json",
+   "program": "Civil Engineering, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-computational-medicine-minor.json",
+   "program": "Computational Medicine, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-computer-integrated-surgery-minor.json",
+   "program": "Computer Integrated Surgery, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-computer-science-minor.json",
+   "program": "Computer Science, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-directed-studies-minor.json",
+   "program": "Directed Studies, Minor",
+   "type": "minor",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-energy-minor-wse.json",
+   "program": "Energy, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-engineering-for-sustainable-development-minor.json",
+   "program": "Engineering for Sustainable Development, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-environmental-engineering-minor.json",
+   "program": "Environmental Engineering, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-environmental-sciences-minor.json",
+   "program": "Environmental Sciences, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-historical-performance-minor.json",
+   "program": "Historical Performance, Minor",
+   "type": "minor",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-historical-performance-voice-minor.json",
+   "program": "Historical Performance: Voice, Minor",
+   "type": "minor",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-leadership-studies-minor-center-for-leadership-education.json",
+   "program": "Leadership Studies, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-liberal-arts-minor.json",
+   "program": "Liberal Arts, Minor",
+   "type": "minor",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-linguistics-minor.json",
+   "program": "Linguistics, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-marketing-and-communications-minor-center-for-leadership-education.json",
+   "program": "Marketing and Communications, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-mathematics-minor.json",
+   "program": "Mathematics, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-museums-and-society-minor.json",
+   "program": "Museums and Society, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-music-minor.json",
+   "program": "Music, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-music-theory-minor.json",
+   "program": "Music Theory, Minor",
+   "type": "minor",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-musicology-minor.json",
+   "program": "Musicology, Minor",
+   "type": "minor",
+   "school": "Peabody",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-near-eastern-studies-minor.json",
+   "program": "Near Eastern Studies, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-philosophy-minor.json",
+   "program": "Philosophy, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-physics-minor.json",
+   "program": "Physics, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-portuguese-minor.json",
+   "program": "Portuguese, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-psychology-minor.json",
+   "program": "Psychology, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-robotics-minor.json",
+   "program": "Robotics, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-space-science-and-engineering-minor.json",
+   "program": "Space Science and Engineering, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-spanish-for-the-professions-minor.json",
+   "program": "Spanish for the Professions, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-spanish-language-and-hispanic-cultures-minor.json",
+   "program": "Spanish Language and Hispanic Cultures, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-systems-engineering-minor.json",
+   "program": "Systems Engineering, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-theatre-arts-and-studies-minor.json",
+   "program": "Theatre Arts and Studies, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-visual-arts-minor.json",
+   "program": "Visual Arts, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-w-p-carey-entrepreneurship-and-management-minor-center-for-leadership-education.json",
+   "program": "W.P. Carey Entrepreneurship and Management, Minor",
+   "type": "minor",
+   "school": "WSE",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-women-gender-and-sexuality-minor.json",
+   "program": "Women, Gender, and Sexuality, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  },
+  {
+   "file": "minor-writing-seminars-minor.json",
+   "program": "Writing Seminars, Minor",
+   "type": "minor",
+   "school": "KSAS",
+   "confidence": "high"
+  }
+ ]
+}

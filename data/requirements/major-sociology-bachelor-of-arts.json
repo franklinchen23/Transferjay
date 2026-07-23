@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "program": "Sociology, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 34,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Core Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.230.101", "title": "Introduction to Sociology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.230.202", "title": "Research Methods for the Social Sciences", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.230.205", "title": "Introduction to Social Statistics", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.111", "title": "Statistical Analysis I", "credits": null },
+            { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": null },
+            { "code": "EN.553.310", "title": "Probability & Statistics for the Physical Sciences & Engineering", "credits": null },
+            { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": null },
+            { "code": "AS.280.345", "title": "Public Health Biostatistics", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.230.213", "title": "Social Theory", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.230.325", "title": "Sociology Research Lab", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "If a student completes one of the alternate statistics courses instead of AS.230.205, an additional Sociology elective course (AS.230.1xx-AS.230.4xx) of at least 3 credits is required",
+        "AP credit may not be used to complete the introductory statistics requirement",
+        "All courses must be taken for a letter grade with a grade of C or better"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "At least nine of the eleven required Sociology classes (5 core + 6 electives) must be taken at JHU."
+    },
+    {
+      "name": "Sociology Electives",
+      "rule": "choose_n_courses",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least four of the six electives (at least 12 credit hours) must be at the 300-level or above",
+        "Electives must be courses within the Sociology department (AS.230.1xx-AS.230.4xx), including cross-listed courses",
+        "AS.230.511 Honors Research Seminar and AS.230.512 Honors Research Seminar II do not count toward the required Sociology elective courses",
+        "Independent study or research experiences used to fulfill an elective require an exception per the department handbook",
+        "Elective group totals 18 credits per the catalogue course list"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Most electives have no prerequisites and may be taken before completing any of the required core courses; many students take a lower-level elective as their first course. At least nine of the eleven required Sociology classes must be taken at JHU."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major; for this major, at least 6 credits of Sociology courses designated Writing and Communication"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Satisfied by Sociology courses carrying the Writing and Communication foundational-ability designation; no fixed course list is given in the catalogue."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All courses for the major must be taken for a letter grade, and a grade of C or better is required in each. (Optional Senior Honors Program eligibility additionally requires a Sociology GPA of 3.5 or higher.)",
+  "double_count_policy": "A thesis submitted for Honors in Sociology is not eligible to receive Honors in any other department. Sociology electives explicitly include cross-listed courses. The Global Social Change and Development (GSCD) Track results in a double major in both International Studies and Sociology.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/sociology/sociology-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Credits for the alternate statistics courses (EN.553.111, EN.553.211, EN.553.310, EN.553.311, AS.280.345) are not stated on the requirements page; recorded as null.",
+    "The AS.230.205 row is worded 'Introduction to Social Statistics (or alternate statistics course and additional Sociology course at least 3 credits)' at 4 credits; the catalogue keeps Total Credits at 34 regardless, so the extra-elective substitution path may shift actual credit totals slightly.",
+    "Sociology Electives and Writing and Communication groups are defined as open pools (department range / course designation) with no enumerated course lists, so their slots arrays are empty.",
+    "Term placements in the 'Sample Program of Study' were treated as illustrative only and not recorded in offered_terms_known.",
+    "The Senior Honors Program (AS.230.511/AS.230.512, thesis, 3.5 Sociology GPA) and the Global Social Change and Development Track are optional add-ons and were not modeled as requirement groups.",
+    "Residency rule 'at least nine of the eleven required Sociology classes must be taken at JHU' recorded in group notes since the schema has no dedicated field."
+  ]
+}

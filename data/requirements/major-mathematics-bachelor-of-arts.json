@@ -1,0 +1,210 @@
+{
+  "schema_version": 2,
+  "program": "Mathematics, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 41,
+  "total_credits_max": 44,
+  "requirement_groups": [
+    {
+      "name": "Foundational Ability #1 (FA1) Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.412", "title": "Honors Algebra II", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.413", "title": "Introduction To Topology", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.416", "title": "Honors Analysis II", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.301", "title": "Introduction to Proofs", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 6 credits of Writing and Communication (FA1) foundational ability coursework must be completed in one major.",
+        "May be fulfilled through required course options and/or electives in the major (FA1 coursework can double count with other major requirements).",
+        "The listed FA1-designated courses are stated as options that 'include' these courses; the list may not be exhaustive."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "For the 2026-2027 academic year, candidates for the BA in Mathematics may fulfill this requirement by completing FA1-designated coursework in the major."
+    },
+    {
+      "name": "Major Requirements (core course list)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null },
+            { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": null },
+            { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.201", "title": "Linear Algebra", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.212", "title": "Honors Linear Algebra", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.401", "title": "Introduction to Abstract Algebra", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.411", "title": "Honors Algebra I", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.304", "title": "Elementary Number Theory", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.110.412", "title": "Honors Algebra II", "credits": null },
+            { "code": "AS.110.413", "title": "Introduction To Topology", "credits": null },
+            { "code": "AS.110.422", "title": "Representation Theory", "credits": null },
+            { "code": "AS.110.435", "title": "Introduction to Algebraic Geometry", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.405", "title": "Real Analysis I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.415", "title": "Honors Analysis I", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.311", "title": "Methods of Complex Analysis", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.110.406", "title": "Real Analysis II", "credits": null },
+            { "code": "AS.110.407", "title": "Honors Complex Analysis", "credits": null },
+            { "code": "AS.110.413", "title": "Introduction To Topology", "credits": null },
+            { "code": "AS.110.416", "title": "Honors Analysis II", "credits": null },
+            { "code": "AS.110.417", "title": "Partial Differential Equations", "credits": null },
+            { "code": "AS.110.421", "title": "Dynamical Systems", "credits": null },
+            { "code": "AS.110.439", "title": "Introduction To Differential Geometry", "credits": null },
+            { "code": "AS.110.441", "title": "Calculus on Manifolds", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "The AS.110.304 slot is listed in the catalogue with a credit range of 3-4 (min shown as credits: 3).",
+        "The AS.110.311 slot is listed in the catalogue with a credit range of 3-4 (min shown as credits: 3).",
+        "Footnote 1: AS.110.113 Honors Single Variable Calculus is a single four-credit course that counts toward the major or minor in mathematics as both Calculus I and Calculus II.",
+        "Footnote 2: Majors are encouraged but not required to take the honors variant (applies to AS.110.202, AS.110.201, AS.110.304, AS.110.405).",
+        "Footnote 3: AS.110.413 Introduction To Topology cannot be used for more than one requirement."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue's Calculus I row lists only AS.110.108 as the 'or' alternative; AS.110.113 is added as an alternative here because footnote 1 states it counts as both Calculus I and Calculus II. Credits for 'or' alternatives are not printed in the catalogue table and are therefore null."
+    },
+    {
+      "name": "One 300-level or higher math course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.301", "title": "Introduction to Proofs", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.302", "title": "Differential Equations and Applications", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Credit range for this requirement: 3-4 credits.",
+        "Footnote 4: Math courses are defined as courses AS.110.xxx. Any course designated as AS.110.3XX or above can satisfy this requirement as long as the same course is not used for another requirement for the major.",
+        "The two listed courses are examples only; the pool is any AS.110 course at the 300 level or higher."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'One 300-level or higher math course. Examples include:' followed by AS.110.301 and AS.110.302."
+    },
+    {
+      "name": "Two courses in any one of the approved applications of mathematics or other courses approved by the Director of Undergraduate Studies",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        { "primary": { "code": "AS.171.204", "title": "Classical Mechanics II", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.171.301", "title": "Electromagnetic Theory II", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.171.303", "title": "Quantum Mechanics I", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.171.304", "title": "Quantum Mechanics II", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.171.312", "title": "Statistical Physics/Thermodynamics", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.030.302", "title": "Physical Chemistry II", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.030.453", "title": "Intermediate Quantum Chemistry", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.180.301", "title": "Microeconomic Theory", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.180.302", "title": "Macroeconomic Theory", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.180.334", "title": "Econometrics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.231", "title": "Automata & Computation Theory", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.433", "title": "Intro Algorithms", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.442", "title": "Modern Cryptography", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.457", "title": "Computer Graphics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.461", "title": "Computer Vision", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.464", "title": "Artificial Intelligence", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.601.475", "title": "Machine Learning", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.361", "title": "Introduction to Optimization I", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.362", "title": "Introduction to Optimization II", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.420", "title": "Probability", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.426", "title": "Introduction to Stochastic Processes", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.430", "title": "Mathematical Statistics", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.453", "title": "Mathematical Game Theory", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.471", "title": "Combinatorial Analysis", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.472", "title": "Graph Theory", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.481", "title": "Numerical Analysis", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.492", "title": "Mathematical Biology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.493", "title": "Mathematical Image Analysis", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.150.420", "title": "Mathematical Logic I", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.150.421", "title": "Mathematical Logic II", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.150.422", "title": "Axiomatic Set Theory", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Catalogue lists this requirement as 8 credits total.",
+        "Both courses must be in any ONE of the approved applications of mathematics (i.e., both from the same department or program).",
+        "Footnote 5: choices outside the approved list must be approved by the Director of Undergraduate Studies and must be upper-level, quantitative in nature, and both from the same department or program.",
+        "Approved areas grouped in the catalogue table: Physics (AS.171.xxx), Chemistry (AS.030.xxx), Economics (AS.180.xxx), Computer Science (EN.601.xxx), Applied Mathematics and Statistics (EN.553.xxx), Philosophy (AS.150.xxx)."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The 'Approved Courses in Areas of Application' table is stated to contain 'some examples of approved application courses'; other courses may be approved by the Director of Undergraduate Studies."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All courses used to meet the major requirements must be completed with a grade of C- or better and may not be taken using the satisfactory/unsatisfactory (S/U) grading scheme. Separately (optional, not required for the degree): departmental honors are awarded to BA recipients who complete AS.110.411 and AS.110.412, AS.110.415 and AS.110.416, either AS.110.407 or AS.110.607, and one more course at the 400-level or above, with a combined GPA of at least 3.6 out of 4.0 in those courses.",
+  "double_count_policy": "AS.110.413 Introduction To Topology cannot be used for more than one requirement (footnote 3). The '300-level or higher math course' cannot be a course already used for another requirement of the major (footnote 4). AS.110.113 Honors Single Variable Calculus is a single 4-credit course that counts as both Calculus I and Calculus II (footnote 1). FA1 Writing and Communication credits may be fulfilled through required course options and/or electives in the major (i.e., FA1 courses may double count with major requirements).",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/mathematics/mathematics-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Credits for 'or' alternatives are not printed in the catalogue's course list table; they are recorded as null rather than guessed.",
+    "The AS.110.304 slot and the AS.110.311 slot each carry a catalogue credit range of 3-4; per the normalization rule, credits is recorded as the minimum (3) with the range noted in sub_constraints. The program total is likewise a range, recorded as total_credits_required 41 and total_credits_max 44.",
+    "AS.110.113 was added as an alternative for the Calculus I slot based on footnote 1 (it 'will count toward the major or minor as both Calculus I and Calculus II'); the printed table lists it only under the Calculus II row.",
+    "The FA1 course list and the 'Approved Courses in Areas of Application' list are explicitly non-exhaustive ('include' / 'some examples').",
+    "The '300-level or higher math course' group lists only two example courses; the actual pool is any AS.110.3XX-or-above course not otherwise used.",
+    "No per-course offered-term (Fall/Spring) information appears on the requirements page, so offered_terms_known is empty.",
+    "Transfer credit applicability to specific groups is not stated on this page; allows_transfer_credit is null throughout.",
+    "The page also references the university-wide 'Requirements for a Bachelor's Degree' (e.g., 120 total degree credits, distribution requirements), which are not part of this major-specific extraction."
+  ]
+}

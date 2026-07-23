@@ -1,0 +1,67 @@
+{
+  "program": "Space Science and Engineering, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "Proposal and Course Plan",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "A Proposal and Course Plan must be approved by the student's advisor for the minor (the 'Advisor') before students register for the minor. The proposal must discuss a theme that unites the individual elements of the program (courses and internship(s)) into an intellectual whole; example themes: 'Remote observations of the earth and planets from space vehicles' or 'Spacecraft design for astronomy missions.' The Proposal should also include ideas for completing the internship requirement."
+    },
+    {
+      "name": "Specified Course",
+      "rule": "all",
+      "n": 1,
+      "courses": [
+        {
+          "code": "AS.171.321",
+          "title": "Introduction to Space, Science, and Technology",
+          "credits": 3
+        }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The course carries 3 credits and is co-listed by the Departments of Earth and Planetary Sciences, Materials Science and Engineering, and Mechanical Engineering. Recommended (not required) course background: AS.171.101 General Physics: Physical Science Major I - AS.171.102 General Physics: Physical Science Major II and Calculus AS.110.108 Calculus I (Physical Sciences & Engineering) - AS.110.109 Calculus II (For Physical Sciences and Engineering); similar pairings such as AS.171.103 General Physics I for Biological Science Majors and AS.171.104 General Physics/Biology Majors II, or AS.171.107 General Physics for Physical Sciences Majors (AL) and AS.171.108 General Physics for Physical Science Majors (AL), may also be considered."
+    },
+    {
+      "name": "Proposal and Course Plan for the Four Courses",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Four courses in Science and Engineering chosen through the student's Proposal and Course Plan, which must be approved by the Advisor prior to taking the courses; no fixed course list is published. Additional requirements on the four courses: one of the four courses may be at the 200-level, but at least three must be at the 300-level or higher; the total credits associated with the courses must be 12 or more; at least three of the courses must be in departments other than the department or program of the student's major; courses cannot be 'named' requirements of the major, however elective courses for the major may be used. All courses must be taken for a grade rather than satisfactory/unsatisfactory, with a grade of C- or better. If consistent with the Proposal and Course Plan theme, students may use other courses with the permission of their Advisor."
+    },
+    {
+      "name": "Internship or Equivalent Experience",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "An internship or equivalent experience in the field of space science and engineering is required, with prior approval from the Advisor. Practical experience can be acquired by at least six weeks of full-time effort or the equivalent effort spread over a longer period, during the summer or the academic year. May be an academic internship (per the Undergraduate Student Handbook: sponsored by a full-time Homewood faculty member; only one credit may be earned per semester or summer; graded Satisfactory/Unsatisfactory only; use of Customized Academic Learning credit toward a minor requires prior written approval), a non-academic internship (e.g., Space Telescope Science Institute, Applied Physics Laboratory, NASA laboratories; often stipended and not eligible for academic credit), or an equivalent experience (e.g., employment providing practical experience in space science and space engineering). The Advisor will generally require that the mentor or supervisor be a space scientist or space engineer."
+    },
+    {
+      "name": "Required Report on the Internship or Work Experience",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "A brief report (typically one page) describing the internship or equivalent experience must be provided to the Advisor at the beginning of the semester immediately following the activity. It should give the name of the organization or laboratory, start date and duration, name/position/email of the mentor or supervisor, a brief summary of the activity, new knowledge and skills learned, and information about the overall experience."
+    }
+  ],
+  "gpa_rules": "All courses must be taken for a grade rather than satisfactory/unsatisfactory. A grade of C- or better is required. (No overall GPA requirement is stated.)",
+  "double_count_policy": "Courses that are named as requirements for the student's major may not be used toward the minor. However, courses that are not named, but satisfy an elective requirement for the major, may be used. At least three of the four chosen courses must be in departments other than the department or program of the student's major.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/space-science-engineering/space-science-engineering-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue does not state a single total credit figure for the minor; total_credits_required is left null. The implied minimum is 15 credits (AS.171.321 at 3 credits plus the four chosen courses, whose total credits must be 12 or more).",
+    "The four elective courses have no published course list; they are individually selected via an Advisor-approved Proposal and Course Plan, so the courses array for that group is empty by design.",
+    "Transfer credit applicability is not addressed anywhere on the page; allows_transfer_credit is null for all groups.",
+    "The orchestrator-supplied output path prefix and 'retrieved' value were literally 'undefined'; the file was written to 'undefined/minor-space-science-and-engineering-minor.json' relative to the working directory as instructed, and 'retrieved' was filled with the actual fetch date 2026-07-21.",
+    "The recommended physics/calculus background courses for AS.171.321 (AS.171.101/102, AS.110.108/109, or alternative pairings) are recommendations, not requirements, and are recorded only in the Specified Course group's notes."
+  ]
+}

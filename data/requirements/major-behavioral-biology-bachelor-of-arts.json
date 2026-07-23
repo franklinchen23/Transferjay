@@ -1,0 +1,142 @@
+{
+  "program": "Behavioral Biology, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": 63.5,
+  "requirement_groups": [
+    {
+      "name": "Mathematics and Chemistry Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+        { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": 4 },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+        { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": null },
+        { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": null },
+        { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": null },
+        { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": null },
+        { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Four required components, each with an either/or option. (1) Calculus I: AS.110.106 OR AS.110.108. (2) Calculus II: AS.110.107 OR AS.110.109. (3) Introductory Chemistry I: AS.030.101 & AS.030.105 together, listed as 4 credits. (4) Introductory Chemistry II: AS.030.102 & AS.030.106 together (4 credits) OR AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab. Calculus courses are 4 credits each. Individual credit split of the chemistry lecture+lab pairs is not itemized in the requirements table (each pair = 4 credits)."
+    },
+    {
+      "name": "Biology Courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [
+        { "code": "AS.020.151", "title": "General Biology I", "credits": null },
+        { "code": "AS.020.153", "title": "General Biology Laboratory I", "credits": null },
+        { "code": "AS.020.152", "title": "General Biology II", "credits": null },
+        { "code": "AS.020.154", "title": "General Biology Lab II", "credits": null },
+        { "code": "AS.020.303", "title": "Genetics", "credits": null },
+        { "code": "AS.020.340", "title": "Developmental Genetics Lab", "credits": null },
+        { "code": "AS.020.315", "title": "Biochemistry Project lab", "credits": null },
+        { "code": "AS.020.305", "title": "Biochemistry", "credits": null },
+        { "code": "AS.020.306", "title": "Cell Biology", "credits": null },
+        { "code": "AS.020.316", "title": "Cell Biology Lab", "credits": null },
+        { "code": "AS.020.374", "title": "Comparative Physiology", "credits": null },
+        { "code": "AS.020.377", "title": "Comparative Physiology Lab", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete two of the following Biology Options (any combination); group total 8-10 credits. Each option is a lecture + lab pairing: (a) AS.020.151 & AS.020.153 General Biology I + Lab I; (b) AS.020.152 & AS.020.154 General Biology II + Lab II; (c) AS.020.303 & AS.020.340 Genetics + Developmental Genetics Lab (the lab may instead be AS.020.315 Biochemistry Project lab); (d) AS.020.305 & AS.020.315 Biochemistry + Biochemistry Project lab; (e) AS.020.306 & AS.020.316 Cell Biology + Cell Biology Lab; (f) AS.020.374 & AS.020.377 Comparative Physiology + Comparative Physiology Lab. Footnote 1: For students with AP Biology credit, only one course and its lab from those credits may be used toward this requirement, so at least one biology course and its lab must be taken at JHU. Students who take General Biology I or II with its lab lose the corresponding AP credits. See AP credit policies for details."
+    },
+    {
+      "name": "Introductory Statistics",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.280.345", "title": "Public Health Biostatistics", "credits": 4 },
+        { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": 4 },
+        { "code": "EN.553.310", "title": "Probability & Statistics for the Physical Sciences & Engineering", "credits": 4 },
+        { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete one of the listed statistics courses. The requirements table lists 4 credits against this requirement (shown on AS.280.345); the alternatives' individual credits are not separately itemized in the table."
+    },
+    {
+      "name": "Behavioral Biology Core Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.200.141", "title": "Foundations of Brain, Behavior and Cognition", "credits": 3 },
+        { "code": "AS.290.101", "title": "Human Origins", "credits": 4 },
+        { "code": "AS.200.208", "title": "Animal Behavior", "credits": 3 },
+        { "code": "AS.080.250", "title": "Neuroscience Laboratory", "credits": 3 },
+        { "code": "AS.290.490", "title": "Senior Seminar: Behavioral Biology", "credits": 1 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "All five core courses required. Offering: AS.200.141 (Fall & Spring), AS.290.101 (Fall), AS.200.208 (Spring), AS.080.250 (Fall & Spring), AS.290.490 Senior Seminar may be taken either Fall or Spring of senior year."
+    },
+    {
+      "name": "One Writing Intensive Behavioral Laboratory Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.290.303", "title": "Animal Behavior and Communication Lab", "credits": 3 },
+        { "code": "AS.290.306", "title": "Behavioral Evolution Lab", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete one 3-credit writing-intensive behavioral lab: AS.290.303 OR AS.290.306. This required lab also helps satisfy the Writing and Communications foundational-ability requirement (see gpa_rules/double_count_policy)."
+    },
+    {
+      "name": "Behavioral Biology Elective Courses (biobehavioral)",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Three courses (3 credits each), total 9 credits, designated 'biobehavioral' (attribute BEHB-BIOBEH). Specific course list is not enumerated in the catalogue; footnote 2 directs students to the program website or the schedule of classes to identify elective choices."
+    },
+    {
+      "name": "Behavioral Biology Elective Courses (social science)",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Two courses (3 credits each), total 6 credits, designated 'social science' (attribute BEHB-SOCSCI). Specific course list is not enumerated in the catalogue; footnote 2 directs students to the program website or the schedule of classes to identify elective choices."
+    },
+    {
+      "name": "Behavioral Biology Research/Internship Courses",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "courses": [
+        { "code": "AS.290.501", "title": "Behavioral Biology Research - Freshmen", "credits": null },
+        { "code": "AS.290.503", "title": "Behavioral Biology Research-Behavioral Biology Majors", "credits": null },
+        { "code": "AS.290.505", "title": "Behavioral Biology DUS Approved Research", "credits": null },
+        { "code": "AS.290.519", "title": "Independent Study", "credits": null },
+        { "code": "AS.290.590", "title": "Behavioral Biology Internship", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Three credits (one semester) of Research, Internship, Independent Study, or a Department-Sponsored Intersession Trip. Footnote 3: students must be registered in one of AS.290.501, AS.290.503, AS.290.505, AS.290.519, AS.290.590, or an Approved Department-Sponsored Intersession Trip."
+    },
+    {
+      "name": "Connections in Behavioral Biology",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.290.495", "title": "Connections in Behavioral Biology", "credits": 0.5 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Required 0.5-credit course, listed under the Research/Internship section of the requirements table."
+    }
+  ],
+  "gpa_rules": "A grade of C- or better is required for courses fulfilling major requirements, and courses may not be taken satisfactory/unsatisfactory. Students must complete at least 15 credits at the 300-level or higher within the major requirements. Writing and Communication in the Major: students must complete at least 6 credits of Writing and Communications foundational-ability coursework in one major; for this major that is satisfied by completing the required 3-credit lab (AS.290.303 Animal Behavior and Communication Lab or AS.290.306 Behavioral Evolution Lab) plus selecting one major elective (at least 3 credits) designated as a Writing and Communications course. Honors in Behavioral Biology requires a cumulative and major GPA of at least 3.5, 6 credits of research in behavioral biology, a letter of recommendation from the research mentor, and a mentor-approved Honors Thesis based on the 6 credits of required research.",
+  "double_count_policy": "For Honors: while students register for credits for the research requirement, the honors thesis itself is not credit-bearing; three credits of the research used to complete the honors requirement may also be used toward the research requirement for the major. The Writing and Communications foundational-ability requirement is satisfied using courses that also count for the major (the required behavioral lab plus a designated Writing and Communications elective). No general cross-major double-counting policy is stated on this page.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/behavioral-biology/behavioral-biology-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Total credits: the requirements 'Course List' states a Total of 63.5-65.5 credits; total_credits_required is set to the lower bound (63.5). The separate 'Sample Program' table reports a differing Total of 63.5-68.5 credits (this appears to be a catalogue inconsistency, and the sample sequence is illustrative only).",
+    "Credit ranges: Biology Courses group is 8-10 credits (two lecture+lab options in any combination); individual course/lab credits are not itemized in the requirements table, so per-course credits are null there.",
+    "Chemistry lecture+lab pairs (AS.030.101 & AS.030.105; AS.030.102 & AS.030.106) are listed as 4 credits per pair in the requirements table; individual lecture vs. lab credit split is not given in the requirements table (the Sample Program implies 3+1, but that table was not treated as authoritative).",
+    "Statistics alternatives (EN.553.211, EN.553.310, EN.553.311): the requirements table shows 4 credits against the requirement (on AS.280.345) but does not separately state credits for each alternative; assumed 4 each but not explicitly confirmed.",
+    "Biobehavioral (BEHB-BIOBEH) and social-science (BEHB-SOCSCI) electives are defined only by course-attribute designations; the catalogue does not enumerate the qualifying courses (footnote 2 refers students to the program website / schedule of classes), so those courses arrays are empty.",
+    "Research/Internship courses array lists the acceptable registration options from footnote 3; per-course credit values are variable/not stated, so credits are null. An Approved Department-Sponsored Intersession Trip is also acceptable but has no course code.",
+    "allows_transfer_credit is null for all groups: the page does not state a transfer-credit policy; only an AP Biology credit policy is noted (captured in the Biology Courses notes).",
+    "The page footer labels this the '2025-2026 JHU Academic Catalogue' while the site header referenced a 2026-27 edition; the fetched content is the requirements text present at the given URL.",
+    "The 'retrieved' field in the task template was the literal placeholder 'undefined'; set to the current date (2026-07-21)."
+  ]
+}

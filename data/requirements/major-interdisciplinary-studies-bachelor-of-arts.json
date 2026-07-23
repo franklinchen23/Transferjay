@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "program": "Interdisciplinary Studies, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 45,
+  "total_credits_max": 60,
+  "requirement_groups": [
+    {
+      "name": "Interdisciplinary Studies Major Requirements (individualized curricular plan)",
+      "rule": "choose_n_credits",
+      "n": 45,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must earn 45-60 credits in the completion of the major (individualized curricular plan built with a full-time Homewood-campus faculty mentor).",
+        "The major may straddle several traditional disciplines but must maintain a substantive theme or focus, and courses from two or more departments must represent a conceptual whole.",
+        "Courses can include all related prerequisites and related courses, such as language study.",
+        "Independent study, research, and internships may be included.",
+        "Courses offered by the School of Engineering may not be included in major requirements (some minor exceptions may be permissible / by petition).",
+        "All courses for the major must be taken for a letter grade and students must earn a C- or better in courses completing major requirements."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "This is a 'design your own major' for students in the humanities and social sciences. It requires the support of a faculty mentor and approval of the Arts and Sciences Curriculum Committee. Proposals should be submitted at the end of the sophomore year. The proposal must explain how each course provides insight on the chosen topic/concept/issue/time period and how courses from two or more departments represent a conceptual whole. After receiving approval from a sponsoring faculty mentor, the student works with the Office of Academic Advising to finalize the proposal and present it to the Curriculum Committee (faculty and undergraduates), who must approve it by majority vote. There is no fixed catalogue course list, so no specific course codes are enumerated for this major."
+    },
+    {
+      "name": "Upper-Level (300-level or higher) coursework within the major",
+      "rule": "choose_n_credits",
+      "n": 21,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 21 credits must be completed at the 300-level or higher.",
+        "These 300-level-or-higher credits may not be counted toward another major or minor."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The 21 upper-level credits are a subset of the 45-60 total major credits, not additional to them."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 6 credits of Writing and Communication foundational ability coursework must be completed in one major.",
+        "For this major, the requirement is fulfilled by selecting 6 credits of elective courses in the major that are designated as Writing and Communications (W&C) courses."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Writing and Communication (W&C) is a KSAS foundational-ability designation, not a Schedule-of-Classes POS tag; specific eligible course codes are not enumerated in the catalogue text for this major."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All courses for the major must be taken for a letter grade and students must earn a C- or better in courses completing major requirements. Students pursuing this major must still meet all other requirements for a bachelor's degree in the Krieger School of Arts and Sciences (see 'Requirements for a Bachelor's Degree').",
+  "double_count_policy": "At least 21 credits must be completed at the 300-level or higher, and those credits may not be counted toward another major or minor.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/interdisciplinary-studies/interdisciplinary-studies-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "This is an individualized 'design your own major' with no fixed catalogue course list, so requirement_groups contain no specific course codes/slots; the groups instead capture the structural credit rules stated by the catalogue.",
+    "Total major credits are expressed as a range (45-60). total_credits_required is set to the stated minimum (45) and total_credits_max to the stated maximum (60).",
+    "The catalogue text does not state a transfer-credit policy specific to this major, so allows_transfer_credit is null for all groups.",
+    "The 21 upper-level credits and the 6 Writing & Communication credits are subsets of the 45-60 total major credits, not additive requirements.",
+    "Page content is JavaScript-rendered; WebFetch returned only the navigation shell, so the requirements text was captured via a rendered browser session. No separate 'Requirements' tab or course-plan table exists beyond the narrative requirements shown."
+  ]
+}

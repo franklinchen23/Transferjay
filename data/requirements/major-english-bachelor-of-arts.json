@@ -1,0 +1,127 @@
+{
+  "schema_version": 2,
+  "program": "English, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 30,
+  "total_credits_max": 47,
+  "requirement_groups": [
+    {
+      "name": "Foreign language proficiency through the intermediate level",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Proficiency in at least one classical or modern foreign language, demonstrated through the intermediate level (0-17 credits depending on placement)",
+        "Languages taught at JHU that currently apply: Ancient Greek, Arabic, Chinese, French, German, Hebrew, Hindi, Italian, Japanese, Korean, Latin, Portuguese, Russian, Sanskrit, Spanish, Yiddish",
+        "American Sign Language is not accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Credit range 0-17: proficiency may be demonstrated without coursework, so credits vary by placement. Students planning graduate school in English should study a second foreign language (advisory, not required)."
+    },
+    {
+      "name": "Gateway course on literary critical method",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.060.107", "title": "Introduction to Literary Study", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Ideally should be taken no later than sophomore year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "AS.060.107 is designated a Writing and Communication course. It does not count toward the 100-level cap on the nine additional English courses."
+    },
+    {
+      "name": "One course in Global and Minority Literatures (POS-Tag ENGL-GLOBAL)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "ENGL-GLOBAL",
+      "sub_constraints": [
+        "At least one of the two subfield courses (ENGL-PR1800 or ENGL-GLOBAL) must be at the 300-400 level",
+        "At least 1 of the 3 subfield courses (2 pre-1800 + 1 global and minority literature) must be an upper-level discussion seminar (300- or 400-level)",
+        "Course must be at least 3 credits"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "One of the nine additional English courses (3 credits). Pool defined by Schedule of Classes POS-Tag ENGL-GLOBAL, not by an enumerated course list."
+    },
+    {
+      "name": "Two courses in Pre-1800 Literature (POS-Tag ENGL-PR1800)",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": "ENGL-PR1800",
+      "sub_constraints": [
+        "At least one of the two subfield courses (ENGL-PR1800 or ENGL-GLOBAL) must be at the 300-400 level",
+        "At least 1 of the 3 subfield courses (2 pre-1800 + 1 global and minority literature) must be an upper-level discussion seminar (300- or 400-level)",
+        "Each course must be at least 3 credits"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Two of the nine additional English courses (6 credits). Pool defined by Schedule of Classes POS-Tag ENGL-PR1800, not by an enumerated course list."
+    },
+    {
+      "name": "Six 100 to 500-level English courses, one of which fulfills the Capstone Requirement",
+      "rule": "choose_n_courses",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Capstone Requirement: 1 course must be a capstone research course in which the student completes a substantial final project; normally a 400-level or 500-level course (including research lab, independent study, or Senior Essay); in rare cases a 300-level or 600-level course may qualify with permission of the DUS and the instructor",
+        "Each course must be at least 3 credits"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Six of the nine additional English courses (18 credits). Senior Essay Option: majors with a cumulative GPA of 3.6 in English courses by the end of fall semester of junior year may apply to write a senior essay in the fall of senior year."
+    },
+    {
+      "name": "Requirements according to course level and mode (apply across the nine additional English courses)",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "All nine additional English courses must be at least 3 credits each",
+        "No more than 2 of the nine may be 100-level courses (not counting AS.060.107 Introduction to Literary Study)",
+        "At least 5 of the nine (at least 3 credits each) must be at the 300-500 level",
+        "No more than 2 of those 5 upper-level courses can be independent study or senior essay courses (500-level courses)",
+        "Only 2 of the nine additional English courses may be taken in another JHU department, and those must be cross-listed with the English course offerings; all other English courses must be numbered AS.060.xxx"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Cross-cutting constraints on the nine additional English courses (they are not a separate set of courses). Transfer: courses taken at another institution that are not directly equivalent to a JHU course may not apply without permission of the Director of Undergraduate Studies; typically up to two courses taken through approved study abroad programs may be applied with DUS approval. These requirements take effect starting in the 2026-2027 academic year."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 6 credits of Writing and Communication foundational ability coursework must be completed in one major"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The English major is inherently writing- and discussion-based, so many department offerings qualify. AS.060.107 Introduction to Literary Study is designated a Writing and Communication course and counts toward this."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Students must earn a grade of C- or better in all major requirements, and courses may not be taken satisfactory/unsatisfactory. Departmental honors are awarded to majors with a cumulative average of 3.6 or higher for all English courses taken to satisfy the major requirements. Senior Essay Option requires a cumulative GPA of 3.6 in English courses by the end of fall semester of junior year.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/english/english-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue enumerates only one specific course code (AS.060.107); the Global and Minority Literatures, Pre-1800, and elective pools are defined by POS-Tags (ENGL-GLOBAL, ENGL-PR1800) or by level, not by course lists, so slots for those groups are empty by design.",
+    "Total Credits shown as a range 30-47 in the catalogue course list; the variability comes from the foreign language proficiency requirement (0-17 credits depending on placement). total_credits_required is recorded as the 30 minimum and total_credits_max as 47.",
+    "Slight wording difference between the body text ('At least 1 of these 3 [subfield courses] must be an upper-level discussion seminar (300- or 400-level)') and the course-list footnote ('At least one of the two subfield courses (ENGL-PR1800 or ENGL-GLOBAL) must be at the 300-400 level'); both are recorded as sub_constraints on the subfield groups.",
+    "The page states these nine-course requirements take effect 'Starting in the 2026-2027 academic year'; students under earlier catalogues may have different requirements.",
+    "No term-offering (Fall/Spring) information is given on the catalogue page, so offered_terms_known is empty.",
+    "The sample program of study shows an illustrative total of 44 credits including foreign language coursework; this is not a stated requirement.",
+    "No explicit double-counting policy with other majors/minors is stated on the page; the cross-listing rule (max 2 of the 9 from other JHU departments, must be cross-listed with English) is recorded as a sub_constraint."
+  ]
+}

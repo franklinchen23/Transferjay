@@ -1,0 +1,51 @@
+{
+  "program": "Musicology, Minor",
+  "type": "minor",
+  "school": "Peabody",
+  "degree": null,
+  "total_credits_required": 9,
+  "requirement_groups": [
+    {
+      "name": "Bibliography",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "PY.610.651", "title": "Foundations of Music Research", "credits": 2 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students should apply for the minor after taking at least one course in the Musicology department."
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [
+        { "code": "PY.610.3xx or PY.610.6xx", "title": "Topics in Musicology or Musicology Graduate Seminars", "credits": 6 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Two electives chosen from either the PY.610.3xx (Topics in Musicology) or PY.610.6xx (graduate seminars) offerings; the catalogue table lists this as a single 6-credit comment line rather than enumerated courses."
+    },
+    {
+      "name": "Capstone",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "PY.610.414", "title": "Musicology Practicum", "credits": 1 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students complete the minor with a personally supervised capstone project."
+    }
+  ],
+  "gpa_rules": null,
+  "double_count_policy": "Any credits taken in pursuit of the Musicology minor may also be applied as general electives for the BM degree. Some of the courses taken for the minor may count as Liberal Arts electives, but only on a case-by-case basis and in consultation with the Director of Undergraduate and Graduate Studies and the Chair of Liberal Arts. With the exception of Foundations of Music Research, students who matriculate to the five-year (4+1) BM/MM program or continue in the MM program may not apply elective courses for the minor to their MM if those courses have already been counted as electives for the BM.",
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/musicology-minor/",
+  "retrieved": "undefined",
+  "confidence": "high",
+  "extraction_issues": [
+    "The Electives group is printed in the catalogue as a single comment row ('PY.610.3xx or PY.610.6xx', 6 credits) rather than enumerated course codes; specific eligible courses are not listed on the page.",
+    "The prose says 'two electives' while the table expresses the requirement as 6 credits; recorded as choose_n_credits with n=6 and the two-course rule noted.",
+    "No GPA rule or transfer-credit policy is stated on the program page; fields left null.",
+    "The 'retrieved' value was specified as the literal string 'undefined' by the caller; today's date is 2026-07-21.",
+    "Page banner identifies this as the 2026-27 Academic Catalogue."
+  ]
+}

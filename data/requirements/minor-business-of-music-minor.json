@@ -1,0 +1,75 @@
+{
+  "program": "Business of Music, Minor",
+  "type": "minor",
+  "school": "Peabody",
+  "degree": null,
+  "total_credits_required": 10,
+  "requirement_groups": [
+    {
+      "name": "Accounting or Business",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "EN.660.203", "title": "Financial Accounting", "credits": null },
+        { "code": "EN.660.303", "title": "Managerial Accounting", "credits": null },
+        { "code": "EN.660.105", "title": "Foundations of American Enterprise", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'Select one of the following: 3' — the selected course carries 3 credits toward the minor; per-course credit values are not listed in the catalogue table."
+    },
+    {
+      "name": "Non-Profit / Arts Admin",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "PY.123.415", "title": "Arts Leadership Today", "credits": 2 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Communications or Marketing",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "PY.123.621", "title": "Introduction to Audience Development and Marketing for the Arts", "credits": 2 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Career-Related Elective",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "PY.123.412", "title": "Music and the Law", "credits": null },
+        { "code": "PY.123.418", "title": "Legal and Business Aspects of the Recording Industry", "credits": null },
+        { "code": "PY.123.422", "title": "Creatively Wired", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'Select one of the following: 2' — the selected course carries 2 credits toward the minor; per-course credit values are not listed in the catalogue table. Program overview states students may choose one additional elective from the study areas or an alternative course approved by the faculty; electives may be taken at the Whiting School of Engineering (WSE), the Carey Business School, or the Krieger School of Arts and Sciences."
+    },
+    {
+      "name": "Capstone",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "PY.123.499", "title": "Business of Music Practicum", "credits": 1 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students complete the minor with a capstone project."
+    }
+  ],
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/business-music-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Courses inside 'Select one of the following' groups have blank credit columns in the catalogue table; only the group-level credit total (3 for Accounting or Business, 2 for Career-Related Elective) is stated, so per-course credits are recorded as null rather than invented.",
+    "Program overview says 'Students take a customized curriculum with electives in three study areas... Students may choose one additional elective from these study areas or an alternative course approved by the faculty' — the alternative-course option (faculty-approved substitute for the Career-Related Elective) has no course list in the catalogue.",
+    "No GPA rules, double-counting policy, or transfer-credit policy is stated on the program page; the page links to Peabody's site for 'Additional information about minor requirements and the application process'.",
+    "Page is from the Peabody Institute 2026-27 catalogue edition.",
+    "Output directory 'undefined' was specified literally by the calling workflow; file written to D:\\Transfer tool\\undefined\\minor-business-of-music-minor.json as instructed."
+  ]
+}

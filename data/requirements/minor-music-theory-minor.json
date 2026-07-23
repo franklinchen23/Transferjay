@@ -1,0 +1,28 @@
+{
+  "program": "Music Theory, Minor",
+  "type": "minor",
+  "school": "Peabody",
+  "degree": null,
+  "total_credits_required": 9,
+  "requirement_groups": [
+    {
+      "name": "Music Theory Courses",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists no individual courses; requirement is stated as a pattern: 'PY.710.3xx or PY.710.6xx — Three (3) Topics in Music Theory Courses or Music Theory Seminars' for 9 credits total. Program description: 'The Music Theory minor cultivates talented undergraduate students through specialized study in music theory. Students take three advanced music theory seminars.'"
+    }
+  ],
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/music-theory-minor/",
+  "retrieved": "undefined",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue does not enumerate specific eligible courses; it only gives the course-number pattern 'PY.710.3xx or PY.710.6xx' (Topics in Music Theory Courses or Music Theory Seminars), so the courses array is empty and the pattern is recorded in notes.",
+    "Per-course credit values are not stated; only the group total of 9 credits is given (implying 3 credits per seminar, but that is not explicitly printed).",
+    "The requirements page refers to 'additional information about minor requirements and the application process' at https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/minors/, but that page (fetched) lists available minors without stating GPA, double-counting, or transfer-credit policies, so those fields are null.",
+    "The 'retrieved' field was specified verbatim as 'undefined' by the calling workflow; actual retrieval date is 2026-07-21."
+  ]
+}

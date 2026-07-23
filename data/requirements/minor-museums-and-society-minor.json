@@ -1,0 +1,52 @@
+{
+  "program": "Museums and Society, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 18,
+  "requirement_groups": [
+    {
+      "name": "Required courses: AS.389.201 Introduction to the Museum: Past and Present",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        {
+          "code": "AS.389.201",
+          "title": "Introduction to the Museum: Past and Present",
+          "credits": 3
+        }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Required course. Ideally, students should take at least one introductory course before enrolling in more focused courses, but this is not required. Minor-wide policy: Courses taken at another institution that are not directly equivalent to a JHU course may not apply toward the minor without permission of the Director of Undergraduate Studies."
+    },
+    {
+      "name": "Introductory Course (with POS tag: PMUS-INTRO)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "One additional introductory course in museum practice or contemporary issues, identified by POS tag PMUS-INTRO (3 credits). Specific eligible courses are not enumerated in the catalogue; they are designated by POS tag in the course listings."
+    },
+    {
+      "name": "Upper-Level Electives",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Select four Upper-Level Electives (12 credits). At least three must be 300-level or higher; all courses must be listed in or cross-listed with Museums and Society and be at least three credits. These four courses must include a minimum of three credits of 'practicum' work (POS-Tag: PMUS-PRAC; practicum credits can be earned only from courses designated as Museums and Society 'practicum' in the course description). At least two different primary disciplines must be represented (primary discipline = the home department for the course by its three-digit prefix, the first cross-listing beyond Museums and Society, or the home discipline of the instructor); Independent Study and Capstone credits cannot be applied to the distribution requirement. No more than 3 credits of independent work (Independent Study or Capstone) can be applied to the minor. Internship credit sponsored by the program cannot be used to satisfy minor requirements."
+    }
+  ],
+  "gpa_rules": "Courses used to satisfy minor requirements must be taken for a letter grade. Students must earn a C- or higher grade in all courses used to satisfy minor requirements.",
+  "double_count_policy": "Not stated with respect to double-counting toward majors or other minors. The catalogue states: 'No course other than the Independent Study or Capstone may be counted toward the minor more than once (up to a maximum of 3 credits)' — this governs repeat-counting of a course within the minor, not cross-program double counting.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/museums-society/museums-society-minor/#requirementstext",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Overall rule: a minimum of six different courses (at least 18 credits) selected from those approved by the program; the three groups above (1 + 1 + 4 courses) compose this total.",
+    "Only one course (AS.389.201) is enumerated by code in the catalogue; the PMUS-INTRO introductory course and the four upper-level electives are defined by POS tags rather than an explicit course list, so their 'courses' arrays are empty.",
+    "Transfer credit: the catalogue states courses taken at another institution that are not directly equivalent to a JHU course may not apply toward the minor without permission of the Director of Undergraduate Studies; per-group allows_transfer_credit set to null because the policy is minor-wide and conditional.",
+    "The 'retrieved' value in the task template was the literal string 'undefined'; the actual fetch date (2026-07-21) was substituted.",
+    "The output directory 'undefined' in the requested file path appears to be an unsubstituted template variable; the file was written to D:\\Transfer tool\\undefined\\minor-museums-and-society-minor.json as literally specified.",
+    "Page header identifies the 2026-27 edition while the page's print/PDF footer references the 2025-2026 JHU Academic Catalogue; content extracted is from the live page as served on 2026-07-21."
+  ]
+}

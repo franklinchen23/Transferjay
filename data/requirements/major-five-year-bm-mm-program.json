@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "program": "Five-Year BM/MM Program",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2025-26",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Admission Requirements",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "An average of A- and above in all major lessons and juries",
+        "A minimum cumulative grade point average of 3.67 (exception: students double majoring in Recording Arts need a minimum cumulative GPA of 3.50)",
+        "A recommendation from the major teacher",
+        "Apply in the academic year of the scheduled 309 jury or junior recital (composition majors: in their junior year) by submitting an application and faculty recommendations to the Office of Academic Affairs by May 1 of that year",
+        "A student's fourth and fifth years of performance or composition study must be with a single studio teacher unless special arrangements are made by the Director of Undergraduate and Graduate Studies",
+        "Students in the BM/MM program are not permitted to pursue more than one MM degree"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Admittance is limited to outstanding performers with excellent academic records. Students who wish to complete a BM in performance or composition and then earn an MM in Musicology, Music Theory Pedagogy, or Performance/Pedagogy are also eligible to apply but may be required to complete additional application requirements. Students typically begin taking MM coursework in their fourth year of study."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Admission requires an average of A- and above in all major lessons and juries and a minimum cumulative GPA of 3.67; students double majoring in Recording Arts need a minimum cumulative GPA of 3.50.",
+  "double_count_policy": "Students admitted to the BM/MM program have 2 semesters of Large Ensemble and Major Lessons waived from the MM requirements.",
+  "source_url": "https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/accelerated-graduate-degrees/five-year-bm-mm-program/",
+  "retrieved": "2026-07-21",
+  "confidence": "medium",
+  "extraction_issues": [
+    "The catalogue page for this program contains only an 'Admission Requirements' section; it publishes no course-level curriculum, no course codes, no credit totals, and no requirement tables. The degree requirements are those of the student's underlying BM major plus the chosen MM program (with 2 semesters of Large Ensemble and Major Lessons waived from the MM requirements), which live on separate catalogue pages.",
+    "This is an accelerated dual-degree pathway rather than a standalone major with its own course list; 'type' recorded as 'major' per task instruction and 'degree' as 'BM' for the undergraduate portion.",
+    "Page footer identifies the edition as the '2025-2026 JHU Academic Catalogue', so catalog_year is recorded as '2025-26' rather than the requested '2026-27'; the fetched URL is the current live catalogue page.",
+    "Admission requirements were modeled as a requirement group with sub_constraints because no course slots exist to populate."
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": 2,
+  "program": "Natural Sciences Area, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 71,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Science and Math Core Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": null },
+            { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": null },
+          "alternatives": [
+            { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": null },
+          "alternatives": [
+            { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.103", "title": "General Physics I for Biological Science Majors", "credits": null },
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.104", "title": "General Physics/Biology Majors II", "credits": null },
+            { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "AS.030.101 and AS.030.105 (Introductory Chemistry I and Introductory Chemistry Laboratory I) are listed together as one 4-credit row; both must be taken",
+        "AS.030.102 and AS.030.106 (Introductory Chemistry II and Introductory Chemistry Laboratory II) are listed together as one 4-credit row; the single alternative AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab replaces both (it includes lab)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Core totals 26 credits as tabulated (4+4+4+4+4+4+1+1). Per-course credit splits for the chemistry lecture/lab pairs are not stated in the catalogue table; only combined 4-credit rows are given."
+    },
+    {
+      "name": "Science Electives: Science and Math credits at any level",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Courses may be selected from: Behavioral Biology (AS.290.xxx), Biology (AS.020.xxx), Biophysics (AS.250.xxx), Chemistry (AS.030.xxx), Cognitive Science (AS.050.xxx), Earth and Planetary Sciences (AS.270.xxx), Neuroscience (AS.080.xxx), Physics (AS.171.xxx, AS.172.xxx, AS.173.xxx), Psychology (AS.200.xxx), and Mathematics (AS.110.xxx)",
+        "All courses must carry the Science and Data foundational ability tag",
+        "While students typically take these credits at the 100- or 200-level, 300- or 400-level credits not used to fulfill the upper-level science elective credits may be used"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue row: 'Science and Math credits at any level' (footnote 1), 18 credits, under the 'Science Electives' heading."
+    },
+    {
+      "name": "Science Electives: At least five courses of upper-level science electives at the 300- or 400-level in at most 2 departments",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least five courses at the 300- or 400-level",
+        "Courses must be in at most 2 departments; permission to count courses from more than two departments is often granted if the material involved constitutes a coherent program (for example, biochemistry courses from Biology, Biophysics and Chemistry)",
+        "Courses must be offered in the following departments or cross-listed with: Behavioral Biology, Biology, Biophysics, Chemistry, Cognitive Science, Earth & Planetary Sciences, Mathematics (6 cr limit), Neuroscience, Physics & Astronomy, or Psychological & Brain Sciences (6 cr limit)",
+        "All courses must carry the Science and Data foundational ability tag",
+        "Laboratory, research, internship, and independent study courses may not be used",
+        "At the time of catalogue publication, current laboratory courses excluded from the upper-level science course requirement include: AS.020.340, AS.020.315, AS.020.316, AS.020.377, AS.030.306, AS.030.307, AS.030.356, AS.290.303, AS.290.306, AS.250.383, AS.270.355, AS.080.328, and AS.173.308; other laboratory courses may be excluded at any time",
+        "Research, internship, and independent study courses excluded are all courses at the 500-level"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue row (footnote 2), 15 credits, under the 'Science Electives' heading."
+    },
+    {
+      "name": "Humanities and Social Science Electives",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least four courses (at least 3 credits each) of electives at the 300- or 400-level",
+        "In at most 2 departments or cross-listed with a department",
+        "Courses must carry either a Culture and Aesthetics, Citizens and Society, or Ethics and Foundations foundational ability tag",
+        "Courses from these departments, regardless of the foundational ability tag, are excluded from this requirement: Biology, Chemistry, Mathematics, Biophysics, Earth & Planetary Sciences, Public Health Studies, Physics & Astronomy, Neuroscience, Psychological & Brain Sciences, Behavioral Biology, or Cognitive Science"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "12 credits (footnote 3)."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major",
+        "For this major, students would be able to fulfill this requirement by selecting 6 credits of elective courses in the major that are designated as Writing and Communications courses"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "These 6 credits are satisfied within the major's elective coursework (they double-count with elective credits), so they do not add to the 71-credit total."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Students must maintain an overall grade point average of 2.0 in their major. Satisfactory/unsatisfactory graded courses may not count towards major requirements.",
+  "double_count_policy": "Double major restrictions: students majoring in another science major may not double major with the Natural Sciences Area major. These majors are: Behavioral Biology, Biology, Biophysics, Chemistry, Cognitive Science, Earth and Planetary Sciences, Environmental Science, Environmental Studies, Physics, and Neuroscience. Students may also not double major with the Medicine, Science, and Humanities major.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/natural-sciences-area/natural-sciences-area-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue lists AS.030.101 & AS.030.105 and AS.030.102 & AS.030.106 as combined lecture-and-lab rows worth 4 credits each; per-course credit splits are not stated, so those slots carry credits: null and the pairing is recorded in sub_constraints. The alternative AS.030.103 ('w/lab') replaces both the lecture and the lab of the second pair, so it appears as the alternative on both slots.",
+    "The 'Science Electives' heading in the catalogue table covers two credit rows (18 credits any-level, 15 credits upper-level); they are represented here as two separate requirement groups.",
+    "Foundational ability tags (Science and Data; Culture and Aesthetics; Citizens and Society; Ethics and Foundations) are named in prose; the exact Schedule of Classes POS-Tag codes are not given on the page, so pool_tag is null and the tag names are recorded in sub_constraints.",
+    "Credits for 'or' alternatives (e.g. AS.110.108, AS.171.103) are not shown in the catalogue table and are recorded as null.",
+    "Footnote 2 in the catalogue contains an apparent typo ('Neuroscience. Physics & Astronomy'); interpreted as a list separator between Neuroscience and Physics & Astronomy.",
+    "The Writing and Communication in the Major requirement (6 credits) is fulfilled by courses already counting toward major electives, so it is a distinct requirement group but does not add credits beyond the 71 total.",
+    "No term-of-offering (Fall/Spring) information is provided on the requirements page, so offered_terms_known is empty."
+  ]
+}

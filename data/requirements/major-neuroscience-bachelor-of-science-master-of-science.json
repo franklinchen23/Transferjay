@@ -1,0 +1,142 @@
+{
+  "schema_version": 2,
+  "program": "Neuroscience, Bachelor of Science/Master of Science",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 43,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Requirements for the BS/MS Degree (admission prerequisites)",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum 3.5 GPA in all required courses for the undergraduate major and cumulative GPA of 3.5 (prior to applying)",
+        "Completion of all courses required, including 6 credits of research, for the JHU BS degree in Neuroscience (prior to applying)",
+        "Completion of all BS degree requirements including University Degree Requirements, BS in Neuroscience Requirements, 100 credits completed at JHU and 120 minimum total credits must be completed prior to matriculating into the program the first semester"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Current JHU undergraduate Neuroscience majors apply in their junior or senior year. This master's degree is only open to current Johns Hopkins University undergraduate students pursuing a major in neuroscience. Students in the BS/MS program must complete all requirements for the BS degree in neuroscience, as well as a total of 43 credits of advanced and specialized courses to complete the MS degree."
+    },
+    {
+      "name": "Advanced Seminars in Neuroscience (6 credits)",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": { "code": "AS.080.411", "title": "Advanced Seminar: Neuroscience I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.080.412", "title": "Advanced Seminar: Neuroscience II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.080.413", "title": "Advanced Seminar: Neuroscience III", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "AS.080.411 is for students in the 1st semester of the BS/MS Program",
+        "AS.080.412 is for students in the 2nd semester of the BS/MS Program",
+        "AS.080.413 is for students in the 3rd semester of the BS/MS Program"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The Advanced Seminar in Neuroscience is offered in the fall and spring terms. Heading states 6 credits total although three 3-credit sections are listed (which sections are taken depends on the student's semester in the program; the program can be completed in 4, 4.5, or 5 years)."
+    },
+    {
+      "name": "Final Spring Courses (12 credits)",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "12 credits of additional advanced course work at the 300-level or above",
+        "Courses must be related to the study of neuroscience and ideally focused on the student's concentration of study and area of research",
+        "Students may choose courses from the approved list of undergraduate advanced courses",
+        "Up to six additional credits of the Advanced Seminar in Neuroscience, and/or statistics courses, graduate courses and seminars may be taken with the approval of the program director"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "No specific course list is enumerated on the catalogue page for this group; it references the approved list of undergraduate advanced courses for the Neuroscience major."
+    },
+    {
+      "name": "Mentored Research (24 credits)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.080.850", "title": "Mentored Research: Neuroscience I", "credits": 9 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.080.851", "title": "Mentored Research: Neuroscience", "credits": 6 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.080.852", "title": "Mentored Research: Neuroscience II", "credits": 9 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must complete nine credits of research in a spring academic term, six in the summer and an additional nine in the fall (24 credits total during the research year)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "BS/MS Thesis Project, AS.080.660 (1 credit)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.080.660", "title": "BS/MS Thesis Project", "credits": 1 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Taken after completing the research year; a one-credit independent study course intended to track the progress and defense of the student's final research project"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Writing Requirement",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "BS/MS students prepare a research proposal for admission to the program",
+        "A thesis in scientific journal article format is required",
+        "Students are required to write one brief (~10 double-spaced pages) review paper in each semester of their research year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Writing is an integral part of scientific work; one aim of the mentored research year is to train students in scientific writing."
+    }
+  ],
+  "offered_terms_known": {
+    "AS.080.411": "Fall and Spring",
+    "AS.080.412": "Fall and Spring",
+    "AS.080.413": "Fall and Spring"
+  },
+  "gpa_rules": "For admission: a minimum 3.5 GPA in all required courses for the undergraduate Neuroscience major and a cumulative GPA of 3.5.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/neuroscience/neuroscience-bachelor-science-master/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "degree is recorded as 'BS' but the program confers both a BS and an MS; the schema's degree enum has no combined BS/MS value.",
+    "total_credits_required = 43 refers to the additional advanced/specialized credits for the MS portion beyond the completed BS degree; the BS itself requires 120 minimum total credits (100 completed at JHU) prior to matriculation into the program.",
+    "Advanced Seminars group: heading says 6 credits but three 3-credit seminar sections are listed with footnotes tying each to a program semester (1st/2nd/3rd); the catalogue does not explicitly state which sections count toward the 6 credits, so rule was modeled as choose_n_credits with n=6.",
+    "Final Spring Courses (12 credits) references an 'approved list of undergraduate advanced courses' that is not itemized on this page, so that group has no slots.",
+    "The 'offered in the fall and spring terms' statement applies to the Advanced Seminar in Neuroscience generically; it was applied to all three section codes AS.080.411/412/413.",
+    "Undergraduate BS-in-Neuroscience major requirements are incorporated by reference ('all requirements for the BS degree in neuroscience') but are listed on the separate Neuroscience BS catalogue page, not on this BS/MS page."
+  ]
+}

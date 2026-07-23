@@ -1,0 +1,56 @@
+{
+  "schema_version": 2,
+  "program": "Anthropology, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "catalog_year": "2026-27",
+  "total_credits_required": 18,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Required Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.070.132", "title": "Invitation to Anthropology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.070.317", "title": "Methods", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Anthropology Electives",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Two 100-400 level courses in the Anthropology Department (6 credits)",
+        "Two 300-400 level courses in the Anthropology Department (6 credits)",
+        "One cross-listed course taught outside the Anthropology Department may apply towards the minor; otherwise, all courses must be AS.070.xxx"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Only one course taken at another institution that is not directly equivalent to a JHU course may apply towards the minor, and it requires permission of the Director of Undergraduate Studies. If such a transfer course is accepted, the student may not also use a cross-listed course."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Minors must receive a grade of C or better in all courses applying towards the minor requirements. All courses for the minor must be taken for a letter grade (no satisfactory/unsatisfactory grading).",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/anthropology/anthropology-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The two elective rows (two 100-400 level courses and two 300-400 level courses) appear under a single 'Anthropology Electives' area header in the catalogue table; they are modeled as one group of 4 courses with level sub-constraints rather than two separate groups.",
+    "Elective courses are defined by department/level pool (AS.070.xxx at stated levels), not an enumerated course list, so slots are empty for that group.",
+    "The cross-listed-course allowance and the transfer-course allowance are mutually exclusive per catalogue text (only one of the two may be used)."
+  ]
+}

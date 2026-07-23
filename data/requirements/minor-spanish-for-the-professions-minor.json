@@ -1,0 +1,86 @@
+{
+  "program": "Spanish for the Professions, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 18,
+  "requirement_groups": [
+    {
+      "name": "Pre-Requisites to Minor Requirements (or appropriate placement)",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.210.111", "title": "Spanish Elements I", "credits": 4 },
+        { "code": "AS.210.112", "title": "Spanish Elements II", "credits": 4 },
+        { "code": "AS.210.211", "title": "Intermediate Spanish I", "credits": 3 },
+        { "code": "AS.210.212", "title": "Intermediate Spanish II", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Table 'Total Credits: 14'. These are pre-requisites to the minor (satisfied by coursework or appropriate placement) and do not count in the 18-credit minor total. All students must take the Spanish language placement exam before registering for a Spanish course. Speakers with prior proficiency should consult the Spanish Language Program Director about waivers; a waived language course may not substitute for one of the six required courses of the minor."
+    },
+    {
+      "name": "Minor Requirements - Advanced Spanish I",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.210.311", "title": "Advanced Spanish I", "credits": 3 }
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Footnote 1: If AS.210.311 is waived, courses numbered 215.1xx-4xx, 211.xxx with POS-Tag GRLL-SPAN, or 210.3xx-4xx taught in Spanish apply here. The 210 courses that currently apply are: AS.210.312 Advanced Spanish II, AS.210.313 Medical Spanish, AS.210.314 Spanish for International Commerce, AS.210.315 Spanish for International Relations, AS.210.316 Advanced Spanish Conversation, AS.210.317 Adv Spanish Composition, AS.210.318 Spanish for Engineering, AS.210.319 Spanish for Public Health, AS.210.411 Contacts and Contrasts in Spanish for the Professions, and AS.210.412 Community Based Learning - Spanish Language Practicum. Program-wide: a maximum of 6 credits can be transferred from Spanish and Portuguese Section-approved Study Abroad programs; outside courses not directly equivalent to a JHU course require permission of the Director of the Spanish and Portuguese Undergraduate Studies."
+    },
+    {
+      "name": "Minor Requirements - Professional Spanish course (AS.210.313 or AS.210.314 or AS.210.315 or AS.210.318 or AS.210.319)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.210.313", "title": "Medical Spanish", "credits": 3 },
+        { "code": "AS.210.314", "title": "Spanish for International Commerce", "credits": 3 },
+        { "code": "AS.210.315", "title": "Spanish for International Relations", "credits": 3 },
+        { "code": "AS.210.318", "title": "Spanish for Engineering", "credits": 3 },
+        { "code": "AS.210.319", "title": "Spanish for Public Health", "credits": 3 }
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Catalogue table lists AS.210.313 with 'or' alternatives AS.210.314, AS.210.315, AS.210.318, AS.210.319 filling one 3-credit slot. The table prints 3 credits only on the AS.210.313 row; the 'or' rows show no credit value (3 credits inferred for each alternative from the slot)."
+    },
+    {
+      "name": "Minor Requirements - Contacts and Contrasts in Spanish for the Professions and Community Based Learning - Spanish Language Practicum",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.210.411", "title": "Contacts and Contrasts in Spanish for the Professions", "credits": 3 },
+        { "code": "AS.210.412", "title": "Community Based Learning - Spanish Language Practicum", "credits": 3 }
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Both courses are individually required rows in the 'Minor Requirements' table."
+    },
+    {
+      "name": "One course AS.215.1xx-4xx (in Spanish) or AS.210.3xx-4xx (in Spanish)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "3 credits. Footnote 2: The AS.210.xxx courses that apply here currently include: AS.210.312 Advanced Spanish II, AS.210.313 Medical Spanish, AS.210.314 Spanish for International Commerce, AS.210.315 Spanish for International Relations, AS.210.316 Advanced Spanish Conversation, AS.210.317 Adv Spanish Composition, AS.210.318 Spanish for Engineering, AS.210.319 Spanish for Public Health, AS.210.411 Contacts and Contrasts in Spanish for the Professions, and AS.210.412 Community Based Learning - Spanish Language Practicum. One course taught in English (MLL-ENGL POS-Tag) may be counted towards the minor requirements with the authorization of the Director of the Spanish and Portuguese Undergraduate Studies."
+    },
+    {
+      "name": "One course AS.215.4xx",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "3 credits. Any AS.215.4xx-level course; no specific course list enumerated in the catalogue table."
+    }
+  ],
+  "gpa_rules": "All minor requirements must be completed with a grade of C or better and may not be taken satisfactory/unsatisfactory.",
+  "double_count_policy": "Footnote 3: Note that courses follow the normal rules for all majors/minors and can only apply one time within the minor.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/modern-languages-literatures/spanish-professions-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Task template gave the output directory and 'retrieved' value as the literal string 'undefined'; file was written to the 'undefined' folder under the working directory as instructed, and 'retrieved' was filled with the actual fetch date 2026-07-21.",
+    "The catalogue's single 'Minor Requirements' table (Total Credits: 18) was split into five normalized groups to preserve its required-course and 'or'-choice structure; group names beyond the two table headings are descriptive.",
+    "Credits for the 'or' alternatives AS.210.314/315/318/319 are not printed on their table rows; 3 credits each was inferred from the 3-credit slot they fill.",
+    "The two wildcard slots (AS.215.1xx-4xx or AS.210.3xx-4xx in Spanish; AS.215.4xx) have no enumerated course lists in the table itself; the currently applying AS.210 courses from footnote 2 are recorded in notes.",
+    "Program-wide policies not fitting the schema were recorded in group notes: max 6 transfer credits from Section-approved Study Abroad; non-equivalent outside courses need Director permission; one English-taught (MLL-ENGL) course may count with Director authorization; native speakers should consult the Director.",
+    "Catalogue edition is 2026-27; WebFetch could not see the requirements content (JS-tabbed page), so the raw HTML of the same URL was downloaded and the #requirementstext container parsed directly."
+  ]
+}

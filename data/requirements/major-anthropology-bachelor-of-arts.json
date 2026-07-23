@@ -1,0 +1,68 @@
+{
+  "program": "Anthropology, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": 44,
+  "requirement_groups": [
+    {
+      "name": "Required Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.070.132", "title": "Invitation to Anthropology", "credits": 3 },
+        { "code": "AS.070.273", "title": "Ethnographies", "credits": 3 },
+        { "code": "AS.070.317", "title": "Methods", "credits": 3 },
+        { "code": "AS.070.419", "title": "Logic of Anthropological Inquiry", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Majors must receive a grade of C or better in all major requirements and no major requirements may be taken satisfactory/unsatisfactory."
+    },
+    {
+      "name": "Anthropology Electives: Two 100-400 level courses in the Anthropology Department",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "6 credits. Footnote 1: One cross-listed course taught outside the Anthropology Department may apply towards the major. With permission, one independent study may apply towards the major. Senior Honors Essay courses do not apply here. Each course must be at least three credits."
+    },
+    {
+      "name": "Anthropology Electives: Four 300- or 400-level courses in the Anthropology Department",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "12 credits. Same footnote 1 constraints as other Anthropology electives: one cross-listed course taught outside the department may apply; with permission, one independent study may apply; Senior Honors Essay courses do not apply; each course must be at least three credits."
+    },
+    {
+      "name": "Foreign Language",
+      "rule": "choose_n_credits",
+      "n": 14,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Foreign language through the second semester of the intermediate level (14 credits). Native speakers of another language, or those fluent in a language not taught at the University, can devise a plan to meet this requirement in consultation with the department. Footnote 2: Languages taught at JHU that will apply towards this requirement currently include: American Sign Language, Ancient Greek, Arabic, Chinese, French, German, Hebrew, Hindi, Italian, Japanese, Korean, Latin, Portuguese, Russian, Spanish, Yiddish."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication Foundational Ability coursework in one major. For this major, students would be able to fulfill this requirement by completing the required courses of the major that are designated as Writing and Communication courses."
+    }
+  ],
+  "gpa_rules": "Majors must receive a grade of C or better in all major requirements and no major requirements may be taken satisfactory/unsatisfactory. Honors thesis: students with at least a 3.5 major GPA by their junior year are encouraged to write a senior thesis by registering for the two-semester Senior Essay (AS.070.561 Senior Essay-Fall and AS.070.562 Senior Essay - Spring) under the guidance of a faculty mentor.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/anthropology/anthropology-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Transfer credit policy is stated major-wide rather than per group: 'Only with permission of the director of undergraduate studies may students use one class taken at another institution not directly equivalent to a JHU course towards the major. Students must take completed course materials to the director of undergraduate studies to discuss if a non-equivalent transfer course can apply towards the major.' Per-group allows_transfer_credit set to null accordingly.",
+    "The catalogue states the major totals '44 credits (14 courses) in Anthropology and foreign language through the intermediate level'; the 14-course count includes the foreign language sequence.",
+    "Elective groups list no specific course codes in the catalogue (any Anthropology Department courses at the stated levels qualify), so their courses arrays are empty.",
+    "The Writing and Communication requirement is described as fulfilled by the major's own Writing-designated required courses; it overlaps rather than adds credits, and its 6 credits are not additive to the 44-credit total.",
+    "No explicit double-counting policy (with other majors/minors) is stated on the page.",
+    "Output directory was specified as the literal string 'undefined' by the calling workflow; file written to D:\\Transfer tool\\undefined\\major-anthropology-bachelor-of-arts.json.",
+    "The template's 'retrieved' field was specified as the literal 'undefined'; the actual retrieval date 2026-07-21 was used instead."
+  ]
+}

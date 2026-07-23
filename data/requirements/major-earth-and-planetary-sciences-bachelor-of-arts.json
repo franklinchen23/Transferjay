@@ -1,0 +1,88 @@
+{
+  "program": "Earth and Planetary Sciences, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "EPS Core Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.270.224", "title": "Oceans & Atmospheres", "credits": 3 },
+        { "code": "AS.270.220", "title": "The Dynamic Earth: An Introduction to Geology", "credits": 3 },
+        { "code": "AS.270.221", "title": "The Dynamic Earth Laboratory", "credits": 2 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "All courses must be taken for a letter grade; students must earn a grade of C- or better to apply the course to the major. Courses taken at another institution that are not directly equivalent to a JHU course may not apply towards these requirements without permission of the Director of Undergraduate Studies."
+    },
+    {
+      "name": "EPS Elective Courses",
+      "rule": "choose_n_courses",
+      "n": 5,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "No specific courses enumerated; level-based rules: (a) One course at the 100-level or above (1-3 credits); (b) Four courses at the 300-level or above (at least 3 credits each; 12 credits). Electives are EPS courses numbered AS.270.xxx. Footnote 1: Only one environmental studies course numbered AS.271.xxx may apply towards the EPS major. Courses taken at another institution that are not directly equivalent to a JHU course may not apply towards these EPS elective course requirements without permission of the Director of Undergraduate Studies. Overall the department requires a total of 9-11 credits at the 100-level or above and 12 credits at the 300-level or above in Earth, planetary, and environmental sciences (numbered AS.270.xxx)."
+    },
+    {
+      "name": "Other Science & Math Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+        { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null },
+        { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": 4 },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": null },
+        { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": null },
+        { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+        { "code": "AS.171.103", "title": "General Physics I for Biological Science Majors", "credits": null },
+        { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null },
+        { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+        { "code": "AS.171.104", "title": "General Physics/Biology Majors II", "credits": null },
+        { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Or-alternatives: Calculus I = AS.110.106 or AS.110.108; Calculus II = AS.110.107 or AS.110.109 or AS.110.113; Physics I = AS.171.101 or AS.171.103 or AS.171.107; Physics II = AS.171.102 or AS.171.104 or AS.171.108. The catalogue table does not display credit values on the 'or' alternative rows (credits set to null for those); the Sample Program of Study on the same page shows AS.110.108 and AS.110.109 at 4 credits each."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [
+        { "code": "AS.270.510", "title": "Senior Honors Thesis", "credits": 6 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication Foundational Ability coursework in one major. Option 1: Select 6 credits of elective courses in the major that are designated as Writing and Communications courses. Option 2: Complete a senior thesis in the major, enrolling in AS.270.510 for 6 credits over 2 semesters in senior year; prospective thesis advisors should be contacted in junior year (the DUS can assist in finding a thesis advisor). The 6-credit value on AS.270.510 reflects the stated total over 2 semesters, not a per-semester credit value."
+    },
+    {
+      "name": "Other courses recommended to enrich the educational background of the major",
+      "rule": null,
+      "n": null,
+      "courses": [
+        { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 },
+        { "code": "AS.020.151", "title": "General Biology I", "credits": 3 },
+        { "code": "AS.020.152", "title": "General Biology II", "credits": 3 },
+        { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "RECOMMENDED ONLY - not required for the major. List also includes non-coded recommendations: 'Laboratory courses in the natural sciences' and 'Courses in Environmental Studies (AS.271.xxx) and/or Environmental Engineering (EN.570.xxx)'."
+    }
+  ],
+  "gpa_rules": "All courses must be taken for a letter grade, and students must earn a grade of C- or better to apply the course to the major. Honors in the major: earn a GPA of 3.50 or higher in the major requirements by the end of the senior year; complete 6 credits of AS.270.510 Senior Honors Thesis over two or more semesters (grade of B or better in the first 3 credits to register for additional thesis credits; B+ or better in the final semester to qualify for honors); complete a senior thesis research project rated very good or excellent by the thesis committee; and present the thesis orally in the Department of Earth and Planetary Sciences.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/earth-planetary-science/earth-planetary-sciences-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalogue lists 'Total Credits 40-42' (a range) for the major requirements table, so total_credits_required is null; the Sample Program of Study totals 42 credits.",
+    "The 'or' alternative rows in the Other Science & Math Courses table do not display credit values in the catalogue; those credits are recorded as null rather than inferred.",
+    "EPS Elective Courses group enumerates no specific courses in the catalogue (level-based rules only); modeled as choose_n_courses with n=5 (one at 100-level or above, four at 300-level or above).",
+    "Writing and Communication requirement is an either/or (6 credits of W&C-designated major electives OR AS.270.510 senior thesis); the normalized 'choose_n_credits n=6' shape cannot fully express the two options, see group notes. Catalogue does not state whether Option 1 courses may double count toward the EPS elective requirement.",
+    "The final 'recommended' group is explicitly not required; it is included for completeness with rule=null.",
+    "No explicit double-counting policy between majors/minors is stated on this page; the only cap stated is at most one AS.271.xxx course counted as an EPS elective.",
+    "Catalogue edition is 2026-27. The 'retrieved' field was specified as 'undefined' by the calling workflow; the actual fetch date 2026-07-21 was recorded instead.",
+    "Output directory 'undefined' was taken literally from the task instructions (likely a templating variable that failed to resolve upstream)."
+  ]
+}

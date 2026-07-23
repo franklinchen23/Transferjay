@@ -1,0 +1,105 @@
+{
+  "program": "Chemistry, Bachelor of Science",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BS",
+  "total_credits_required": 70,
+  "requirement_groups": [
+    {
+      "name": "Core Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+        { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 },
+        { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 },
+        { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": 1 },
+        { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null },
+        { "code": "AS.030.205", "title": "Introductory Organic Chemistry I", "credits": 4 },
+        { "code": "AS.030.206", "title": "Introductory Organic Chemistry II", "credits": 4 },
+        { "code": "AS.030.212", "title": "Honors Organic Chemistry II", "credits": null },
+        { "code": "AS.030.227", "title": "Chemical Chirality: An Introduction in Organic Chem. Lab, Techniques", "credits": 3 },
+        { "code": "AS.030.225", "title": "Introductory Organic Chemistry Laboratory", "credits": null },
+        { "code": "AS.030.228", "title": "Intermediate Organic Chemistry Laboratory", "credits": 3 },
+        { "code": "AS.030.301", "title": "Physical Chemistry I", "credits": 3 },
+        { "code": "AS.030.302", "title": "Physical Chemistry II", "credits": 3 },
+        { "code": "AS.030.449", "title": "Chemistry of Inorganic Compounds", "credits": 3 },
+        { "code": "AS.030.356", "title": "Advanced Inorganic Lab", "credits": 3 },
+        { "code": "AS.030.246", "title": "Quantitative Analytical Chemistry and Spectroscopy lab", "credits": 3 },
+        { "code": "AS.030.307", "title": "Physical Chemistry and Instrumentation Lab", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Alternatives within this group: AS.030.102 & AS.030.106 (listed as 4 credits combined) may be replaced by AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab; AS.030.206 may be replaced by AS.030.212 Honors Organic Chemistry II; AS.030.227 may be replaced by AS.030.225 Introductory Organic Chemistry Laboratory. AS.030.101 & AS.030.105 are listed as 4 credits combined. Footnotes: (1) AS.030.227 is a fall-only course recommended for chemistry and prospective chemistry majors. (2) AS.030.449 must be completed before AS.030.356 Advanced Inorganic Lab. (3) AS.030.246 is only offered in the fall semester; AS.030.307 is only offered in the spring semester. Lecture and laboratory courses should be taken in sequence; in particular, AS.030.228 must be taken before AS.030.356. Courses taken at another institution that are not directly equivalent to a JHU course may not apply towards these requirements without permission of the Director of Undergraduate Studies.",
+      "or_alternatives": [
+        { "primary": "AS.030.102 & AS.030.106", "alternatives": ["AS.030.103"] },
+        { "primary": "AS.030.206", "alternatives": ["AS.030.212"] },
+        { "primary": "AS.030.227", "alternatives": ["AS.030.225"] }
+      ]
+    },
+    {
+      "name": "Courses Outside the Department",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+        { "code": "AS.171.103", "title": "General Physics I for Biological Science Majors", "credits": null },
+        { "code": "AS.171.105", "title": "Classical Mechanics I", "credits": null },
+        { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null },
+        { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+        { "code": "AS.173.115", "title": "Classical Mechanics Laboratory", "credits": null },
+        { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+        { "code": "AS.171.104", "title": "General Physics/Biology Majors II", "credits": null },
+        { "code": "AS.171.106", "title": "Electricity and Magnetism I", "credits": null },
+        { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null },
+        { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 },
+        { "code": "AS.173.116", "title": "Electricity and Magnetism Laboratory", "credits": null },
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+        { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": null },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+        { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": null },
+        { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Six required slots, each satisfiable by listed alternatives: Physics I (AS.171.101 or AS.171.103 or AS.171.105 or AS.171.107, 4 cr); Physics Lab I (AS.173.111 or AS.173.115, 1 cr); Physics II (AS.171.102 or AS.171.104 or AS.171.106 or AS.171.108, 4 cr); Physics Lab II (AS.173.112 or AS.173.116, 1 cr); Calculus I (AS.110.108 or AS.110.106, 4 cr); Calculus II (AS.110.109 or AS.110.107 or AS.110.113, 4 cr). Students should complete both physics and organic chemistry by the end of the sophomore year to allow maximum flexibility in choosing electives.",
+      "or_alternatives": [
+        { "primary": "AS.171.101", "alternatives": ["AS.171.103", "AS.171.105", "AS.171.107"] },
+        { "primary": "AS.173.111", "alternatives": ["AS.173.115"] },
+        { "primary": "AS.171.102", "alternatives": ["AS.171.104", "AS.171.106", "AS.171.108"] },
+        { "primary": "AS.173.112", "alternatives": ["AS.173.116"] },
+        { "primary": "AS.110.108", "alternatives": ["AS.110.106"] },
+        { "primary": "AS.110.109", "alternatives": ["AS.110.107", "AS.110.113"] }
+      ]
+    },
+    {
+      "name": "Advanced Elective Courses",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Two sub-requirements totaling 12 credits: (a) Three credits of advanced chemistry courses beyond AS.030.305-AS.030.306 (footnote 4: none of the advanced course requirements may be fulfilled with research; courses numbered between AS.030.307 and AS.030.457 apply here, along with biochemistry course offerings AS.020.305 and AS.250.315). (b) Nine credits of advanced chemistry courses, or science electives at the 300-level or higher approved by a Department of Chemistry advisor, and/or mathematics beyond Calculus II (footnote 5: any graded course worth 3 credits or more at the 300- or 400-level in Biology (020), Biophysics (250), Chemistry (030), Earth and Planetary Sciences (270), Neuroscience (080), and Physics (171) will fulfill this requirement; it also includes Math (AS.110) and Applied Math and Statistics (EN.553) courses at the 200- through 400-level). Note: one biochemistry course - AS.020.305 Biochemistry or AS.250.315 Biochemistry I - is required for the American Chemical Society Degree."
+    },
+    {
+      "name": "Writing in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication Foundational Ability coursework in one major. For this major, students would be able to fulfill this requirement by completing AS.030.356 Advanced Inorganic Lab, a required 3 credit course of the major, and by selecting one of their electives (at least 3 credits) for the major that is designated as a Writing and Communications course."
+    }
+  ],
+  "gpa_rules": "Majors must complete all courses required for the major for a letter grade and receive a grade of C- or higher. Honors in Chemistry may be achieved by one of two paths: (1) a GPA of 3.75 or higher in (N) and (Q) courses; or (2) a 3.5 GPA in (N) and (Q) courses with at least 2 semesters of research with a Chemistry faculty member or an approved advisor, plus a written research summary, the Honors Clearance form, and the GPA worksheet submitted to the Director of Undergraduate Studies.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/chemistry/chemistry-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalogue table lists AS.030.101 & AS.030.105 and AS.030.102 & AS.030.106 as combined 4-credit rows; the 3+1 credit split per course was taken from the Sample Program of Study on the same catalogue page.",
+    "The catalogue table does not print credit values on 'or'-alternative rows (e.g. AS.030.103, AS.030.212, AS.171.103); credits for those courses are set to null rather than inferred.",
+    "The 'Advanced Elective Courses' group is expressed in the catalogue as two credit-count rows (3 credits + 9 credits) with footnoted eligibility rules rather than a fixed course list; represented as choose_n_credits n=12 with both sub-rules transcribed in notes.",
+    "The schema's course objects cannot natively express 'or' alternatives, so a supplemental 'or_alternatives' key was added to groups 1 and 2; alternatives are also listed as course entries and described in notes.",
+    "'Writing in the Major' is a university foundational-abilities requirement described on the program page; it is included as a requirement group for completeness though it is not part of the 70-credit course list table.",
+    "Transfer credit policy is conditional (courses not directly equivalent to a JHU course require Director of Undergraduate Studies permission), so allows_transfer_credit is null with the policy text in notes.",
+    "The task template supplied the output directory and retrieved date as the literal string 'undefined'; the file was written to an 'undefined' directory under the working directory as instructed, and 'retrieved' was set to the actual fetch date 2026-07-21.",
+    "Total of 70 credits is as stated by the catalogue's 'Total Credits' row; the page does not state an overall university total (e.g. 120) on this program page."
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "program": "History of Science, Medicine, and Technology, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 54,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Survey Courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        {
+          "primary": { "code": "AS.140.105", "title": "History of Medicine", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.140.106", "title": "History of Modern Medicine", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.140.301", "title": "History of Science: Antiquity To Renaissance", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.140.302", "title": "Rise Of Modern Science", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.140.321", "title": "Scientific Revolution", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Select two of the five listed courses for a total of 6 credits",
+        "Each course must be at least 3 credits"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Other courses might serve to fulfill the survey course requirement with permission of the Director of Undergraduate Studies. Transfer courses not directly equivalent to a JHU course require permission of the Director of Undergraduate Studies."
+    },
+    {
+      "name": "Additional History of Science, Medicine & Technology Courses (any level)",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Two history of science, medicine & technology courses at any level (6 credits)",
+        "Courses that apply must be offered by the department (AS.140.xxx) or cross-listed by it",
+        "AS.140.411 Senior Research Seminar and AS.140.412 Research Seminar may not be used towards this requirement",
+        "Each course must be at least 3 credits",
+        "Program-wide: at least 15 of the combined 54 credits in the major must be above the 300-level, and at least 9 of those 15 credits must be for history of science, medicine, or technology courses"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Part of the 24 total credits of history of science, medicine, and technology coursework required. Transfer courses not directly equivalent to a JHU course require permission of the Director of Undergraduate Studies."
+    },
+    {
+      "name": "Additional History of Science, Medicine & Technology Courses (300-level or above)",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Four 300-level or above history of science, medicine & technology courses (12 credits)",
+        "Courses that apply must be offered by the department (AS.140.xxx) or cross-listed by it",
+        "AS.140.411 Senior Research Seminar and AS.140.412 Research Seminar may not be used towards this requirement",
+        "Each course must be at least 3 credits"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Part of the 24 total credits of history of science, medicine, and technology coursework required. Prose summary of the major states the 24 credits must include 'four additional courses above the 100-level', while the course list table specifies '300-level or above'; the table wording is used here. Transfer courses not directly equivalent to a JHU course require permission of the Director of Undergraduate Studies."
+    },
+    {
+      "name": "Science, Math, or Engineering Courses (Science & Data Foundational Ability Tag)",
+      "rule": "choose_n_credits",
+      "n": 30,
+      "slots": [],
+      "pool_tag": "Science & Data",
+      "sub_constraints": [
+        "Nine credits must be 200-level or higher Science & Data courses (at least nine credits above the 100-level)",
+        "Twenty-one credits of Science & Data courses at any level",
+        "Laboratory courses in science count toward this requirement",
+        "Each course must be at least 3 credits"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Courses must carry the Science & Data foundational abilities tag (science, engineering, and mathematics courses). Calculus I is strongly recommended. Transfer courses not directly equivalent to a JHU course require permission of the Director of Undergraduate Studies."
+    },
+    {
+      "name": "Writing and Communication Foundational Ability Coursework",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": "Writing and Communication",
+      "sub_constraints": [
+        "At least 6 credits of Writing and Communication foundational ability coursework in one major"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "May be fulfilled by selecting two elective courses in the major that are designated as Writing and Communications courses; these credits overlap with the other requirement groups and are not additive to the 54-credit total."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "A minimum grade of C- is necessary in all courses applied toward the requirements of the major, and requirements may not be taken satisfactory/unsatisfactory. Departmental honors: conferred if a student has a GPA of 3.5 or better in major requirements and receives a grade of A- or better on the honors thesis (AS.140.411 Senior Research Seminar and AS.140.412 Research Seminar, taken in the final year; requires outstanding recommendations from two department members).",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/history-science-technology/history-science-medicine-technology-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Credits for the five listed survey courses are not shown in the catalogue course list table (only the group total of 6 credits); per-course credits left null. The catalogue states each course must be at least 3 credits.",
+    "Prose description says the 24 HSMT credits must include 'at least two survey courses and four additional courses above the 100-level', while the course list table requires the four additional courses to be '300-level or above'; the stricter table wording was used for the requirement group.",
+    "Prose states 'At least 15 of the combined total of 54 credits in the major must be above the 300-level, and at least nine of those fifteen credits must be for history of science, medicine, or technology courses' — 'above the 300-level' likely means 300-level or above given the table wording; transcribed as written in sub_constraints.",
+    "The Writing and Communication 6-credit requirement can be satisfied by courses already counted in other groups, so requirement group credits are not strictly additive (54 total credits for the major).",
+    "The survey course requirement may be fulfilled by other courses with permission of the Director of Undergraduate Studies (open-ended alternatives not enumerable).",
+    "Pool tags 'Science & Data' and 'Writing and Communication' are JHU foundational-abilities tags as worded in the catalogue, not Schedule of Classes POS-Tag codes.",
+    "Students in their senior year may take graduate courses with permission (not modeled as a group)."
+  ]
+}

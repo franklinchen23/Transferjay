@@ -1,0 +1,45 @@
+{
+  "program": "Historical Performance, Minor",
+  "type": "minor",
+  "school": "Peabody",
+  "degree": null,
+  "total_credits_required": 12,
+  "requirement_groups": [
+    {
+      "name": "Applied Historical Performance Enrollments",
+      "rule": "choose_n_credits",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must take at least four credits in applied historical performance, including such courses as Baroque Flute Class, Baroque Violin, Viola da gamba, or Cello, and many others. Minor lessons are available and would fulfill the applied music requirement but are not required. Students taking minor lessons will incur the minor lesson fee for each semester of study. The catalogue lists this as a credit category, not specific course codes."
+    },
+    {
+      "name": "Applied Historical Performance Ensembles",
+      "rule": "choose_n_credits",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must play in Historical Performance Ensembles until earning at least four credits. The catalogue lists this as a credit category, not specific course codes."
+    },
+    {
+      "name": "Historical Performance Elective Coursework",
+      "rule": "choose_n_credits",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must earn at least four credits in Historical Performance coursework chosen in consultation with the faculty. The catalogue lists this as a credit category, not specific course codes."
+    }
+  ],
+  "gpa_rules": "Per the Peabody Minor Programs page (linked from this program's requirements): once admitted to the minor, students must maintain good standing in the major area and a 3.33 cumulative GPA (the 3.5 cumulative GPA threshold applies only to Directed Studies or a minor at another JHU school).",
+  "double_count_policy": "Not stated on the program page. General Peabody minor policies note: students may have only one minor; students with minors may not exceed enrollment in 25 credits each semester; successful completion of a minor will not appear on a diploma but will appear on the final transcript.",
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/historical-performance-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue's Course List table contains only three credit-category rows (Applied Historical Performance Enrollments 4, Applied Historical Performance Ensembles 4, Historical Performance Elective Coursework 4; Total Credits 12) with no individual course codes, titles, or per-course credits, so the courses arrays are empty.",
+    "Example applied courses (Baroque Flute Class, Baroque Violin, Viola da gamba, Cello) are named in prose without course codes and are recorded in notes only.",
+    "GPA rule and general minor policies were taken from the linked Peabody 'Minor Programs' page (https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/minors/), not from the program page itself.",
+    "Application timing per the Minor Programs page: students may apply beginning in the fourth semester of study and by the end of the penultimate semester.",
+    "Output directory 'undefined' was specified by the task template; the retrieved date was not provided by the template so the actual fetch date (2026-07-21) was used."
+  ]
+}

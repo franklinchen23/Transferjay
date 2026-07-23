@@ -1,0 +1,253 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Music in Performance - Guitar",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2026-27",
+  "total_credits_required": 133,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Major Area",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.100.100", "title": "Major Lesson 1 HR", "credits": 32 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.470.109", "title": "Guitar 109 Jury", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.470.209", "title": "Guitar 209 Jury", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.470.309", "title": "Guitar Junior Recital", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.470.701", "title": "Guitar Recital (UG)", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.910.xxx", "title": "Large Ensemble", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.950.541", "title": "Guitar Ensemble", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.950.542", "title": "Guitar Ensemble", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.100.100 Major Lesson 1 HR: eight (8) semesters required; 4 credits per semester, 32 credits total; must remain enrolled in one-hour major lessons for all eight semesters",
+        "PY.470.109 & PY.470.209: catalogue lists the two juries as a combined 2-credit sequence (1 credit each per the Sample Program of Study)",
+        "PY.910.xxx Large Ensemble: two (2) semesters required, 4 credits total (2 credits per semester per the Sample Program of Study)",
+        "PY.950.541 & PY.950.542 Guitar Ensemble: eight (8) semesters required, 8 credits total (1 credit per semester; 541 taken in fall semesters, 542 in spring semesters per the Sample Program of Study)",
+        "Guitar majors perform a junior recital at the end of the third year; it takes the place of, and is recorded under the same course number as, the 309 jury (common BM rule)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "A graduation recital or comparable capstone project is required of all degree candidates. Every undergraduate performance major must play a departmental jury for credit by the end of each school year."
+    },
+    {
+      "name": "The Breakthrough Curriculum",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.123.111", "title": "Exploring Arts Careers", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.123.311", "title": "Building a Brand and Portfolio", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.123.312", "title": "Pitching Your Creative Idea (UG)", "credits": 2 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.123.111 Exploring Arts Careers is begun in the second year (may be taken either semester sophomore year per the Sample Program of Study)",
+        "PY.123.311 and PY.123.312 are taken in the third year of study (common BM rule)",
+        "Students may attempt to test out of the Building a Brand and Portfolio requirement (information from the LAUNCHPad office)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Supportive Courses in Music",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.715.123", "title": "Ear Training 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.124", "title": "Ear Training 2", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.223", "title": "Ear Training 3", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.224", "title": "Ear Training 4", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.155", "title": "Keyboard Studies 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.156", "title": "Keyboard Studies 2", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.111", "title": "Theory 1", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.112", "title": "Theory 2", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.211", "title": "Theory 3", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.3xx", "title": "Topics in Music Theory", "credits": 6 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.450", "title": "Music Theory Capstone", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.470.585", "title": "Guitar Music Skills 1", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.470.586", "title": "Guitar Music Skills 2", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.470.431", "title": "Guitar Literature 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.470.432", "title": "Guitar Literature 2", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.470.637", "title": "Guitar Pedagogy 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.470.638", "title": "Guitar Pedagogy 2", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.610.215", "title": "Western Art Music, 1600-1950", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.610.210", "title": "Introduction to Musicology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.610.3xx", "title": "Topics in Musicology", "credits": 6 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.710.3xx Topics in Music Theory: 6 credits total, i.e. two 3-credit Topics in Music Theory elective courses",
+        "PY.610.3xx Topics in Musicology: 6 credits total, i.e. two 3-credit Topics in Musicology courses",
+        "Music Theory sequence: Theory 1 through Theory 3, then two Topics in Music Theory electives, culminating in the Music Theory Capstone; simultaneous enrollment in more than one numbered Music Theory course or the Capstone requires permission, but two Topics electives may be taken in the same semester (common BM rule)",
+        "Musicology: students must complete Core 2 (PY.260.216) before starting the musicology sequence or be in their third year of study; no more than one musicology survey course per semester except Topics in Musicology electives (common BM rule)",
+        "Ear Training and Keyboard Studies are coordinated with the Music Theory curriculum; students placed into the accelerated Ear Training section are exempt from the second year of Ear Training (common BM rule)",
+        "Advanced placement in Music Theory is possible; Keyboard Studies placement is determined by individual auditions (common BM rule)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Transfer credits in Musicology are considered for approval by the Chair of Musicology and the Director of Undergraduate and Graduate Studies on a case-by-case basis (common BM rule)."
+    },
+    {
+      "name": "General Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.260.115", "title": "Core 1", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.260.216", "title": "Core 2", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.260.xxx", "title": "Liberal Arts Elective Courses", "credits": 18 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.260.xxx Liberal Arts Elective Courses: 18 credits of Liberal Arts electives, begun upon completion of the first-year Liberal Arts Core or by the third year of study",
+        "Total Liberal Arts requirement is 24 credits: 6-credit one-year Core Curriculum (Core 1 fall, Core 2 spring) plus 18 credits of electives (common BM rule)",
+        "Liberal Arts electives may be fulfilled by taking coursework on the Homewood campus; students may petition to have Homewood Liberal Arts courses substitute for Core credit (common BM rule)",
+        "Students placed into Critical Writing Intensive (PY.260.023-PY.260.024) take it as a yearlong course that fulfills Liberal Arts electives and begin the Core Curriculum in their second year (common BM rule)",
+        "Students enrolled in ESL courses can complete fewer Core courses and Liberal Arts Electives as outlined in their degree audits; ESL 1 does not count toward degree requirements (common BM rule)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "Electives", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Unless otherwise specified, elective means class elective; additional lessons cannot count as electives, but additional ensembles may (common BM rule)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue footnote: Strongly Suggested: Lute Literature and Notation - PY.380.433 Lute Literature & Notation 1 and PY.380.434 Lute Literature & Notation 2. This is a suggestion, not a requirement or formal alternative."
+    }
+  ],
+  "offered_terms_known": {
+    "PY.260.115": "Fall",
+    "PY.260.216": "Spring",
+    "PY.950.541": "Fall",
+    "PY.950.542": "Spring"
+  },
+  "gpa_rules": "No overall minimum GPA is stated on the program page. Common BM rules: students must earn at least a B- in major lessons, and a student who does not earn at least a B- in a jury (or does not play a jury at the end of each academic year) is not considered in good academic standing and must replay the jury the following fall semester.",
+  "double_count_policy": "Ensemble credits beyond those required may be counted as elective credit; additional lessons cannot count as electives (common BM rules). No other double-counting policy is stated on the program page.",
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/guitar-bachelor-music/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue lists '&'-joined course sequences as single rows with combined credit totals (e.g., 'PY.470.109 & PY.470.209 ... 2', 'Ear Training 1-4 ... 8'); these were split into individual slots with per-course credits derived from the Sample Program of Study grid on the same page.",
+    "PY.100.100 Major Lesson 1 HR is listed once with 32 credits, representing eight required semesters at 4 credits per semester; the slot carries the 32-credit catalogue total.",
+    "PY.950.541 and PY.950.542 (Guitar Ensemble) jointly total 8 credits over eight semesters; each slot was assigned 4 credits (four 1-credit enrollments each per the Sample Program of Study).",
+    "Placeholder codes (PY.910.xxx, PY.710.3xx, PY.610.3xx, PY.260.xxx) are transcribed exactly as printed in the catalogue; they denote course pools, not specific courses.",
+    "The program page states 'For common requirements, please see the Bachelor of Music Degree page'; GPA rules, double-count policy, sequencing constraints, and Core 1/Core 2 term offerings were taken from https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/ and are marked '(common BM rule)'.",
+    "Offered terms for PY.950.541/PY.950.542 are inferred from their consistent fall/spring placement in the Sample Program of Study; Core 1 (fall) and Core 2 (spring) are explicitly stated on the common BM page.",
+    "The requirements table contains no 'or' alternatives for any slot; alternatives arrays are therefore empty.",
+    "The Electives footnote suggesting PY.380.433-PY.380.434 (Lute Literature & Notation) is a recommendation, recorded in notes rather than as an alternative."
+  ]
+}

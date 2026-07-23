@@ -1,0 +1,127 @@
+{
+  "schema_version": 2,
+  "program": "Spanish, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 41,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Language Instruction",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.111", "title": "Spanish Elements I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.112", "title": "Spanish Elements II", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.211", "title": "Intermediate Spanish I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.212", "title": "Intermediate Spanish II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.311", "title": "Advanced Spanish I (or an additional course)", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.210.312", "title": "Advanced Spanish II", "credits": null },
+            { "code": "AS.210.313", "title": "Medical Spanish", "credits": null },
+            { "code": "AS.210.314", "title": "Spanish for International Commerce", "credits": null },
+            { "code": "AS.210.315", "title": "Spanish for International Relations", "credits": null },
+            { "code": "AS.210.316", "title": "Advanced Spanish Conversation", "credits": null },
+            { "code": "AS.210.317", "title": "Adv Spanish Composition", "credits": null },
+            { "code": "AS.210.318", "title": "Spanish for Engineering", "credits": null },
+            { "code": "AS.210.319", "title": "Spanish for Public Health", "credits": null },
+            { "code": "AS.210.411", "title": "Contacts and Contrasts in Spanish for the Professions", "credits": null },
+            { "code": "AS.210.412", "title": "Community Based Learning - Spanish Language Practicum", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "All students must take the Spanish language placement exam before registering for a Spanish course",
+        "Courses below Advanced Spanish I (AS.210.111, AS.210.112, AS.210.211, AS.210.212) can be waived by the placement exam",
+        "If a student places above the level of Advanced Spanish I, they must take an additional course to replace AS.210.311",
+        "Footnote 1: if AS.210.311 is waived, any course numbered AS.215.1xx-AS.215.4xx or AS.210.3xx-AS.210.4xx taught in Spanish applies as the replacement; the AS.210.xxx courses that currently apply are the ones listed as alternatives on the AS.210.311 slot"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Program-wide policies: all major requirements must be completed with a grade of C or better and may not be taken satisfactory/unsatisfactory; at least 15 credits must be completed at the 300 level or higher; courses taken at another institution that are not directly equivalent to a JHU course may not apply towards the major without permission of the Director of Undergraduate Studies; one course taught in English (identified by the MLL-ENGL POS-Tag) may be counted towards the major with authorization of the Director of Undergraduate Studies; speakers with prior proficiency should consult the Spanish Language Program Director about waiver of language courses; native speakers should consult the Director of the Spanish and Portuguese Undergraduate Studies."
+    },
+    {
+      "name": "Eight Elective Courses: Four courses numbered AS.215.1xx - AS.215.4xx or AS.210.3xx-AS.210.4xx (taught in Spanish)",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Courses must be numbered AS.215.1xx through AS.215.4xx, or AS.210.3xx through AS.210.4xx taught in Spanish",
+        "12 credits total for this row"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "First of three rows under the catalogue header 'Eight Elective Courses'. Footnote 2 (Spanish for the professions track): students may specialize in Spanish for the professions by taking three of the following to fulfill part of the major requirements: (1) one course from AS.210.314 Spanish for International Commerce or AS.210.313 Medical Spanish or AS.210.315 Spanish for International Relations or AS.210.318 Spanish for Engineering or AS.210.319 Spanish for Public Health; and (2) both courses AS.210.411 Contacts and Contrasts in Spanish for the Professions and AS.210.412 Community Based Learning - Spanish Language Practicum."
+    },
+    {
+      "name": "Eight Elective Courses: Three courses numbered AS.215.2xx - AS.215.4xx",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Courses must be numbered AS.215.2xx through AS.215.4xx",
+        "9 credits total for this row"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Second of three rows under the catalogue header 'Eight Elective Courses'."
+    },
+    {
+      "name": "Eight Elective Courses: One course numbered AS.215.4xx",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Course must be numbered AS.215.4xx",
+        "3 credits for this row"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Third of three rows under the catalogue header 'Eight Elective Courses'."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 6 credits of Writing and Communication Foundational Ability coursework completed in one major",
+        "Fulfilled by selecting 6 credits of elective courses in the major that are designated as Writing and Communication courses"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "These 6 credits double-count with the major's elective courses; they are not additional credits beyond the 41."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All major requirements must be completed with a grade of C or better and may not be taken satisfactory/unsatisfactory. Honors in the Major: Honors in Spanish requires a cumulative GPA of 3.5 or higher, and a GPA of 3.7 or higher in the major's required courses.",
+  "double_count_policy": "The Writing and Communication Foundational Ability requirement (6 credits) may be fulfilled by elective courses within the major that are designated as Writing and Communication courses (i.e., those credits double-count within the major). No policy about double-counting courses with other majors/minors is stated on this page.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/modern-languages-literatures/spanish-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The three elective rows appear under a single catalogue header 'Eight Elective Courses'; they were split into three requirement_groups (4+3+1 courses = 8) to preserve the per-row rules. Group names were prefixed with the header for traceability.",
+    "The elective groups are defined by course-number ranges (AS.215.1xx-4xx, AS.210.3xx-4xx), not by an enumerated course list, so their slots arrays are empty and the ranges are recorded in sub_constraints.",
+    "Credits for the AS.210.311 alternatives (AS.210.312 through AS.210.412) are not stated on the page; recorded as null.",
+    "The catalogue does not state whether the 41-credit total is reduced when lower-level language courses are waived by the placement exam.",
+    "allows_transfer_credit set to true at group level because the page permits transfer courses only with permission of the Director of Undergraduate Studies when not directly equivalent to a JHU course; the conditional nature is recorded in the Language Instruction group's notes.",
+    "Study-abroad note: the Hopkins in Madrid program allows up to 4 major-requirement courses to be completed abroad (program-level note, not modeled as a group).",
+    "No term-offering (Fall/Spring) information is given on this page, so offered_terms_known is empty.",
+    "Schema has no program-level notes field, so program-wide policies (C-or-better, 15 credits at 300-level or higher, MLL-ENGL English-taught course allowance, placement exam) are recorded in the Language Instruction group's notes and sub_constraints."
+  ]
+}

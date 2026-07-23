@@ -1,0 +1,153 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Music in Recording Arts & Sciences",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2025-26",
+  "total_credits_required": 133,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Major Area",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.020.100", "title": "Minor Lesson 1 Hour", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "PY.910.xxx", "title": "Large Ensemble", "credits": 4 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.020.100 Minor Lesson 1 Hour is taken for 2 semesters (4 credits total)",
+        "PY.910.xxx is a wildcard: any Large Ensemble course in the PY.910 series, 4 credits total"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "The Breakthrough Curriculum",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.123.111", "title": "Exploring Arts Careers", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.311", "title": "Building a Brand and Portfolio", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.312", "title": "Pitching Your Creative Idea (UG)", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Supportive Courses in Music",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.715.123", "title": "Ear Training 1", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.124", "title": "Ear Training 2", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.223", "title": "Ear Training 3", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.224", "title": "Ear Training 4", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.155", "title": "Keyboard Studies 1", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.156", "title": "Keyboard Studies 2", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Advanced Keyboard Studies (Classical or Jazz Requirements)", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.111", "title": "Theory 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.112", "title": "Theory 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.211", "title": "Theory 3", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Advanced Theory (Classical or Jazz Requirements)", "credits": 9 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.210", "title": "Introduction to Musicology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.215", "title": "Western Art Music, 1600-1950", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.3xx", "title": "Topics in Musicology", "credits": 6 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Ear Training 1-4 (PY.715.123, PY.715.124, PY.715.223, PY.715.224) are listed as a combined sequence totaling 8 credits; per-course credits not stated",
+        "Keyboard Studies 1-2 (PY.715.155, PY.715.156) are listed as a combined sequence totaling 4 credits; per-course credits not stated",
+        "Advanced Keyboard Studies (4 credits) and Advanced Theory (9 credits) have no fixed course codes: courses are determined by the Classical or Jazz requirement sequences (see Bachelor of Music Degree common requirements)",
+        "PY.610.3xx Topics in Musicology: 6 credits of 300-level Topics in Musicology courses; Introduction to Musicology and Western Art Music, 1600-1950 are pre-requisites"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "General Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.260.115", "title": "Core 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.216", "title": "Core 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering) (KSAS)", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II (KSAS)", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.260.xxx", "title": "Liberal Arts Electives", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "AS.110.108 and AS.110.109 (Calculus I-II) are listed as a combined pair totaling 8 credits; per-course credits not stated on this page",
+        "AS.171.101 and AS.171.102 (General Physics I-II) are listed as a combined pair totaling 8 credits; per-course credits not stated on this page",
+        "Calculus and Physics are taken at the Krieger School of Arts & Sciences (KSAS) on the Homewood campus",
+        "PY.260.xxx is a wildcard: 3 credits of Liberal Arts Electives"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Recording Arts Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.550.111", "title": "Recording 1a - Fundamentals", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.550.112", "title": "Recording 1b - Fundamentals", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.550.211", "title": "Recording 2a - Studio Technology", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.550.212", "title": "Recording 2b - Studio Technology", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.550.311", "title": "Recording 3a - Classical/Jazz Techniques", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.550.312", "title": "Recording 3b - Classical/Jazz Mixing and Editing", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.550.411", "title": "Recording 4a - Rock/Pop Techniques", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.550.412", "title": "Recording 4b - Rock/Pop Mixing and Editing", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.520.137", "title": "First Year ECE Design", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.230", "title": "Mastering Electronics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.520.231", "title": "Mastering Electronics Laboratory", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.550.515", "title": "Musical Acoustics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.550.624", "title": "Architectural Acoustics 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.550.517", "title": "Psychoacoustics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.550.419", "title": "Recording Internship", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.412", "title": "Instrumentation & Arranging", "credits": 3 },
+          "alternatives": [ { "code": "PY.710.413", "title": "Orchestration 1", "credits": null } ] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Recording 1a/1b/2a/2b (PY.550.111, PY.550.112, PY.550.211, PY.550.212) are listed as a combined sequence totaling 8 credits; per-course credits not stated",
+        "Recording 3a/3b/4a/4b (PY.550.311, PY.550.312, PY.550.411, PY.550.412) are listed as a combined sequence totaling 10 credits; per-course credits not stated",
+        "EN.520.xxx courses are taken at the Whiting School of Engineering (Homewood campus)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "PY.710.413 Orchestration 1 may be taken instead of PY.710.412 Instrumentation & Arranging; the catalogue lists no credit value on the Orchestration 1 alternative row."
+    },
+    {
+      "name": "Professional Electives",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "6 credits of Professional Electives; the catalogue page does not enumerate the eligible course pool."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": null,
+  "double_count_policy": "Double majors: the Recording Arts & Sciences major may be combined only with Composition, Computer Music, Guitar, Jazz Performance, Orchestral Instruments, and Piano; other combinations are not permitted. For double majors: Minor Lessons are replaced by Major Lessons; students follow the Theory, Ear Training, Keyboard Studies, and Musicology requirements of their applied music major (e.g., Composition majors follow the classical sequences, Jazz Pianists follow the jazz sequences); Calculus and Physics satisfy Liberal Arts credits for both majors; PY.550.515 (Musical Acoustics) and PY.710.412 (Instrumentation and Arranging) are waived (Composers must still take Orchestration for their Composition major); 3 credits of Professional Electives are required rather than 6. Double majoring adds 40 credits to the applied music major (the Double Major Sample Plan shows 56 credits, but Calculus and Physics count as Liberal Arts electives for the applied major). For Recording Arts + Computer Music: Studio Techniques and Mixing Electronic Music under the Computer Music major are waived.",
+  "source_url": "https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/bachelor-music-recording-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalog year: the live e-catalogue served the 2025-2026 edition (page links to the '2025-2026 JHU Academic Catalogue' PDF); a 2026-27 edition was not available at the fetched URL, so catalog_year is recorded as 2025-26.",
+    "Several rows list a sequence of courses joined by 'and' with a single combined credit total (Ear Training 1-4 = 8, Keyboard Studies 1-2 = 4, Calculus I-II = 8, Physics I-II = 8, Recording 1a-2b = 8, Recording 3a-4b = 10); per-course credits were not stated, so those slots carry credits: null with the combined total recorded in sub_constraints.",
+    "'Advanced Keyboard Studies (Classical or Jazz Requirements)' (4 cr) and 'Advanced Theory (Classical or Jazz Requirements)' (9 cr) are printed without course codes; the specific courses depend on whether the student follows the Classical or Jazz sequence (defined on the Bachelor of Music Degree common requirements page).",
+    "Wildcard codes transcribed exactly as printed: PY.910.xxx (Large Ensemble), PY.610.3xx (Topics in Musicology), PY.260.xxx (Liberal Arts Electives).",
+    "The 'or PY.710.413 Orchestration 1' alternative row shows no credit value in the catalogue table.",
+    "The page states 'For common requirements, please see the Bachelor of Music Degree page' — common BM degree requirements (e.g., GPA and residency rules) are not stated on this page and are not included here.",
+    "The Professional Electives pool (6 credits) is not enumerated on the page.",
+    "All recording majors are expected to work in the recording studios throughout enrollment as part of the College Work Study program, and complete an internship after the third year (captured as PY.550.419 Recording Internship)."
+  ]
+}

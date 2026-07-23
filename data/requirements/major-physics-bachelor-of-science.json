@@ -1,0 +1,184 @@
+{
+  "schema_version": 2,
+  "program": "Physics, Bachelor of Science",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 126,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Core Courses: Mathematics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.302", "title": "Differential Equations and Applications", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.201", "title": "Linear Algebra", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.212", "title": "Honors Linear Algebra", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Group total credits as stated in catalogue: 20"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The standard mathematics requirements for all physics majors. A grade of C- or higher is required for a course to count toward major requirements, including required math courses."
+    },
+    {
+      "name": "Core Courses: Physics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.171.105", "title": "Classical Mechanics I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": null },
+            { "code": "AS.171.103", "title": "General Physics I for Biological Science Majors", "credits": null },
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.115", "title": "Classical Mechanics Laboratory", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.106", "title": "Electricity and Magnetism I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": null },
+            { "code": "AS.171.104", "title": "General Physics/Biology Majors II", "credits": null },
+            { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.116", "title": "Electricity and Magnetism Laboratory", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.201", "title": "Special Relativity/Waves", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.204", "title": "Classical Mechanics II", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.312", "title": "Statistical Physics/Thermodynamics", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.172.203", "title": "Contemporary Physics Seminar", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.301", "title": "Electromagnetic Theory II", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.303", "title": "Quantum Mechanics I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.304", "title": "Quantum Mechanics II", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.418", "title": "Introduction to Topics in Contemporary Physics", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.308", "title": "Advanced Physics Laboratory", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Footnote 1: the General Physics sequences AS.171.101-AS.171.102, AS.171.103-AS.171.104, or AS.171.107-AS.171.108 must be taken as a paired sequence 'with their labs' to substitute for AS.171.105-AS.171.106 with AS.173.115-AS.173.116; the substitute lab course codes are not named on this page"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The standard physics requirements for all physics majors. Group total credits as stated in catalogue: 38."
+    },
+    {
+      "name": "Additional Requirements (Four Additional Elective Courses)",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Each elective must be at least 3 credits and at the 200-600 level",
+        "Allowed KSAS departments: Physics and Astronomy (171), Biology (020), Biophysics (250), Chemistry (030), Cognitive Science (050), Earth and Planetary Sciences (270), Mathematics (110), Neuroscience (080)",
+        "Allowed School of Engineering focus areas: Applied Mathematics & Statistics (553), Biomedical Engineering (580), Chemical & Biomolecular Engineering (540), Civil Engineering (560), Computer Science (601), Electrical Engineering (520), Environmental Engineering (570), Materials Science (510), Mechanical Engineering (530)",
+        "At least three (3) of the four courses must be taken within a single department or program in KSAS or WSE ('Three Courses in One Area', 9-11 credits; called 'Department Elective' in the Sample Program of Study)",
+        "One (1) semester of research may be used as one elective",
+        "Courses must constitute a coherent and rigorous program of study approved by the Departmental Advisor and Director of Undergraduate Studies no later than the registration period for the fall semester of the senior year",
+        "Catalogue table breakdown: 'Three Courses in One Area' 9-11 credits + 'One Additional Course' 3 credits; group total 12-14 credits"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Pool-based requirement; no specific course list is given in the catalogue."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": { "code": "AS.173.115", "title": "Classical Mechanics Laboratory", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.173.116", "title": "Electricity and Magnetism Laboratory", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.172.203", "title": "Contemporary Physics Seminar", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.173.308", "title": "Advanced Physics Laboratory", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major",
+        "Students who do not take AS.173.115 and/or AS.173.116 may complete this requirement by taking another course within the major that is designated as a Writing and Communication course"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The listed courses overlap with (double-count against) the Core Physics requirement; the listed four courses total 6 credits."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "A grade of C- or higher is required for a course to count toward major requirements, including required math courses; an exception for a single course taken in the year before graduation may be granted by the Director of Undergraduate Studies under extenuating circumstances. Honors in Physics is granted to graduating students who achieve a GPA of 3.5 or higher in all courses taken to fulfill the major requirements.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/physics-astronomy/physics-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalogue 'or' lines and footnote alternatives do not display credit values, so alternatives have credits: null (e.g. AS.110.113, AS.110.211, AS.110.212, AS.171.418, and the General Physics sequence courses)",
+    "Footnote 1 says the General Physics substitute sequences are acceptable 'with their labs' but does not name the substitute lab course codes, so no alternatives could be recorded for the AS.173.115/AS.173.116 lab slots",
+    "The 'Additional Requirements' group is credit-range 12-14 (Three Courses in One Area 9-11 + One Additional Course 3); modeled as choose_n_courses n=4 with the credit breakdown in sub_constraints",
+    "The Sample Program of Study places courses in specific semesters but the catalogue does not explicitly state offered terms, so offered_terms_known is left empty",
+    "Page header states 2026-27 Edition while the page footer links a '2025-2026 JHU Academic Catalogue' PDF; the header edition was used",
+    "Total of 126 credits is for the whole B.S. degree, not for major coursework alone (sample major program of study totals 70-72 credits)"
+  ]
+}

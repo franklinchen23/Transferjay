@@ -1,0 +1,285 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Music in Performance - Harpsichord",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2026-27",
+  "total_credits_required": 145,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Major Area",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.100.100", "title": "Major Lesson 1 HR", "credits": 32 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.380.109", "title": "Historical Performance 109 Jury", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.380.209", "title": "Historical Performance 209 Jury", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.380.309", "title": "Historical Performance 309 Jury", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.380.701", "title": "Historical Performance Recital (UG)", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.010.100", "title": "Minor Lesson 1/2 Hour (Organ)", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.010.100", "title": "Minor Lesson 1/2 Hour (Voice)", "credits": 2 },
+          "alternatives": [
+            { "code": "PY.010.100", "title": "Minor Lesson 1/2 Hour (other instrument, with the permission of the Department)", "credits": 2 }
+          ]
+        },
+        {
+          "primary": { "code": "PY.950.527", "title": "Baroque Ensemble", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.950.528", "title": "Baroque Ensemble", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.910.527", "title": "Baltimore Baroque Band", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.910.528", "title": "Baltimore Baroque Band", "credits": 2 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.100.100 Major Lesson 1 HR: Eight (8) Semesters Required, 32 credits total (4 credits per semester per sample program)",
+        "PY.380.109 & PY.380.209 & PY.380.309 are listed by the catalogue as a single 'and' sequence row worth 3 credits total (1 credit each)",
+        "PY.010.100 Minor Lesson 1/2 Hour (Organ): 2 credits total, taken 1 credit per semester across two semesters per sample program",
+        "PY.010.100 Minor Lesson 1/2 Hour (Voice): 2 credits total; footnote 1: 'Or other instrument with the permission of the Department.'",
+        "PY.950.527 & PY.950.528 Baroque Ensemble: Seven (7) Semesters Required, 7 credits total (1 credit per semester)",
+        "PY.910.527 & PY.910.528 Baltimore Baroque Band: Six (6) Semesters Required, 12 credits total (2 credits per semester)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Repeated-enrollment courses (Major Lesson, Baroque Ensemble, Baltimore Baroque Band, Minor Lessons) are shown by the catalogue as single rows with aggregate credit totals; per-enrollment credits above are taken from the sample program of study. Catalogue aggregate credits: Major Lesson 32, jury sequence 3, Recital 2, Minor Lesson (Organ) 2, Minor Lesson (Voice) 2, Baroque Ensemble 7, Baltimore Baroque Band 12."
+    },
+    {
+      "name": "The Breakthrough Curriculum",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.123.111", "title": "Exploring Arts Careers", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.123.311", "title": "Building a Brand and Portfolio", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.123.312", "title": "Pitching Your Creative Idea (UG)", "credits": 2 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Sample program note: PY.123.111 may be taken either semester sophomore year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Supportive Courses in Music",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.715.123", "title": "Ear Training 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.124", "title": "Ear Training 2", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.223", "title": "Ear Training 3", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.715.224", "title": "Ear Training 4", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.111", "title": "Theory 1", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.112", "title": "Theory 2", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.211", "title": "Theory 3", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.3xx", "title": "Topics in Music Theory", "credits": 6 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.450", "title": "Music Theory Capstone", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.111", "title": "Sightreading 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.450.112", "title": "Sightreading 2", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.380.315", "title": "Continuo 1: Figured Bass", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.380.445", "title": "Continuo 2: Advanced Continuo", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.380.421", "title": "Harpsichord Literature 1", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.380.491", "title": "Harpsichord Tuning and Maintenance", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.380.441", "title": "Baroque Ornamentation 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.380.442", "title": "Baroque Ornamentation 2", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.330.311", "title": "Conducting", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.610.210", "title": "Introduction to Musicology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.610.215", "title": "Western Art Music, 1600-1950", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.610.3xx", "title": "Topics in Musicology", "credits": 6 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.710.3xx Topics in Music Theory: 6 credits from PY.710.3xx-level topics courses (two 3-credit courses per sample program)",
+        "PY.610.3xx Topics in Musicology: 6 credits from PY.610.3xx-level topics courses (two 3-credit courses per sample program); footnote 2: 'Topics in Ethnomusicology courses include the following: PY.610.324, PY.610.325, PY.610.326, and PY.610.327. One course will be offered each semester on a rotating schedule.'",
+        "Ear Training 1-4, Theory 1-3, Sightreading 1-2, Continuo 1-2, and Baroque Ornamentation 1-2 are each listed by the catalogue as single 'and' sequence rows (aggregate credits: 8, 9, 4, 4, and 4 respectively)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "General Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.260.115", "title": "Core 1", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.260.216", "title": "Core 2", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.260.xxx", "title": "Liberal Arts Elective Courses", "credits": 18 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.260.xxx Liberal Arts Elective Courses: 18 credits of liberal arts electives (six 3-credit courses per sample program)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists a single 'Electives' row worth 3 credits with no course restrictions stated."
+    }
+  ],
+  "offered_terms_known": {
+    "PY.100.100": "Fall and Spring",
+    "PY.010.100": "Fall and Spring",
+    "PY.950.527": "Fall and Spring",
+    "PY.950.528": "Spring",
+    "PY.910.527": "Fall",
+    "PY.910.528": "Spring",
+    "PY.123.111": "Fall and Spring",
+    "PY.123.311": "Fall",
+    "PY.123.312": "Spring",
+    "PY.715.123": "Fall",
+    "PY.715.124": "Spring",
+    "PY.715.223": "Fall",
+    "PY.715.224": "Spring",
+    "PY.710.111": "Fall",
+    "PY.710.112": "Spring",
+    "PY.710.211": "Fall",
+    "PY.710.450": "Spring",
+    "PY.450.111": "Fall",
+    "PY.450.112": "Spring",
+    "PY.260.115": "Fall",
+    "PY.260.216": "Spring",
+    "PY.380.109": "Spring",
+    "PY.380.209": "Spring",
+    "PY.380.309": "Spring",
+    "PY.380.315": "Fall",
+    "PY.380.445": "Spring",
+    "PY.380.491": "Spring",
+    "PY.380.421": "Fall",
+    "PY.610.210": "Fall",
+    "PY.610.215": "Spring",
+    "PY.380.441": "Fall",
+    "PY.380.442": "Spring",
+    "PY.330.311": "Spring",
+    "PY.380.701": "Spring"
+  },
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/harpsichord-bachelor-music/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Term offerings in offered_terms_known are INFERRED from the program page's Sample Program of Study grid placement, not from explicit offering statements; treat as advisory. PY.950.527 appears in both a spring (Year 1) and fall (Years 2-4) slot in the sample plan.",
+    "The catalogue lists several requirements as multi-course 'and' sequence rows with aggregate credits (e.g. 'PY.380.109 & PY.380.209 & PY.380.309, 3 credits'); these were split into per-course slots with per-enrollment credits taken from the sample program of study.",
+    "Repeated-enrollment ensemble/lesson rows (Major Lesson 32 cr / 8 semesters, Baroque Ensemble 7 cr / 7 semesters, Baltimore Baroque Band 12 cr / 6 semesters) are represented as single slots per course code with per-semester credits; total credits are recorded in sub_constraints.",
+    "PY.710.3xx, PY.610.3xx, and PY.260.xxx are wildcard/pool placeholders exactly as printed in the catalogue, not real course codes.",
+    "The page states 'For common requirements, please see the Bachelor of Music Degree page' (https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/); that page contains only a general program description, so no GPA or double-counting rules were found on either page (gpa_rules and double_count_policy set to null).",
+    "catalog_year recorded as 2026-27 per extraction instructions, but the live e-catalogue page's downloadable PDF archive is labeled '2025-2026 Johns Hopkins University Academic Catalogue', so the content may reflect the 2025-26 edition.",
+    "Footnote 2 on Topics in Musicology references 'Topics in Ethnomusicology' courses (PY.610.324, PY.610.325, PY.610.326, PY.610.327) as qualifying options; transcribed as-is despite the naming mismatch."
+  ]
+}

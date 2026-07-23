@@ -1,0 +1,164 @@
+{
+  "schema_version": 2,
+  "program": "Philosophy, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 33,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "One course in ancient philosophy (PHIL-ANCIEN)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.150.201", "title": "Introduction To Greek Philosophy", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.150.401", "title": "Greek Philosophy: Plato and His Predecessors", "credits": 3 },
+            { "code": "AS.150.402", "title": "Aristotle", "credits": 3 },
+            { "code": "AS.150.403", "title": "Hellenistic Philosophy", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": "PHIL-ANCIEN",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "This category is 'normally satisfied by taking AS.150.201 Introduction To Greek Philosophy'. The listed courses are the catalogue's 'Examples of Courses in Each Required Area' — any course carrying the PHIL-ANCIEN tag qualifies; the list is not exhaustive."
+    },
+    {
+      "name": "One course in modern philosophy (PHIL-MODERN)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.150.205", "title": "Introduction to the History of Modern Philosophy", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.150.417", "title": "Kant's 'Critique Of Pure Reason'", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": "PHIL-MODERN",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "This category is 'normally satisfied by taking AS.150.205 Introduction to the History of Modern Philosophy'. Listed courses are catalogue examples; any PHIL-MODERN-tagged course qualifies."
+    },
+    {
+      "name": "One course in logic, philosophy of science, or philosophy of mathematics (PHIL-LOGSCI)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.150.118", "title": "Introduction to Formal Logic", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.150.420", "title": "Mathematical Logic I", "credits": 3 },
+            { "code": "AS.150.421", "title": "Mathematical Logic II", "credits": 3 },
+            { "code": "AS.150.422", "title": "Axiomatic Set Theory", "credits": 3 },
+            { "code": "AS.150.433", "title": "Philosophy of Space & Time", "credits": 3 },
+            { "code": "AS.150.434", "title": "Formal Methods of Philosophy", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": "PHIL-LOGSCI",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Listed courses are catalogue examples; any PHIL-LOGSCI-tagged course qualifies. No single course is designated as the default."
+    },
+    {
+      "name": "One course in philosophy of mind, theory of knowledge, philosophy of language, or metaphysics (PHIL-MIND)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.150.245", "title": "Philosophy of Mind", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.150.471", "title": "Philosophy and AI", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": "PHIL-MIND",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Listed courses are catalogue examples; any PHIL-MIND-tagged course qualifies. No single course is designated as the default."
+    },
+    {
+      "name": "One course in ethics, aesthetics, or political philosophy (PHIL-ETHICS)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.150.219", "title": "Introduction to Bioethics", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.150.220", "title": "Introduction to Moral Philosophy", "credits": 3 },
+            { "code": "AS.150.240", "title": "Introduction to Political Philosophy", "credits": 3 },
+            { "code": "AS.150.452", "title": "Freedom of Will & Moral Responsibility", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": "PHIL-ETHICS",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Listed courses are catalogue examples; any PHIL-ETHICS-tagged course qualifies. No single course is designated as the default."
+    },
+    {
+      "name": "The majors' philosophy seminar (PHIL-SEM; AS.150.301; ideally in junior year)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.150.301", "title": "Majors Seminar", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": "PHIL-SEM",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Required of all majors; the catalogue says to take it 'preferably in the junior year'."
+    },
+    {
+      "name": "Five additional courses taken in the Philosophy Department (150) or cross-listed with Philosophy",
+      "rule": "choose_n_courses",
+      "n": 5,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Courses must be offered by the Philosophy Department (AS.150.xxx) or cross-listed with Philosophy",
+        "Three semesters of AS.150.300 Prometheus Workshop (a 1-credit course) may together count as one of the five additional courses; this option may be used only once (multiple blocks of three semesters, e.g. six or nine, may not be used)",
+        "Program-wide: a minimum of six of the 11 major courses must be at the 300-level or higher",
+        "Program-wide: at most two 100-level courses may count toward the major",
+        "Program-wide: of the two general introductory courses AS.150.111 Philosophic Classics and AS.150.112 Philosophical Problems, only one may count toward the major"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Nominally 15 credits (5 x 3-credit courses). The catalogue notes the student has 'four or five additional electives after satisfying the category requirements' since category courses overlap with the elective count only in sequencing, not double-counting. AS.150.511/AS.150.512 Directed Study are available for special projects with faculty approval."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 6 credits of Writing and Communication foundational ability coursework must be completed in one major",
+        "For this major, fulfilled by selecting 6 credits of elective courses in the major that are designated as Writing and Communications courses"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "These 6 credits overlap with (double-count against) the major's elective courses; they do not add credits beyond the 33 total."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Courses in which a grade of D is received may not count toward the major, nor may courses taken satisfactory/unsatisfactory. (Optional Honors Thesis Program eligibility: overall GPA of 3.0 and a Philosophy GPA of 3.5 or higher, or outstanding recommendations from three department members.)",
+  "double_count_policy": "The page states no explicit double-counting restriction with other majors; the department encourages double majors (e.g., with psychology) and faculty assist in planning them. The 6-credit Writing and Communication requirement is fulfilled by major elective courses (internal double-counting allowed).",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/philosophy/philosophy-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The five distribution-category course lists come from the catalogue's 'Examples of Courses in Each Required Area' section and are explicitly examples, not exhaustive lists; each category is defined by its Schedule of Classes POS tag (PHIL-ANCIEN, PHIL-MODERN, PHIL-LOGSCI, PHIL-MIND, PHIL-ETHICS).",
+    "Content was extracted from the CourseLeaf-generated PDF of the catalogue page (dated 2026-06-11) because the HTML fetch returned only navigation; substance matches the page's Requirements content.",
+    "The PHIL-ETHICS tag appears once as 'PHILETHICS' in the PDF due to a line wrap; transcribed as PHIL-ETHICS consistent with the other occurrence.",
+    "Transfer credit policy for the major is not stated on the page (allows_transfer_credit left null).",
+    "Optional programs not modeled as requirement groups: Senior Honors Thesis Program (AS.150.551 Honors Project + AS.150.552 Honors Project, 3 credits each, thesis of about 50 pages due before spring vacation of senior year) and an accelerated BA/MA program.",
+    "AS.150.301 title 'Majors Seminar' taken from the Sample Program of Study; the requirements table calls it 'The majors' philosophy seminar'.",
+    "No semester-offered information is stated for any course (offered_terms_known left empty)."
+  ]
+}

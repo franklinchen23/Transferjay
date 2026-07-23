@@ -1,0 +1,308 @@
+{
+  "schema_version": 2,
+  "program": "Biophysics, Bachelor of Science",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BS",
+  "catalog_year": "2025-26",
+  "total_credits_required": 70,
+  "total_credits_max": 73,
+  "requirement_groups": [
+    {
+      "name": "Chemistry",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": 1 },
+          "alternatives": [
+            { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.205", "title": "Introductory Organic Chemistry I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.206", "title": "Introductory Organic Chemistry II", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.030.212", "title": "Honors Organic Chemistry II", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab (which includes a lab) may be taken in place of the AS.030.102 + AS.030.106 lecture/lab pair"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists AS.030.101 & AS.030.105 and AS.030.102 & AS.030.106 as combined 4-credit rows; the Sample Program of Study shows the lectures at 3 credits and the labs at 1 credit, so the pairs are split into separate slots here."
+    },
+    {
+      "name": "Physics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.103", "title": "General Physics I for Biological Science Majors", "credits": null },
+            { "code": "AS.171.105", "title": "Classical Mechanics I", "credits": null },
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+          "alternatives": [
+            { "code": "AS.173.115", "title": "Classical Mechanics Laboratory", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.104", "title": "General Physics/Biology Majors II", "credits": null },
+            { "code": "AS.171.106", "title": "Electricity and Magnetism I", "credits": null },
+            { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 },
+          "alternatives": [
+            { "code": "AS.173.116", "title": "Electricity and Magnetism Laboratory", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Mathematics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "One additional 4-credit Math elective is required; see the 'Math List' group"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue row: 'One additional Math elective is required. See \"Math List\" below.' (4 credits)"
+    },
+    {
+      "name": "Math List",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.201", "title": "Linear Algebra", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.212", "title": "Honors Linear Algebra", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.310", "title": "Probability & Statistics for the Physical Sciences & Engineering", "credits": null },
+            { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Any 300 level course or higher with approval of faculty advisor may also fulfill the required Math Elective"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'Select one course from this list to fulfill the required Math Elective.'"
+    },
+    {
+      "name": "Biophysics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.250.205", "title": "Introduction to Computing", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.315", "title": "Biochemistry I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.372", "title": "Biophysical Chemistry", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.381", "title": "Spectroscopy and Its Application in Biophysical Reactions", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.383", "title": "Molecular Biophysics Laboratory (Writing Intensive)", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Research (2 credits required)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.250.520", "title": "Introduction to Biophysics Research", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "All students will be expected to present their research in poster or oral format at the Biophysics Department Research Symposium in April; in most cases students present during their senior year",
+        "Research for credit in Intersession will not count towards this requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Header literally reads 'Research (2 credits required)' while the single listed course AS.250.520 carries 3 credits; the Honors in Biophysics section separately refers to the student's '6 credits of required research'. The credit arithmetic of the Total Credits row (70-73) is consistent with 3 credits from this group."
+    },
+    {
+      "name": "Major Electives",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [
+        {
+          "primary": { "code": "AS.250.206", "title": "Mathematical Methods for Biophysics", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.253", "title": "Protein Engineering and Biochemistry Lab", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.302", "title": "Modeling the Living Cell", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.316", "title": "Biochemistry II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.405", "title": "Systems Genome Biology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.406", "title": "Quantitative Analysis of Cell Signaling", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.411", "title": "Advanced Seminar in Structural Biology of Chromatin", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.416", "title": "Biophysical Techniques and Their Applications", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.420", "title": "Advanced Seminar in Macromolecular Binding", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.421", "title": "Advanced Seminar in Membrane Protein Structure, Function & Pharmacology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.310", "title": "Biological Physics", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.648", "title": "Physics of Cell Biology: From Mechanics to Information", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "3 Courses from List 1 (9-12 credits total)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'Select three courses from this list (List #1) to fulfill the required Major Electives.'"
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": { "code": "AS.250.383", "title": "Molecular Biophysics Laboratory", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.411", "title": "Advanced Seminar in Structural Biology of Chromatin", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.250.420", "title": "Advanced Seminar in Macromolecular Binding", "credits": null },
+            { "code": "AS.250.421", "title": "Advanced Seminar in Membrane Protein Structure, Function & Pharmacology", "credits": null },
+            { "code": "AS.250.253", "title": "Protein Engineering and Biochemistry Lab", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 6 credits of Writing and Communication foundational ability coursework are required",
+        "AS.250.383 Molecular Biophysics Laboratory, a required 3-credit course for the major, fulfills part of this requirement",
+        "The remaining credits are fulfilled by selecting a designated Writing and Communications course as one of the major electives; the catalogue lists AS.250.411, AS.250.420, AS.250.421, and AS.250.253 as examples ('such as', so the list may not be exhaustive)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Students must take all courses that are required for the major for a letter grade and earn a C or better. For departmental honors in Biophysics: the student must maintain an overall GPA of 3.5 or greater and must write and receive approval of an Honors paper based on their 6 credits of required research (generally submitted no later than March 20th of the senior year).",
+  "double_count_policy": "No cross-program double-counting policy is stated on the page. Within the major, AS.250.383 (a required major course) also fulfills part of the university Writing and Communication foundational abilities requirement, and a designated Writing and Communications course may simultaneously count as one of the major electives.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/biophysics/biophysics-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalog year: the fetched page's print/footer section identifies the content as the '2025-2026 JHU Academic Catalogue', not 2026-27 as expected by the caller; catalog_year is recorded as '2025-26' per the page itself.",
+    "The Research group header reads 'Research (2 credits required)' but the only listed course AS.250.520 carries 3 credits, and the Honors section refers to '6 credits of required research' — the research credit requirement is internally inconsistent in the catalogue (the 70-73 total is consistent with 3 credits).",
+    "AS.030.101 & AS.030.105 and AS.030.102 & AS.030.106 appear as combined 4-credit lecture+lab rows; they were split into 3-credit lecture and 1-credit lab slots based on the Sample Program of Study.",
+    "AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab substitutes for the AS.030.102 + AS.030.106 pair as a whole; it is represented as an alternative on both of those slots.",
+    "The Math List option 'Any 300 level course or higher with approval of faculty advisor' is open-ended and could not be represented as a course slot; it is recorded in sub_constraints.",
+    "The designated Writing and Communications elective options are introduced with 'such as' and may not be an exhaustive list.",
+    "Semester offerings are not explicitly stated on the page; the Sample Program of Study implies typical semesters but was not used to populate offered_terms_known.",
+    "Total credits are given by the catalogue as a range: 70-73 (recorded as total_credits_required 70, total_credits_max 73; the range arises from the 9-12 credit Major Electives)."
+  ]
+}

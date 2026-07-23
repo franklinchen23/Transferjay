@@ -1,0 +1,15 @@
+# NEVER publish collected student data or credentials
+data/bank.db
+data/bank/
+data/admin-key.txt
+data/parse-debug-fingerprint.txt
+
+# local/dev
+__pycache__/
+*.pyc
+.claude/
+unis-tmp.json
+
+# harvest-agent debris
+.scratch/
+eas-minor.html

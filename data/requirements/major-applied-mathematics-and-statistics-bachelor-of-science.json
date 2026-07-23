@@ -1,0 +1,454 @@
+{
+  "schema_version": 2,
+  "program": "Applied Mathematics and Statistics, Bachelor of Science",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 120,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "University Requirements",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must meet the University requirements described in the 'Requirements for a Bachelor's Degree' section of the catalogue; the AMS BS page does not enumerate them."
+    },
+    {
+      "name": "First-Year Seminar or Design Cornerstone Requirement",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "One First-Year Seminar (FYS) or Design Cornerstone course, 2-3 credits",
+        "Must be completed with a grade of Satisfactory (S)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The first-year seminar requirement is waived for students who transfer into the university after the first year; these students must still complete the minimum number of required credits to graduate. Catalogue lists no specific course codes for this group. Total credits: 2-3."
+    },
+    {
+      "name": "FA1 Writing and Communication",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.661.250", "title": "Oral Presentations", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Part 2: must be assessed at least 'Proficient' in one or more writing ePortfolio assignments (courses identified in SIS by tag FA1.1eP)",
+        "Part 4: must be assessed at least 'Proficient' in one or more oral communication ePortfolio assignments (courses identified in SIS by tag FA1.2eP)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Four-part WSE Foundational Ability: (1) one foundational writing course, (2) writing ePortfolio assignment, (3) one foundational oral communication course, (4) oral communication ePortfolio assignment. Grades of C- or higher required; no S/U grades accepted (Foundational Abilities rule)."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.553.420", "title": "Probability", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.421", "title": "Honors Probability", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.430", "title": "Mathematical Statistics", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.431", "title": "Honors Mathematical Statistics", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python (preferred)", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 },
+            { "code": "EN.601.220", "title": "Intermediate Programming", "credits": 4 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.020.151 & AS.020.153", "title": "General Biology I and General Biology Laboratory I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.020.152 & AS.020.154", "title": "General Biology II and General Biology Lab II", "credits": 4 },
+            { "code": "AS.030.101 & AS.030.105", "title": "Introductory Chemistry I and Introductory Chemistry Laboratory I", "credits": 4 },
+            { "code": "AS.030.102 & AS.030.106", "title": "Introductory Chemistry II and Introductory Chemistry Laboratory II", "credits": 4 },
+            { "code": "AS.171.101 & AS.173.111", "title": "General Physics: Physical Science Major I and General Physics Laboratory I", "credits": 5 },
+            { "code": "AS.171.102 & AS.173.112", "title": "General Physics: Physical Science Major II and General Physics Laboratory II", "credits": 5 },
+            { "code": "AS.171.107 & AS.173.111", "title": "General Physics for Physical Sciences Majors (AL) and General Physics Laboratory I", "credits": 5 },
+            { "code": "AS.171.108 & AS.173.112", "title": "General Physics for Physical Science Majors (AL) and General Physics Laboratory II", "credits": 5 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Calculus I and Calculus II apply to both the FA2 requirement and the AMS Calculus requirement",
+        "Must complete one probability and one statistics course; these apply to both FA2 and the AMS Probability and Statistics requirements",
+        "The computing course applies to both FA2 and the AMS Computer Languages and Programming requirement",
+        "Natural science: one natural science lecture and its associated laboratory (each option is a lecture-and-lab pair)",
+        "EN.500.113 Gateway Computing: Python is preferred over EN.500.112 Gateway Computing: JAVA and should be taken within the first year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Five-part WSE Foundational Ability as specified by the AMS department: (1) Calculus I, (2) Calculus II, (3) Probability and Statistics, (4) Computing and Data Science, (5) Natural Science and Laboratory. Grades of C- or higher required; no S/U grades accepted except where a course is offered on an S/U basis only (e.g., Bootcamp Computing courses)."
+    },
+    {
+      "name": "FA3 Creative Expression",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA3",
+      "sub_constraints": [
+        "At least 3 credits must be earned through a course tagged FA3 (identified in SIS by tag 'EN Foundational Ability tag FA3')"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of a combined minimum of 12 credits across FA3 (creative expression) and FA4 (engagement with society); see also the 'FA3/FA4 Additional Credits' group."
+    },
+    {
+      "name": "FA4 Engagement with Society",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA4",
+      "sub_constraints": [
+        "At least 3 credits must be earned through a course tagged FA4 (identified in SIS by tag 'EN Foundational Ability tag FA4')"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of a combined minimum of 12 credits across FA3 and FA4; see also the 'FA3/FA4 Additional Credits' group."
+    },
+    {
+      "name": "FA3/FA4 Additional Credits",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": "FA3 or FA4",
+      "sub_constraints": [
+        "Six additional credits from any combination of FA3 or FA4 tagged courses, beyond the required 3 credits of FA3 and 3 credits of FA4, for a total of 12 credits in FA3 and FA4"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Derived from the catalogue statement repeated under both FA3 and FA4: 'In addition to the required FA3 and FA4 courses, students must complete six additional credits from any combination of FA3 or FA4 courses, for a total of 12 credits in FA3 and FA4.'"
+    },
+    {
+      "name": "FA5 Ethical Reflection",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "FA5",
+      "sub_constraints": [
+        "Part 1: one foundational course in ethical reflection (courses identified in SIS by tag FA5)",
+        "Part 2: must be assessed at least 'Proficient' in one or more ethical reflection ePortfolio assignments (courses identified in SIS by tag FA5eP)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Two-part WSE Foundational Ability. Grades of C- or higher required; no S/U grades accepted (Foundational Abilities rule)."
+    },
+    {
+      "name": "FA6 Conceiving of and Realizing Projects",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA6eP",
+      "sub_constraints": [
+        "Must be assessed at least 'Proficient' in two or more conceiving-of-and-realizing-projects ePortfolio assignments (courses identified in SIS by tag FA6eP)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "ePortfolio-assessment-only requirement; no specific course list."
+    },
+    {
+      "name": "Calculus",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108 & AS.110.109", "title": "Calculus I (Physical Sciences & Engineering) and Calculus II (For Physical Sciences and Engineering)", "credits": 8 },
+          "alternatives": [
+            { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": 4 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": 4 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Complete one of the following for Calculus I and II (both options apply towards the FA2 Requirement): the AS.110.108 + AS.110.109 sequence (4-8 credits as listed) or AS.110.113 Honors Single Variable Calculus",
+        "Complete one of the following for Calculus III (4 credits): AS.110.202 or AS.110.211"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits 8-12. Catalogue lists the Calculus I-II line as 4-8 credits (the honors single-course option is fewer credits than the two-course sequence). Major requirements: grades of C- or higher required; no S/U grades accepted. A 600-level version of a 400-level course and an honors-level version of a standard-level course may be substituted without an exception."
+    },
+    {
+      "name": "Linear Algebra",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.295", "title": "Linear Algebra for Data Science (preferred)", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": 4 },
+            { "code": "AS.110.201", "title": "Linear Algebra", "credits": 4 },
+            { "code": "AS.110.212", "title": "Honors Linear Algebra", "credits": 4 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students who earn credit for EN.553.291 Linear Algebra and Differential Equations may not use AS.110.302 Differential Equations and Applications to satisfy the Differential Equations requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 4. EN.553.295 Linear Algebra for Data Science is the preferred course for the Linear Algebra requirement."
+    },
+    {
+      "name": "Differential Equations",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.302", "title": "Differential Equations and Applications", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.421", "title": "Dynamical Systems", "credits": 3 },
+            { "code": "EN.553.481", "title": "Numerical Analysis", "credits": 4 },
+            { "code": "EN.553.491", "title": "Dynamical Systems", "credits": 4 },
+            { "code": "EN.553.492", "title": "Mathematical Biology", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students may not use AS.110.302 Differential Equations and Applications to satisfy this requirement if they have completed EN.553.291 Linear Algebra and Differential Equations"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 3-4."
+    },
+    {
+      "name": "Computer Languages and Programming",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python (preferred, FA2 Requirement)", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112", "title": "Gateway Computing: JAVA (FA2 Requirement)", "credits": 3 },
+            { "code": "EN.601.220", "title": "Intermediate Programming", "credits": 4 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 3-4. The chosen course also applies to the FA2 Computing and Data Science requirement."
+    },
+    {
+      "name": "Discrete Mathematics",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.171", "title": "Discrete Mathematics", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.172", "title": "Honors Discrete Mathematics", "credits": 4 },
+            { "code": "EN.553.371", "title": "Cryptology and Coding", "credits": 4 },
+            { "code": "EN.553.471", "title": "Combinatorial Analysis", "credits": 4 },
+            { "code": "EN.553.472", "title": "Graph Theory", "credits": 4 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "For CS double majors: take EN.553.171/EN.553.172 before EN.601.230 Mathematical Foundations for Computer Science; if EN.601.230 is taken first, the student cannot take EN.553.171/172 and must instead take EN.553.371, EN.553.471, or EN.553.472"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 4."
+    },
+    {
+      "name": "Computational and Numerical Mathematics",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.385", "title": "Introduction to Computational Mathematics", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.480", "title": "Numerical Linear Algebra", "credits": 4 },
+            { "code": "EN.553.481", "title": "Numerical Analysis", "credits": 4 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 4."
+    },
+    {
+      "name": "Optimization",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.361", "title": "Introduction to Optimization I", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 4."
+    },
+    {
+      "name": "Probability",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.420", "title": "Probability (FA2 Requirement)", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.421", "title": "Honors Probability", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 4. Also applies to the FA2 requirement."
+    },
+    {
+      "name": "Statistics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.430", "title": "Mathematical Statistics (FA2 Requirement)", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.431", "title": "Honors Mathematical Statistics", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 4. Also applies to the FA2 requirement."
+    },
+    {
+      "name": "Foundations",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.404", "title": "Foundational Methods in Applied Mathematics", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.405", "title": "Engineering Mathematics", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 3-4."
+    },
+    {
+      "name": "Area of Focus",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        { "primary": { "code": "AS.110.445", "title": "Mathematical and Computational Foundations of Data Science", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.433", "title": "Monte Carlo Methods", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.480", "title": "Numerical Linear Algebra", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.481", "title": "Numerical Analysis", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.493", "title": "Mathematical Image Analysis", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.110.401", "title": "Introduction to Abstract Algebra", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.110.411", "title": "Honors Algebra I", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.371", "title": "Cryptology and Coding", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.463", "title": "Network Models in Operations Research", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.471", "title": "Combinatorial Analysis", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.472", "title": "Graph Theory", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.427", "title": "Stochastic Processes and Applications to Finance I", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.441", "title": "Equity Markets and Quantitative Trading", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.442", "title": "Investment Science", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.444", "title": "Introduction to Financial Derivatives", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.445", "title": "Interest Rate and Credit Derivatives", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.447", "title": "Quantitative Portfolio Theory and Performance Analysis", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.488", "title": "Computing for Applied Mathematics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.362", "title": "Introduction to Optimization II", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.400", "title": "Mathematical Modeling and Consulting", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.453", "title": "Mathematical Game Theory", "credits": 4 }, "alternatives": [] },
+        {
+          "primary": { "code": "AS.110.405", "title": "Real Analysis I", "credits": 4 },
+          "alternatives": [ { "code": "AS.110.415", "title": "Honors Analysis I", "credits": null } ]
+        },
+        { "primary": { "code": "EN.553.426", "title": "Introduction to Stochastic Processes", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.492", "title": "Mathematical Biology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.402", "title": "Research and Design in Applied Mathematics: Data Mining", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.413", "title": "Applied Statistics & Data Analysis I", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.414", "title": "Applied Statistics and Data Analysis II", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.432", "title": "Bayesian Statistics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.436", "title": "Introduction to Data Science", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.439", "title": "Time Series Analysis", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.450", "title": "Computational Molecular Medicine", "credits": 4 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Both courses must be chosen from the SAME single Area of Focus (six areas defined below)",
+        "Courses used to satisfy the Area of Focus requirement may not also be used to fulfill the other major requirements above",
+        "Area 'Computational Mathematics': AS.110.445, EN.553.433, EN.553.480, EN.553.481, EN.553.493",
+        "Area 'Discrete Mathematics': AS.110.401, AS.110.411, EN.553.371, EN.553.463, EN.553.471, EN.553.472",
+        "Area 'Financial Mathematics': EN.553.427, EN.553.441, EN.553.442, EN.553.444, EN.553.445, EN.553.447, EN.553.488",
+        "Area 'Optimization and Operations Research': EN.553.362, EN.553.400, EN.553.453, EN.553.463",
+        "Area 'Probability and Stochastic Process': AS.110.405 or AS.110.415, AS.110.445, EN.553.426, EN.553.427, EN.553.433, EN.553.492",
+        "Area 'Statistics and Statistical Learning': AS.110.445, EN.553.400, EN.553.402, EN.553.413, EN.553.414, EN.553.432, EN.553.433, EN.553.436, EN.553.439, EN.553.450",
+        "Newly-created and newly-approved courses for the Area of Focus may be applied to satisfy this requirement in prior catalogue years"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete two courses (3-4 credits each; total 6-8 credits) from one Area of Focus. Slots list each course once even when it appears in multiple areas; area membership is given in sub_constraints because the schema has no native 'choose one area' construct."
+    },
+    {
+      "name": "Free Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Elective courses as needed to reach 120 total credits",
+        "Grades of D or higher are required; Satisfactory (S) grades will be accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Number of elective credits varies with the credit totals of courses chosen for the other requirements."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Departmental Honors: awarded to students with a GPA of 3.75 or higher in AMS (EN.553.xxx) courses; students with a primary or additional major in AMS are evaluated. Grade minimums: Foundational Abilities require C- or higher, no S/U grades (except courses offered S/U-only, e.g., Bootcamp Computing); First-Year Seminar/Design Cornerstone requires a grade of Satisfactory (S); major requirements require C- or higher with no S/U grades; free electives require D or higher and Satisfactory (S) grades are accepted.",
+  "double_count_policy": "Calculus I and II, Probability, Statistics, and the computing course each apply to both the FA2 requirement and the corresponding AMS major requirements (explicit double-counting). Courses used to satisfy the Area of Focus requirement may NOT also be used to fulfill the other major requirements. Students who earn credit for EN.553.291 Linear Algebra and Differential Equations may not use AS.110.302 Differential Equations and Applications to satisfy the Differential Equations requirement. A 600-level version of a 400-level course and an honors-level version of a standard-level course may be substituted without an exception.",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/applied-mathematics-statistics/applied-mathematics-statistics-bs/#requirementstext",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The requirements tab HTML container is id 'twozerotwofourrequirementstextcontainer', but the page text states it describes requirements for students entering JHU in Fall 2026; catalog_year recorded as 2026-27 per the page text.",
+    "Lecture-and-lab natural science options and the Calculus I-II sequence are encoded as combined codes joined with ' & ' (e.g., 'AS.020.151 & AS.020.153') because the schema slot has a single code field per option.",
+    "The catalogue lists the Calculus I and II line as '4-8' credits; encoded as primary sequence 8 credits with the honors single-course alternative at 4 credits (group total 8-12).",
+    "The 'choose one Area of Focus among six, then two courses from it' rule cannot be natively expressed in this schema; all area courses are listed as slots of one group with n=2 and the same-area constraint plus area membership captured in sub_constraints.",
+    "Credits for honors alternatives EN.553.421, EN.553.431, and AS.110.415 are not printed in the catalogue tables (the 'or' rows have blank credit cells); recorded as null.",
+    "FYS/Design Cornerstone, FA3, FA4, FA5, FA6, ePortfolio assignments, and Free Electives are tag/pool-based with no specific course codes listed in the catalogue.",
+    "University requirements and general WSE bachelor's degree requirements are referenced but not enumerated on this page.",
+    "No term-offering (Fall/Spring) information is given on the requirements page, so offered_terms_known is empty.",
+    "Transfer credit acceptance is not stated per requirement group; only noted that the first-year seminar requirement is waived for students transferring after the first year."
+  ]
+}

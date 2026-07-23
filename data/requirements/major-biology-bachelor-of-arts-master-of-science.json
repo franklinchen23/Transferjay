@@ -1,0 +1,91 @@
+{
+  "program": "Biology, Bachelor of Arts/Master of Science",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": 36,
+  "requirement_groups": [
+    {
+      "name": "Students must complete all requirements for the B.A. or B.S. degree",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "The combined B.A./M.S. (or B.S./M.S.) degree in Molecular and Cellular Biology is open only to Johns Hopkins University undergraduates majoring in Biology or Molecular and Cellular Biology. All undergraduate major requirements (documented on separate catalogue pages) must be completed in addition to the requirements below."
+    },
+    {
+      "name": "The 7 courses below must be completed",
+      "rule": "all",
+      "n": 7,
+      "courses": [
+        { "code": "AS.020.551", "title": "Mentored Research", "credits": 7 },
+        { "code": "AS.020.552", "title": "Mentored Research", "credits": 2 },
+        { "code": "AS.020.553", "title": "Mentored Research", "credits": 7 },
+        { "code": "AS.020.603", "title": "Master's Seminar: Molecular & Cellular Biology I", "credits": 2 },
+        { "code": "AS.020.604", "title": "Master's Seminar: Molecular and Cellular Biology II", "credits": 2 },
+        { "code": "AS.020.805", "title": "Teaching Practicum - Masters", "credits": 2 },
+        { "code": "AS.020.806", "title": "Teaching Practicum - Masters II", "credits": 2 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "All seven courses are required."
+    },
+    {
+      "name": "Four additional advanced or specialized courses, at least two of which are at the 600-level or above.",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "courses": [
+        { "code": "AS.020.304", "title": "Molecular Biology", "credits": null },
+        { "code": "AS.020.312", "title": "Introduction to the Human Brain", "credits": null },
+        { "code": "AS.020.612", "title": "Introduction to the Human Brain", "credits": null },
+        { "code": "AS.020.317", "title": "Great Experiments in Biology", "credits": null },
+        { "code": "AS.020.615", "title": "Great Experiments in Biology", "credits": null },
+        { "code": "AS.020.325", "title": "Scientific Research Process and Practice", "credits": null },
+        { "code": "AS.020.326", "title": "RNA Biology during Development", "credits": null },
+        { "code": "AS.020.329", "title": "Microbiology", "credits": null },
+        { "code": "AS.020.629", "title": "Microbiology", "credits": null },
+        { "code": "AS.020.331", "title": "Human Genetics", "credits": null },
+        { "code": "AS.020.630", "title": "Human Genetics", "credits": null },
+        { "code": "AS.020.337", "title": "Stem Cells & the Biology of Aging & Disease", "credits": null },
+        { "code": "AS.020.347", "title": "AIDS", "credits": null },
+        { "code": "AS.020.374", "title": "Comparative Physiology", "credits": null },
+        { "code": "AS.020.375", "title": "Human Anatomy & Embryology", "credits": null },
+        { "code": "AS.020.383", "title": "Genetic Analysis", "credits": null },
+        { "code": "AS.020.683", "title": "Genetic Analysis", "credits": null },
+        { "code": "AS.020.637", "title": "Genomes & Development", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Group total is 12 credits. At least two of the four courses must be at the 600-level or above. Several courses are offered as 300-level/600-level pairs, either version satisfies the course: AS.020.312 or AS.020.612; AS.020.317 or AS.020.615; AS.020.329 or AS.020.629; AS.020.331 or AS.020.630; AS.020.383 or AS.020.683. Footnote 1: Eligible courses are listed on the Biology Department website (https://bio.jhu.edu/ba-ms-program/requirements/), so the catalogue list may not be exhaustive."
+    },
+    {
+      "name": "Final report and presentation",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Footnote 2: The Mentored Research Program culminates in the preparation of a written report of the research project in the form of a thesis. The written report and an oral presentation of the work are evaluated by a Thesis Committee. Passing performance, as judged by the committee, is required for the M.S. degree."
+    },
+    {
+      "name": "Teaching",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Footnote 3: Teaching is an integral component of the master's degree. The teaching requirement is fulfilled as a teaching assistant for lecture and/or lab courses for two semesters."
+    }
+  ],
+  "gpa_rules": "Admission: Hopkins Biology majors and Molecular and Cellular Biology majors who have achieved a minimum overall grade point average of 3.2, and a minimum natural science grade-point average of 3.0, and have had at least two semesters of previous research experience may apply for admission during their junior or senior year; students with a GPA below the minimum requirement will be considered under special circumstances. Completion: students admitted to the combined program will be awarded the M.S. degree if they complete the listed requirements, receive a grade of B or better in all courses during the duration of the program, and achieve passing performance on the final written report and oral presentation of the research project as judged by the Thesis Committee.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/biology/biology-bachelor-arts-master-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue page states 'Students must complete all requirements for the B.A. or B.S. degree and the following requirements' — the 36 credits and course table shown are the combined-degree (M.S. portion) requirements only; the underlying Biology or Molecular and Cellular Biology undergraduate major requirements live on separate catalogue pages.",
+    "The 'degree' field is recorded as BA per the program name, but the catalogue notes the combined degree is offered as B.A./M.S. or B.S./M.S. in Molecular and Cellular Biology.",
+    "Individual credit values for the courses in the 'Four additional advanced or specialized courses' group are not stated in the catalogue table; only the group total of 12 credits is given.",
+    "AS.020.552 Mentored Research (2 credits) appears as plain text rather than a hyperlinked course code in the catalogue table, but the code and credits are transcribed exactly as shown.",
+    "The elective list for the four advanced/specialized courses may not be exhaustive: footnote 1 says eligible courses are listed on the Biology Department website (https://bio.jhu.edu/ba-ms-program/requirements/).",
+    "'Final report and presentation' and 'Teaching' appear as requirement rows with no credit values; they are represented as course-less requirement groups with the footnote text in notes.",
+    "Transfer credit and double-counting policies are not stated on this catalogue page.",
+    "The output directory 'undefined' was specified literally by the task (likely an uninterpolated variable); the file was written to D:\\Transfer tool\\undefined\\major-biology-bachelor-of-arts-master-of-science.json."
+  ]
+}

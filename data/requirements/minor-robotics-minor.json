@@ -1,0 +1,69 @@
+{
+  "program": "Robotics, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": 18,
+  "requirement_groups": [
+    {
+      "name": "At least one (R) coded course with SIS POS tag, ROBO-RMRR",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "R = Robot Kinematics and Dynamics. The catalogue does not list specific courses; approved courses are identified in SIS by POS tag ROBO-RMRR and maintained on the LCSR program website. Courses may satisfy more than one code designation."
+    },
+    {
+      "name": "At least one (C) coded course with SIS POS tag, ROBO-RMCC",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "C = Computation and Sensing. Approved courses identified in SIS by POS tag ROBO-RMCC; current list maintained on the LCSR program website."
+    },
+    {
+      "name": "At least one (S) coded course with SIS POS tag, ROBO-RMSS",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "S = Systems Theory, Signal Processing and Control. Approved courses identified in SIS by POS tag ROBO-RMSS; current list maintained on the LCSR program website."
+    },
+    {
+      "name": "At least one (L) Lab course with SIS POS tag, ROBO-RMLB",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "L = Laboratory Course. Approved courses identified in SIS by POS tag ROBO-RMLB; current list maintained on the LCSR program website."
+    },
+    {
+      "name": "At least one (SUP) Supplemental Course with SIS POS tag, ROBO-RMSU",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Sup = Advanced Supplementary Course; may be obtained in specialized applications (such as space, medicine, or marine systems) or in one of the three core skill areas (R, S, C). Approved courses identified in SIS by POS tag ROBO-RMSU; current list maintained on the LCSR program website."
+    },
+    {
+      "name": "Additional courses to reach the credit requirement",
+      "rule": "choose_n_credits",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "The minor requires a minimum of 6 courses and 18 credits. Once all code requirements have been fulfilled, students must take additional courses to meet the 18-credit requirement. A 600-level version of a 400-level course may be substituted to satisfy the requirement without the need for an exception. A maximum of 3 credits may be earned through Customized Academic Learning approved by the Laboratory for Computational Sensing and Robotics (LCSR)."
+    }
+  ],
+  "gpa_rules": "Grades C- or higher are required. No Satisfactory/Unsatisfactory (S/U) grade is accepted.",
+  "double_count_policy": "Courses may satisfy more than one code designation. At least 6 of the 18 credits must be completed outside the student's primary major department; however, courses cross-listed with the student's home department may count toward this requirement.",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/robotics-computational-sensing/robotics-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue does not list any specific course codes, titles, or per-course credits for this minor; requirements are defined by code categories (R, S, C, L, Sup) identified via SIS POS tags (ROBO-RMRR, ROBO-RMCC, ROBO-RMSS, ROBO-RMLB, ROBO-RMSU), with the current approved course list maintained on the LCSR program website. All 'courses' arrays are therefore empty.",
+    "The catalogue states these requirements apply to students entering JHU as degree-seeking students in Fall 2026; students who entered prior to Fall 2026 should view the appropriate archived catalogue. Page is from the 2025-2026 JHU Academic Catalogue.",
+    "Transfer credit policy is not explicitly stated in the catalogue; allows_transfer_credit set to null for all groups.",
+    "The task template supplied 'undefined' for the retrieved field and output directory; the actual retrieval date (2026-07-21) was used, and the file was written to the literal 'undefined' directory as instructed.",
+    "The 'n' for the final group (additional courses) is null because the number of extra credits depends on how many credits the code-requirement courses carry; the binding constraints are the 18-credit and 6-course minimums."
+  ]
+}

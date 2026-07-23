@@ -1,0 +1,90 @@
+{
+  "schema_version": 2,
+  "program": "History of Art, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 38,
+  "total_credits_max": 55,
+  "requirement_groups": [
+    {
+      "name": "Core Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.010.101", "title": "Introduction to Art History, Pre-1400", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.010.102", "title": "Introduction to Art History, 1400 to the Present", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": true,
+      "notes": "8 credits total."
+    },
+    {
+      "name": "Six Advanced-Level Courses (010.2xx-4xx)",
+      "rule": "choose_n_courses",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "One course in ancient art history (pool tag HART-ANC), 3 credits",
+        "One course in medieval art history (pool tag HART-MED), 3 credits",
+        "One course in Renaissance/early modern art history (pool tag HART-RENEM), 3 credits",
+        "One course in modern art history (pool tag HART-MODERN), 3 credits",
+        "Two courses in any period, 6 credits",
+        "All six courses must be advanced-level History of Art courses numbered 010.2xx-4xx",
+        "At least two of the six courses must be at the 400 level",
+        "Courses should relate to at least two geographical and/or cultural contexts"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "18 credits total. Students should consult with their faculty advisor and/or the Director of Undergraduate Studies in choosing their courses."
+    },
+    {
+      "name": "Three Additional Courses",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Only one of the three elective courses may be at the 100-level",
+        "All electives must be in the History of Art department, or courses offered in or cross-listed with the Center for Visual Arts (AS.371)"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "9 credits total. Exceptions to these rules may be reviewed with the Director of Undergraduate Studies."
+    },
+    {
+      "name": "Intermediate Knowledge of a Foreign Language",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Proficiency is verified by completion of at least one semester of coursework (3-5 credits) at the second-semester intermediate level or higher",
+        "Students with existing fluency may fulfill the requirement by completing a semester of an advanced course (in literature, culture, or other subject) taught in the language",
+        "If the language is not offered at Hopkins, or for other cases outside the above, contact the Director of Undergraduate Studies for alternate verification options"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists a 3-20 credit range for this requirement depending on the student's starting level. See the department website for additional guidance; students planning to continue to graduate school in History of Art should discuss which language(s) to pursue with their advisor and/or the Director of Undergraduate Studies."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All courses taken towards a History of Art major requirement must be taken for a letter grade and a grade of C- or higher must be achieved. Exception: if a student takes a First-Year Seminar (AS.001.xxx) cross-listed with History of Art and earns an S grade, that course may apply towards major requirements even though it is graded satisfactory/unsatisfactory. Graduation with honors requires a cumulative GPA of 3.7 or higher in History of Art and successful completion of an honors thesis (enrollment in AS.010.521 or AS.010.522 Honors Thesis, 3 credits).",
+  "double_count_policy": "No general double-counting policy stated on this page. Honors Thesis credits (AS.010.521 or AS.010.522) are in addition to the normal major requirements and do not count as an elective or advanced course.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/history-art-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Program-wide rule with no dedicated schema field: at least five courses (fifteen credits) in the major must be at the 300-level or higher.",
+    "Program-wide transfer rule: courses taken at another institution that are not directly equivalent to a JHU course may not apply towards these requirements without permission of the Director of Undergraduate Studies; per-group allows_transfer_credit set to true on that basis (foreign language left null as verification is proficiency-based).",
+    "The foreign language requirement is a proficiency requirement (3-20 credits depending on starting level, driving the program total range of 38-55 credits); modeled as choose_n_courses with n=1 for the single minimum verifying course.",
+    "The six-course advanced-level distribution spans four Schedule of Classes pool tags (HART-ANC, HART-MED, HART-RENEM, HART-MODERN) plus two free-period courses; because the schema allows only one pool_tag per group, tags are recorded in sub_constraints and pool_tag is null.",
+    "Page header states 2026-27 Edition, but a footer link on the same page reads '2025-2026 JHU Academic Catalogue'; catalog_year recorded as 2026-27 per the page header."
+  ]
+}

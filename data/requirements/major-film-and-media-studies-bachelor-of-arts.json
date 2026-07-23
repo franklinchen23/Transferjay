@@ -1,0 +1,175 @@
+{
+  "schema_version": 2,
+  "program": "Film and Media Studies, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 51,
+  "total_credits_max": 55,
+  "requirement_groups": [
+    {
+      "name": "Second language (two semesters at Elements/First-Year level or demonstrated proficiency equivalent to one year of Elements/First-Year)",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Two semesters at Elements/First-Year level, 6-10 credits total (per-semester language courses run 3-5 credits)",
+        "Demonstrated proficiency equivalent to one year of Elements/First-Year satisfies the requirement in lieu of coursework",
+        "Applicable languages: American Sign Language, Ancient Greek, Arabic, Chinese, French, German, Hebrew, Hindi, Italian, Japanese, Korean, Latin, Portuguese, Russian, Spanish, and Yiddish"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Catalogue lists this as the first row of the major course list with 6-10 credits; the 51-55 total-credit range comes from this row."
+    },
+    {
+      "name": "Required core courses (listed in the Film and Media Studies Major Requirements course list)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.061.140", "title": "Introduction to Cinema, 1892-1960", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.061.141", "title": "Introduction to Cinema, 1960-present", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.061.150", "title": "Introduction to Film Production", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.061.145", "title": "Introduction to Digital Video Production: Visual Language", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.061.152", "title": "Introduction to Digital Video Production", "credits": null },
+            { "code": "AS.061.205", "title": "Introduction to Screenwriting", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.061.226", "title": "Special Topics: Writing About Film (or other Special Topics w/Writing Intensive designation)", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "For AS.061.226, another Special Topics course with Writing Intensive designation may substitute (designation-based alternative, no specific course code given)"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Transfer policy (program-wide): all courses applied toward the major must be taken for a letter grade with a grade of C- or better; courses taken at another institution that are not directly equivalent to a JHU course may not apply towards the major without permission of the Director of Undergraduate Studies."
+    },
+    {
+      "name": "One 200-level critical studies film course (POS-tag CRITST)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "CRITST",
+      "sub_constraints": [
+        "Course must be at the 200 level"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "3 credits. Sample Program of Study refers to this tag as FILM-CRITST."
+    },
+    {
+      "name": "Three 300- or 400-level critical studies film courses (POS-tag CRITST)",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "CRITST",
+      "sub_constraints": [
+        "Courses must be at the 300 or 400 level"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "9 credits. Sample Program of Study refers to this tag as FILM-CRITST."
+    },
+    {
+      "name": "One 200- or 300-level production course (FILM-PROD) or One 200- to 400-level screenwriting course (FILM-SCRWRT)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Option A: one 200- or 300-level production course carrying POS-tag FILM-PROD",
+        "Option B: one 200- to 400-level screenwriting course carrying POS-tag FILM-SCRWRT"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "3 credits. Group is defined by two alternative POS-tag pools (FILM-PROD or FILM-SCRWRT), so pool_tag is left null."
+    },
+    {
+      "name": "Two Film and Media Studies Electives (AS.061.1xx-4xx)",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Any AS.061 course numbered 100- through 400-level",
+        "Footnote to Sample Program of Study: at least two of the four Film and Media Studies Electives must be at the 300- or 400-level (satisfied by the separate Upper-Level Electives group)"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "6 credits."
+    },
+    {
+      "name": "Two Upper-Level Film and Media Studies Electives (AS.061.3xx-4xx)",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Courses must be AS.061 at the 300 or 400 level"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "6 credits."
+    },
+    {
+      "name": "Senior Capstone Project",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.061.440", "title": "Senior Capstone Project: Production", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.061.441", "title": "Senior Capstone Project: Critical Studies", "credits": null },
+            { "code": "AS.061.542", "title": "Senior Capstone Project: Screenwriting", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists this as the final row of the major course list (3 credits); no separate heading is used for it."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": { "code": "AS.061.226", "title": "Special Topics: Writing About Film", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must complete at least 6 credits of Writing and Communication Foundational Ability coursework in one major",
+        "Fulfilled by completing AS.061.226 (required 3-credit course of the major) plus one FMS course with POS-tag CRIT-ST or SCRWRT (at least 3 credits) that is designated as a Writing and Communications course"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Overlay requirement: the courses used here also count toward the major requirement groups above; it does not add credits beyond the 51-55 total."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All courses applied toward the major must be taken for a letter grade and a grade of C- or better must be earned.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/film-media-studies/film-media-studies-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "catalog_year set to 2026-27 per task instruction, but the fetched page's print dialog links to the '2025-2026 Johns Hopkins University Academic Catalogue' PDF; the page may be the 2025-26 edition.",
+    "The requirements listed apply to students entering JHU in Fall 2023 and later; students who entered earlier follow archived catalogues.",
+    "POS-tag naming is inconsistent on the page: the requirements table uses 'CRITST', the Sample Program of Study uses 'FILM-CRITST', and the Writing and Communication paragraph uses 'CRIT-ST' and 'SCRWRT' (vs 'FILM-SCRWRT' elsewhere). Table wording was preserved per group.",
+    "Second language row is a credit range (6-10) because per-semester language credits vary by language (3-5); demonstrated proficiency can satisfy it with 0 credits, though the printed total remains 51-55.",
+    "Alternatives listed only as 'or' rows (AS.061.152, AS.061.205, AS.061.441, AS.061.542) carry no credit value in the catalogue table, so credits are null for them.",
+    "AS.061.226 permits substitution by 'other Special Topics w/Writing Intensive designation' — a designation-based alternative with no specific course codes, recorded in sub_constraints rather than the alternatives array.",
+    "The catalogue presents the major as one flat course list without area headers; group names for tag/elective rows use the row comment text verbatim, and the fixed-course rows were gathered into a 'Required core courses' group with a descriptive (non-catalogue) name, as was 'Senior Capstone Project'."
+  ]
+}

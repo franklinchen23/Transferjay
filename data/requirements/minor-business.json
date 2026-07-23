@@ -1,0 +1,49 @@
+{
+  "program": "Business, Minor",
+  "type": "minor",
+  "school": "Carey",
+  "degree": null,
+  "total_credits_required": 24,
+  "requirement_groups": [
+    {
+      "name": "Business Minor Required Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "BU.667.310", "title": "Business Analytics", "credits": 3 },
+        { "code": "BU.667.311", "title": "Economics for Decision Making", "credits": 3 },
+        { "code": "BU.667.312", "title": "Marketing Management", "credits": 3 },
+        { "code": "BU.667.313", "title": "Principles of Finance", "credits": 3 },
+        { "code": "BU.667.314", "title": "Operations Management", "credits": 3 },
+        { "code": "BU.667.315", "title": "Organizational Management", "credits": 3 },
+        { "code": "BU.667.400", "title": "Business Capstone", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Seven required courses, 3 credits each. Business courses are open to all Johns Hopkins Arts & Sciences and Engineering students. These requirements apply only to students who declare the minor starting in the fall 2021 semester; for requirements prior to fall 2021, contact the program."
+    },
+    {
+      "name": "Complete one elective from below",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "EN.660.203", "title": "Financial Accounting", "credits": 3 },
+        { "code": "BU.667.325", "title": "Scaling Startups: Ideation, Financing, and High-Growth Strategies", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue table lists 3 credits on the 'Complete one elective from below' chooser row rather than on each elective course row; each elective is a 3-credit course."
+    }
+  ],
+  "gpa_rules": "Students must earn a letter grade of C- or higher in all courses counted towards the Business Minor requirements.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/business/degrees-certificates/undergraduate-minor-business/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalogue page header states '2026-27 Edition' while the page's print-options block references the '2025-2026 JHU Academic Catalogue'; requirements were transcribed from the live 2026-27 edition page.",
+    "Individual credit values for the two elective courses are not printed on their own table rows; the 3 credits appears on the 'Complete one elective from below' line.",
+    "Transfer credit policy is not stated on the catalogue page (allows_transfer_credit left null).",
+    "Double-counting policy is not stated on the catalogue page (double_count_policy left null).",
+    "The catalogue notes these requirements apply only to students who declared the minor in fall 2021 or later; earlier declarations may follow different requirements.",
+    "Older program descriptions elsewhere list BU.667.440 as the capstone and EN.660.203 as required; the current catalogue page lists BU.667.400 Business Capstone as required and EN.660.203 as an elective option."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "program": "Mathematics, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 28,
+  "requirement_groups": [
+    {
+      "name": "Calculus I",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists AS.110.106 with 'or AS.110.108' as alternates on one 4-credit line; the credit value is printed once for the row."
+    },
+    {
+      "name": "Select one of the following (Calculus II)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": 4 },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+        { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue row reads 'Select one of the following' worth 4 credits; individual course rows do not repeat the credit value."
+    },
+    {
+      "name": "Calculus III",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.110.202", "title": "Calculus III", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "One 200-level or above math course (excluding AS.110.202)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "4 credits. Footnote 1: Math courses are defined as courses AS.110.xxx. No specific course list is given; any AS.110.xxx course at the 200 level or above qualifies except AS.110.202."
+    },
+    {
+      "name": "Three 300-level or above math courses",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "12 credits. Footnote 2: One of the courses used to satisfy this requirement may be from the Applied Mathematics and Statistics Department (AMS), designated EN.553.3xx or above. No other substitutions are allowed. Introductory text also states one EN.553.xxx course at the 300-level or above may be substituted for one of the elective courses, and that one- or two-credit math courses may not apply."
+    }
+  ],
+  "gpa_rules": "All courses used to meet the mathematics minor requirements must be completed with a grade of C- or better and may not be taken using the S/U grading scheme.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/mathematics/mathematics-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue's course-list table does not name the first three groups; group names 'Calculus I', 'Select one of the following (Calculus II)', and 'Calculus III' reflect the table's row structure (an or-pair, a select-one block, and a single required course).",
+    "Credits for or-alternates (AS.110.108) and for the Calculus II options (AS.110.107/109/113) are printed once per row in the catalogue, not per course; the shared 4-credit row value was applied to each listed alternative.",
+    "The 200-level elective and the three 300-level electives have no enumerated course list in the catalogue; courses arrays are left empty with the rules captured in notes.",
+    "No transfer-credit or double-counting policy specific to the minor is stated on this page; those fields are null.",
+    "The page has a single Requirements tab; total of 28 credits is stated explicitly by the catalogue ('Total Credits 28')."
+  ]
+}

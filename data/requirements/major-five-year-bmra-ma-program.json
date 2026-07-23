@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "program": "Five-Year BMRA/MA Program",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2026-27",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Admission coursework — BM Recording Arts & Sciences applicants (completion by end of third year)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": null, "title": "Calculus I", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Calculus II", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Physics I", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Physics II", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Introduction to Electrical & Computer Engineering", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Recording 3b", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "All listed coursework must be completed by the end of the applicant's third year of study",
+        "Requires recommendation from Recording Arts coordinator or Acoustics coordinator"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "These are admission prerequisites for BM Recording Arts & Sciences students applying to the five-year BMRA/MA. The catalogue lists them as 'Calculus I, II', 'Physics I, II', 'Introduction to Electrical & Computer Engineering', 'Recording 3b' without course codes or credit values."
+    },
+    {
+      "name": "Admission coursework — BM Music for New Media applicants (completion by end of third year)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": null, "title": "Calculus I", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Calculus II", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Physics I", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Physics II", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Recording 3b", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Music for New Media 4", "credits": null }, "alternatives": [] },
+        { "primary": { "code": null, "title": "The Tools of New Media 2", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "All listed coursework must be completed by the end of the applicant's third year of study",
+        "Requires recommendation from Recording Arts & Sciences coordinator or Acoustics coordinator"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "These are admission prerequisites for BM Music for New Media students applying to the five-year BMRA/MA with an adjusted program of study. Adjustments are detailed on the 'Five-Year BM/MA: Music for New Media Variant' page (https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/accelerated-graduate-degrees/five-year-bmra-ma-program/mfn-variant/). The catalogue lists the courses without course codes or credit values."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Admittance to the BMRA/MA program requires a cumulative GPA of 3.5.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/accelerated-graduate-degrees/five-year-bmra-ma-program/",
+  "retrieved": "2026-07-21",
+  "confidence": "medium",
+  "extraction_issues": [
+    "The catalogue page for this program contains only Admission Requirements; it does not publish a curriculum table, requirement groups with course codes/credits, or a total credit count for the five-year program. The fifth-year curriculum is the Master of Arts in Audio Sciences, whose requirements live on a separate catalogue page not covered here.",
+    "No course codes or credit values are given anywhere on the page; all slot codes and credits are therefore null (none were invented).",
+    "The catalogue lists 'Calculus I, II' and 'Physics I, II' each on a single line; these were split into separate slots (Calculus I, Calculus II, Physics I, Physics II).",
+    "Program leads to both the BM in Recording Arts & Sciences and an MA in Audio Sciences; the 'degree' field can hold only one value, so 'BM' was used.",
+    "Other admission conditions not representable as requirement groups: applications and materials due to Academic Affairs by May 1 of the student's third year; admission does not extend financial aid beyond a fifth year and does not guarantee continued major lessons in performance or composition."
+  ]
+}

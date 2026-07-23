@@ -1,0 +1,76 @@
+{
+  "schema_version": 2,
+  "program": "History, Bachelor of Arts/Master of Arts Four-Year Program",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Admission Prerequisites",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "GPA of 3.8 or higher",
+        "completion of language requirements through the intermediate level by the end of the junior year",
+        "faculty sponsor in the Department of History secured in advance of application",
+        "formal application to the regular graduate program in history; application deadline is December 15 of the junior year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The program assumes the student will complete most other requirements for graduation (i.e., the regular BA requirements) by the end of the junior year."
+    },
+    {
+      "name": "Graduate Reading and Research Seminars or Independent Study (senior year)",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "6-7 credits of graduate reading and research seminars or independent study EACH semester of the senior year (i.e., 12-14 credits over the two semesters)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue states a per-semester credit range of 6-7; n is recorded as the per-semester minimum. No specific course codes are listed in the catalogue."
+    },
+    {
+      "name": "Graduate Field Examination",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "mastery of the scholarship in the student's area of research concentration, demonstrated by successful completion of a graduate field examination in that area of concentration"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Major Scholarly Research Essay (in lieu of senior thesis)",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "completion of a major scholarly research essay equivalent in quality to those completed by first-year graduate students in the regular doctoral program"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Replaces the senior thesis."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Minimum prerequisite for admission: GPA of 3.8 or higher.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/history/history-bachelor-arts-master-four-year-program/",
+  "retrieved": "2026-07-21",
+  "confidence": "medium",
+  "extraction_issues": [
+    "The catalogue page for this program is entirely narrative: it lists no course codes, no course tables, and no Requirements tab (verified in the raw HTML: no sc_courselist table and no requirements anchor). All four requirement_groups therefore have empty slots arrays.",
+    "The accelerated BA-MA program grants both a BA and an MA in four years; the 'degree' field only records the undergraduate BA. The underlying History BA major requirements live on a separate catalogue page and are not restated here.",
+    "'6-7 credits ... each semester' was normalized as choose_n_credits with n=6 (per-semester minimum); the 7-credit upper bound and the each-semester scoping are recorded in sub_constraints/notes rather than as a program-level total, since the catalogue never states an annual or program total.",
+    "No total credit requirement, double-counting policy, transfer-credit policy, or term offerings are stated on the page; these fields are null/empty rather than inferred.",
+    "Contact for details: Graduate Program Coordinator, Department of History (per the catalogue page)."
+  ]
+}

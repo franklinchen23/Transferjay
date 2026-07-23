@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "program": "History of Art, Bachelor of Arts/Master of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "BA Degree Requirements (History of Art major, honors track)",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Admission to the BA/MA program is restricted to current Johns Hopkins University undergraduate History of Art majors who are pursuing the honors track in the department, including writing a senior honors thesis",
+        "All requirements for the BA must be completed by the end of the fourth year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue page for the BA/MA program does not enumerate BA-level courses; the undergraduate requirements are those of the History of Art BA major (honors track with senior honors thesis), listed on the separate History of Art, Bachelor of Arts catalogue page. In the senior (fourth) year, students devise a program of study to prepare for advanced work in the fifth year."
+    },
+    {
+      "name": "MA (fifth) year: graduate seminars",
+      "rule": "choose_n_courses",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "All six must be graduate seminars offered in the History of Art Department"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'Take six graduate seminars in the History of Art Department'. No specific course codes are listed in the catalogue."
+    },
+    {
+      "name": "MA (fifth) year: modern language proficiency",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Demonstrate reading proficiency in one modern language according to the department's modern language requirements"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Proficiency requirement, not a course requirement; the department's modern language requirements govern how it is demonstrated."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Admission is based on outstanding performance in previous History of Art courses; no numeric GPA threshold is stated in the catalogue.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/history-art-bachelor-arts-master-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "medium",
+  "extraction_issues": [
+    "The catalogue page (fetched in full via its PDF version, history-art-bachelor-arts-master-arts.pdf) contains no course codes, course titles, or credit counts; requirements are stated only at the program level.",
+    "Undergraduate (BA) course-level requirements are not restated on this page; they are the History of Art BA major requirements (honors track with senior honors thesis), which live on a separate catalogue page not fetched here.",
+    "Total credits required for the combined BA/MA are not stated.",
+    "Admission/process details from the page not modeled as requirement groups: students declare interest in spring of junior year; consult the director of undergraduate studies, faculty advisor, and department administrator before applying; formal graduate application due December 15 of senior year for spring admission (concurrent status); application materials are Statement of Purpose (max 3 pages), transcript(s), and a sample of work (max 30 pages); GRE not required; no application fee; MA year charged at 50% of yearly tuition.",
+    "Degrees are conferred consecutively (BA at end of senior year, MA at end of fifth year); no summer degree conferral; MA completion must conform to university Graduate Board spring deadlines."
+  ]
+}

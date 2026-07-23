@@ -1,0 +1,184 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Music in Composition",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2026-27",
+  "total_credits_required": 144,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Major Area",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.100.100", "title": "Major Lesson 1 HR", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.310.545", "title": "Composition Seminar (UG)", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.310.546", "title": "Composition Seminar (UG)", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.310.701", "title": "Composition Recital (UG)", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.910.xxx", "title": "Large Ensemble", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.010.100", "title": "Minor Lesson 1/2 Hour", "credits": 1 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.100.100 Major Lesson 1 HR: eight (8) semesters required at 4 credits each, 32 credits total",
+        "PY.310.545 & PY.310.546 Composition Seminar (UG): eight (8) semesters required (alternating fall/spring numbers), 8 credits total",
+        "PY.910.xxx Large Ensemble: 4 credits total (wildcard pool, any PY.910.xxx large ensemble)",
+        "PY.010.100 Minor Lesson 1/2 Hour: taken four (4) times, 4 credits total (footnote 1: students double majoring in Composition and Music Education need two (2) credits of Minor Lessons)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue row credits are cumulative: Major Lesson 32, Composition Seminar 8, Composition Recital 2, Large Ensemble 4, Minor Lesson 4. Per-semester credits above are taken from the catalogue's Sample Program of Study grid."
+    },
+    {
+      "name": "The Breakthrough Curriculum",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.123.111", "title": "Exploring Arts Careers", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.123.311", "title": "Building a Brand and Portfolio", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.123.312", "title": "Pitching Your Creative Idea (UG)", "credits": 2 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Sample program note: PY.123.111 Exploring Arts Careers may be taken either semester sophomore year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Supportive Courses in Music",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.715.123", "title": "Ear Training 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.124", "title": "Ear Training 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.223", "title": "Ear Training 3", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.224", "title": "Ear Training 4", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.155", "title": "Keyboard Studies 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.156", "title": "Keyboard Studies 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.255", "title": "Keyboard Studies 3", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.256", "title": "Keyboard Studies 4", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.111", "title": "Theory 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.112", "title": "Theory 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.211", "title": "Theory 3", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.3xx", "title": "Topics in Music Theory", "credits": 6 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.450", "title": "Music Theory Capstone", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.6xx", "title": "Music Theory Advanced Elective", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.413", "title": "Orchestration 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.414", "title": "Orchestration 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.330.311", "title": "Conducting", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.350.463", "title": "Introduction to Computer Music", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.350.464", "title": "Introduction to Computer Music 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.210", "title": "Introduction to Musicology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.215", "title": "Western Art Music, 1600-1950", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.3xx", "title": "Topics in Musicology", "credits": 6 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.710.3xx Topics in Music Theory: 6 credits (two 3-credit topics courses per the sample program)",
+        "PY.610.3xx Topics in Musicology: 6 credits (two 3-credit topics courses per the sample program)",
+        "PY.710.6xx Music Theory Advanced Elective: 3 credits; footnote 2: Composition majors must complete one Topics in Music Theory class before enrolling in a graduate seminar",
+        "Catalogue lists sequence rows with cumulative credits: Ear Training 1-4 = 8, Keyboard Studies 1-4 = 8, Theory 1-3 = 9, Orchestration 1-2 = 6, Introduction to Computer Music 1-2 = 6"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "General Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.260.115", "title": "Core 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.216", "title": "Core 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.xxx", "title": "Liberal Arts Elective Courses", "credits": 18 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.260.xxx Liberal Arts Elective Courses: 18 credits from the PY.260.xxx liberal-arts pool (sample program spreads these as 3-credit courses across six semesters)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [
+        { "primary": { "code": null, "title": "Electives (free choice)", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists a single 'Electives' line worth 3 credits with no course-code restriction."
+    }
+  ],
+  "offered_terms_known": {
+    "PY.310.545": "Fall",
+    "PY.310.546": "Spring",
+    "PY.310.701": "Spring",
+    "PY.123.111": "Fall and Spring",
+    "PY.123.311": "Fall",
+    "PY.123.312": "Spring",
+    "PY.715.123": "Fall",
+    "PY.715.124": "Spring",
+    "PY.715.223": "Fall",
+    "PY.715.224": "Spring",
+    "PY.715.155": "Fall",
+    "PY.715.156": "Spring",
+    "PY.715.255": "Fall",
+    "PY.715.256": "Spring",
+    "PY.710.111": "Fall",
+    "PY.710.112": "Spring",
+    "PY.710.211": "Fall",
+    "PY.710.413": "Fall",
+    "PY.710.414": "Spring",
+    "PY.710.450": "Spring",
+    "PY.330.311": "Fall",
+    "PY.350.463": "Fall",
+    "PY.350.464": "Spring",
+    "PY.610.210": "Fall",
+    "PY.610.215": "Spring",
+    "PY.260.115": "Fall",
+    "PY.260.216": "Spring"
+  },
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/composition-bachelor-music/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "offered_terms_known is INFERRED from the placement of courses in the catalogue's Sample Program of Study grid (e.g. odd-numbered seminar sections in first semester, even-numbered in second), not from explicit term-offering data; treat as advisory.",
+    "The catalogue's requirement table lists cumulative credits for repeated/sequenced courses (e.g. PY.100.100 Major Lesson = 32 credits over 8 semesters, Ear Training 1-4 = 8 credits combined); this file records per-course/per-semester credits from the sample plan, with cumulative totals preserved in sub_constraints.",
+    "The requirements page defers common Bachelor of Music degree requirements to the 'Bachelor of Music Degree' page (https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/); any GPA, residency, or transfer-credit rules live there and are not restated on this program page, hence gpa_rules and double_count_policy are null.",
+    "Wildcard pools (PY.910.xxx Large Ensemble, PY.710.3xx Topics in Music Theory, PY.710.6xx Music Theory Advanced Elective, PY.610.3xx Topics in Musicology, PY.260.xxx Liberal Arts Electives) are recorded as single slots with the wildcard code exactly as the catalogue prints it.",
+    "No 'or'/alternative courses appear anywhere in this program's requirement table, so all alternatives arrays are empty."
+  ]
+}

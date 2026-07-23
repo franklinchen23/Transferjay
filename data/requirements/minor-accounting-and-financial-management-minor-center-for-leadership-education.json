@@ -1,0 +1,74 @@
+{
+  "program": "Accounting and Financial Management, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": 21,
+  "requirement_groups": [
+    {
+      "name": "Core Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "EN.660.105", "title": "Foundations of American Enterprise", "credits": 3 },
+        { "code": "EN.660.250", "title": "Identifying and Capturing Markets", "credits": null },
+        { "code": "EN.660.203", "title": "Financial Accounting", "credits": 3 },
+        { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 },
+        { "code": "EN.661.250", "title": "Oral Presentations", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total: 9 credits. Two of the three requirements have alternatives: EN.660.105 Foundations of American Enterprise OR EN.660.250 Identifying and Capturing Markets; EN.661.110 Professional Writing and Ethics OR EN.661.250 Oral Presentations. EN.660.203 Financial Accounting is required with no alternative. The catalogue table does not print a credit value on the 'or' alternative rows."
+    },
+    {
+      "name": "Statistics Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "EN.660.207", "title": "Reasoning with Data", "credits": 3 },
+        { "code": "AS.230.205", "title": "Introduction to Social Statistics", "credits": 4 },
+        { "code": "AS.280.345", "title": "Public Health Biostatistics", "credits": 4 },
+        { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": 4 },
+        { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+        { "code": "EN.553.430", "title": "Mathematical Statistics", "credits": 4 },
+        { "code": "EN.553.431", "title": "Honors Mathematical Statistics", "credits": 4 }
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Complete one course from the list (Total: 3-4 credits). The list also permits an 'Other approved 200-level or higher Statistics course' (3-4 credits). Footnote 1: 'A transferred 200-level or higher statistics course without a direct equivalency to a JHU course may be used to fulfill the Statistics Course requirement and does not require an exception.'"
+    },
+    {
+      "name": "Upper-Level Electives",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [
+        { "code": "AS.180.263", "title": "Corporate Finance", "credits": 3 },
+        { "code": "EN.660.303", "title": "Managerial Accounting", "credits": 3 },
+        { "code": "EN.660.322", "title": "Decision Analytics", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete two courses from the list (Total: 6 credits). Catalogue note: 'Newly-created and newly-approved courses for Upper-Level Electives may be applied to satisfy this requirement in prior catalogue years.'"
+    },
+    {
+      "name": "Capstone Course",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "EN.660.414", "title": "Financial Statement Analysis", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total: 3 credits."
+    }
+  ],
+  "gpa_rules": "Grades of C- or higher are required. A maximum of one Satisfactory/Unsatisfactory (S/U) grade may be applied to the Core Courses, Upper-Level Electives, or Capstone Course requirements.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/leadership-education/accounting-financial-management-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The Requirements tab states: 'The information below describes the academic requirements for students entering JHU as degree-seeking students in Fall 2026. Students who entered JHU as degree-seeking students prior to Fall 2026 should view the appropriate archived catalogue.' (Page is from the 2025-2026 JHU Academic Catalogue.)",
+    "Credits for the 'or' alternative courses in Core Courses (EN.660.250, EN.661.250) are not printed in the catalogue table; left null rather than inferred.",
+    "Statistics Course group includes a non-coded option 'Other approved 200-level or higher Statistics course' (3-4 credits) which could not be represented as a course entry; recorded in group notes.",
+    "Statistics Course group total is stated as '3-4' credits depending on course chosen.",
+    "Offered by the Center for Leadership Education, Whiting School of Engineering; the overview notes the minor is open to Arts & Sciences, Engineering, and Peabody students. No double-counting policy is stated on the page.",
+    "Output directory 'undefined' came from the caller's template as-is."
+  ]
+}

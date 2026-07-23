@@ -1,0 +1,136 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Music in Music for New Media",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2026-27",
+  "total_credits_required": 144,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Major Area",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.320.101", "title": "Music for New Media 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.320.102", "title": "Music for New Media 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.320.201", "title": "Music for New Media 3", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.320.202", "title": "Music for New Media 4", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.320.501", "title": "Music for New Media Seminar", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": "PY.320.402", "title": "Music Technology Fundamentals: Intro to Digital Audio Workstations", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.320.211", "title": "The Tools of New Media 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.320.212", "title": "The Tools of New Media 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.075.100", "title": "Major Lessons 3/4 Hour", "credits": 12 }, "alternatives": [] },
+        { "primary": { "code": "PY.910.xxx", "title": "Large Ensemble", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "PY.320.419", "title": "Internship", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.320.495", "title": "Music for New Media Capstone", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.320.501 Music for New Media Seminar: eight (8) semesters required, 1 credit per semester (8 credits total)",
+        "PY.075.100 Major Lessons 3/4 Hour: four (4) semesters required, 3 credits per semester (12 credits total)",
+        "PY.910.xxx Large Ensemble: 4 credits total (sample plan shows 2 credits in each of two semesters, third year)",
+        "PY.320.419 Internship is taken in the summer before a student's senior year (catalogue footnote)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue lists PY.320.101 & PY.320.102 & PY.320.201 & PY.320.202 as a single combined row worth 12 credits, and PY.320.211 & PY.320.212 as a combined row worth 4 credits; per-course credits here (3 and 2 respectively) come from the Sample Program of Study on the same page."
+    },
+    {
+      "name": "The Breakthrough Curriculum",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.123.111", "title": "Exploring Arts Careers", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.311", "title": "Building a Brand and Portfolio", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.312", "title": "Pitching Your Creative Idea (UG)", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.123.111 Exploring Arts Careers may be taken either semester of sophomore year (per Sample Program of Study)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Supportive Courses in Music",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.715.123", "title": "Ear Training 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.124", "title": "Ear Training 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.223", "title": "Ear Training 3", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.224", "title": "Ear Training 4", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.155", "title": "Keyboard Studies 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.156", "title": "Keyboard Studies 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.255", "title": "Keyboard Studies 3", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.256", "title": "Keyboard Studies 4", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.111", "title": "Theory 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.112", "title": "Theory 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.211", "title": "Theory 3", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.3xx", "title": "Topics in Music Theory", "credits": 6 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.450", "title": "Music Theory Capstone", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.412", "title": "Instrumentation & Arranging", "credits": 3 },
+          "alternatives": [ { "code": "PY.710.413", "title": "Orchestration 1", "credits": null } ] },
+        { "primary": { "code": "PY.350.466", "title": "Introduction to Programming", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.210", "title": "Introduction to Musicology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.215", "title": "Western Art Music, 1600-1950", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.3xx", "title": "Topics in Musicology", "credits": 6 }, "alternatives": [] },
+        { "primary": { "code": "PY.550.651", "title": "Recording for Musicians 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.550.652", "title": "Recording for Musicians 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.320.301", "title": "Mixing Sound for Picture", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.320.311", "title": "Sound Design for Video Games (MFN Majors only)", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.710.3xx Topics in Music Theory: 6 credits total (sample plan shows two 3-credit courses)",
+        "PY.610.3xx Topics in Musicology: 6 credits total (sample plan shows two 3-credit courses)",
+        "PY.320.311 Sound Design for Video Games is restricted to Music for New Media majors"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue lists the Ear Training 1-4 sequence as one combined row worth 8 credits, Keyboard Studies 1-4 as one combined row worth 8 credits, Theory 1-3 as one combined row worth 9 credits, and Recording for Musicians 1-2 as one combined row worth 4 credits; per-course credits here come from the Sample Program of Study on the same page."
+    },
+    {
+      "name": "General Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.260.115", "title": "Core 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.216", "title": "Core 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.xxx", "title": "Liberal Arts Elective Courses", "credits": 18 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Liberal Arts Elective Courses: 18 credits total (sample plan spreads these as six 3-credit courses; catalogue footnote recommends AS.061.145 Introduction to Digital Video Production: Visual Language)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The requirements table gives the liberal arts electives no course-code prefix; the PY.260.xxx placeholder comes from the Sample Program of Study rows labeled 'Liberal Arts Elective Course'."
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        { "primary": { "code": null, "title": "Electives", "credits": 6 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "6 credits of free electives; the catalogue does not restrict the subject area."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/music-new-media-bachelor-music/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue page states 'For common requirements, please see the Bachelor of Music Degree page' — school-wide BM requirements (e.g., GPA, residency, transfer-credit policies) live on a separate page and are not captured in this file, which is why gpa_rules and double_count_policy are null.",
+    "Program note from the catalogue: 'Music for New Media students completing the five-year BM/MA program will complete an adjusted BM course of study.'",
+    "Sequence rows (e.g., 'PY.320.101 & PY.320.102 & PY.320.201 & PY.320.202 ... 12 credits') were split into individual per-course slots; per-course credit values were taken from the Sample Program of Study on the same page rather than being stated per-course in the requirements table.",
+    "Credit values for PY.320.501 (8), PY.075.100 (12), PY.910.xxx (4), PY.710.3xx (6), PY.610.3xx (6), and PY.260.xxx liberal arts electives (18) are multi-enrollment totals as printed in the requirements table, not single-course credit values.",
+    "The superscript footnote markers in the requirements table ('Internship 1', 'Liberal Arts Elective Courses 2') were stripped from titles; the footnotes themselves are recorded in sub_constraints.",
+    "offered_terms_known left empty: the page's Sample Program of Study assigns courses to semesters as a suggested plan, but the catalogue does not explicitly state which terms courses are offered."
+  ]
+}

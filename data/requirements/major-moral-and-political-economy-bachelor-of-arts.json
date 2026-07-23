@@ -1,0 +1,129 @@
+{
+  "schema_version": 2,
+  "program": "Moral and Political Economy, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 39,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.197.101", "title": "Social Theories of the Economy I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.197.102", "title": "Social Theories of the Economy II", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "For this major, the requirement is fulfilled through completing AS.197.101 and AS.197.102, which are also part of the Required Courses group (the same two courses satisfy both)."
+    },
+    {
+      "name": "Required Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.197.101", "title": "Social Theories of the Economy I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.197.102", "title": "Social Theories of the Economy II", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "Reading Seminar (1 semester)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "Research Lab (1 semester)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.180.101", "title": "Elements of Macroeconomics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.180.102", "title": "Elements of Microeconomics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.197.498", "title": "MPE Honors Thesis I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.197.499", "title": "MPE Honors Thesis II", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Reading Seminar: any course designated as AS.197.2xx fulfills this requirement (footnote 1)",
+        "Research Lab: any course designated as AS.197.3xx fulfills this requirement (footnote 2)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The MPE major is by application only. Freshmen may register for AS.197.101 and AS.197.102 with approval from the DUS or Program Coordinator. All students are expected to complete the senior thesis (AS.197.498/AS.197.499)."
+    },
+    {
+      "name": "Five Elective Courses",
+      "rule": "choose_n_courses",
+      "n": 5,
+      "slots": [],
+      "pool_tag": "CES-ELECT",
+      "sub_constraints": [
+        "Electives are courses taught in other departments (for example, Anthropology, Economics, History, Philosophy, Political Science, and Sociology) that have been approved to count toward the major",
+        "Electives can be identified as classes carrying one of the Focus Area POS-Tags (CES-BM, CES-CC, CES-FT, CES-GI, CES-LC, CES-LE, CES-LSO, CES-PD, CES-RI, CES-TI) or having the POS-Tag CES-ELECT (footnote 3)",
+        "At least two of the five electives must be at the 300-level or above",
+        "No more than three of the five electives can be listed within the same discipline (as defined by department number), with the exception of economics",
+        "No more than two of the five electives can be listed within the Economics Department (AS.180.xxx)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "15 credits total. The catalogue does not enumerate individual elective courses; the pool is defined by POS-Tags in the Schedule of Classes."
+    },
+    {
+      "name": "Focus Area (4 Courses overlapping with other requirements of the major)",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Prior to the spring semester of the sophomore year, each student will propose a Focus Area that identifies a crucial problem in Moral and Political Economy that will help to orient their coursework",
+        "At least four of each student's courses (among the reading seminar, the research lab, and/or the electives) must address the issues identified in their Focus Area",
+        "Pre-established focus tracks (courses identified by the POS-Tag assigned): Borders and Migration (CES-BM), Cities and Communities (CES-CC), Finance and Trade (CES-FT), Gender and Identity (CES-GI), Labor and Class (CES-LC), Land and Environment (CES-LE), Law and Social Order (CES-LSO), Progress and Development (CES-PD), Race and Inequality (CES-RI), Technology and Innovation (CES-TI)",
+        "Students may instead propose an original focus track of their own design"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "These 4 courses overlap with (double-count against) other requirements of the major; the group adds no additional credits beyond the 39 total."
+    }
+  ],
+  "offered_terms_known": {
+    "AS.197.101": "Fall",
+    "AS.197.102": "Spring",
+    "AS.197.498": "Fall",
+    "AS.197.499": "Spring",
+    "AS.180.101": "Fall and Spring",
+    "AS.180.102": "Fall and Spring"
+  },
+  "gpa_rules": "All courses must be taken for a letter grade and be completed with a grade of C- or better. Honors: all students are expected to complete the senior thesis; they will graduate with honors if they maintain coursework in the major with a GPA of 3.5 or above.",
+  "double_count_policy": "Within the major: the Writing and Communication requirement (at least 6 credits) is fulfilled by AS.197.101 and AS.197.102, which also count as Required Courses; the 4 Focus Area courses explicitly overlap with the reading seminar, the research lab, and/or the electives. No policy on double-counting with other majors/minors is stated on this page (see the university-wide Requirements for a Bachelor's Degree).",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/center-economy-society/moral-political-economy-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Reading Seminar and Research Lab have no fixed course codes in the catalogue; any AS.197.2xx (seminar) or AS.197.3xx (lab) course fulfills them, so those slots have code: null with the pattern recorded in sub_constraints.",
+    "offered_terms_known is inferred from the Sample Program of Study grid (AS.197.101/498 shown in first semester, AS.197.102/499 in second semester, AS.180.101/102 shown as interchangeable across both semesters), not from explicit term-offering statements.",
+    "The five electives are defined by POS-Tags (Focus Area tags or CES-ELECT) rather than an enumerated course list, so the electives group has empty slots and pool_tag CES-ELECT.",
+    "The Focus Area group requires 4 courses but contributes 0 additional credits because the courses overlap with other major requirements; the catalogue lists no credit value for this group."
+  ]
+}

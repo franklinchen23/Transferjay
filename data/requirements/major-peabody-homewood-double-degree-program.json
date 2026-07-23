@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "program": "Peabody-Homewood Double Degree Program",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2026-27",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Degree Requirements (Both Curricula)",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must meet the full requirements of both degree curricula: the Bachelor of Music at Peabody and either the Bachelor of Arts (Krieger School of Arts and Sciences) or the Bachelor of Science (Whiting School of Engineering)",
+        "The program is designed as a five-year program"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue page for this program lists no specific courses. Course-level requirements are those of the student's chosen Peabody BM major plus the chosen KSAS BA or WSE BS major, each governed by its own catalogue page."
+    },
+    {
+      "name": "Enrollment Requirements and Limits",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Must enroll in private lessons at Peabody every semester",
+        "Instrumental majors must additionally enroll in large ensembles every semester to maintain Peabody degree-candidate status",
+        "Must register for no fewer than one course at Homewood each semester",
+        "Maximum of 25 credits per semester",
+        "Must maintain full-time enrollment every semester of study"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "No specific course codes are given; private-lesson and ensemble course numbers depend on the student's Peabody applied-music major."
+    },
+    {
+      "name": "Residency Requirement for Peabody Double Degree Students",
+      "rule": "choose_n_credits",
+      "n": 48,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 48 credits must be completed on the Homewood campus, in the Krieger School of Arts & Sciences and/or the Whiting School of Engineering"
+      ],
+      "allows_transfer_credit": false,
+      "notes": "Stated as an on-campus (Homewood) completion requirement; allows_transfer_credit set to false because the credits must be completed on the Homewood campus."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/combined-degree-programs/peabody-homewood-double-degree-program/",
+  "retrieved": "2026-07-21",
+  "confidence": "medium",
+  "extraction_issues": [
+    "The catalogue page for this program contains only program-level policies (admission, enrollment, residency, leave of absence, graduation) and no course lists, requirement tables, or credit totals; the page has no Requirements tab. Course-level requirements are defined by the student's separately chosen Peabody BM major and Homewood BA/BS major.",
+    "type recorded as 'major' per the requested schema, but this is actually a combined dual-degree program (BM + BA or BM + BS), not a single major.",
+    "degree recorded as 'BM' (the Peabody component), but the program simultaneously awards a BA (KSAS) or BS (WSE); the schema field only permits one value.",
+    "Admission constraints stated on the page but not representable as requirement groups: students must be admitted independently to Peabody and one Homewood school and be invited into the program; students who have begun their junior year may not enter, and midyear transfer into the program is not permitted.",
+    "Other stated policies: students may audit Peabody courses (not Arts & Sciences or Engineering courses); double degree students receive no Peabody merit scholarships or Peabody financial aid; leave of absence must be from the entire program; both degrees are awarded simultaneously with conferral available in August, May, and December.",
+    "No GPA rules and no double-counting policy are stated on this page."
+  ]
+}

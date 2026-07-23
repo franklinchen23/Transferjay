@@ -1,0 +1,171 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Fine Arts in Dance",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BFA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 130,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Technique & Performance",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.800.101", "title": "Ballet 1a", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.102", "title": "Ballet 1b", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.201", "title": "Ballet 2a", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.202", "title": "Ballet 2b", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.301", "title": "Ballet 3a", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.302", "title": "Ballet 3b", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.401", "title": "Ballet 4a", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.402", "title": "Ballet 4b", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.103", "title": "Modern 1a", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.104", "title": "Modern 1b", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.203", "title": "Modern 2a", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.204", "title": "Modern 2b", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.303", "title": "Modern 3a", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.304", "title": "Modern 3b", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.403", "title": "Modern 4a", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.404", "title": "Modern 4b", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.501", "title": "Rehearsal/Performance Collaboration Fall", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.502", "title": "Rehearsal/Performance Collaboration Spring", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.503", "title": "Student Dance Company 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.800.504", "title": "Student Dance Company 2", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Ballet 1-4 and Modern 1-4 must be taken concurrently: students dance in both classes in each semester of enrollment (Ballet sequence PY.800.101-402 totals 24 credits; Modern sequence PY.800.103-404 totals 24 credits)",
+        "PY.800.501 Rehearsal/Performance Collaboration Fall and PY.800.502 Rehearsal/Performance Collaboration Spring: six (6) semesters required, totaling 6 credits at 1 credit per semester",
+        "To maintain Good Academic Standing, students must earn at least a B- in Ballet and Modern in each semester of study",
+        "Students are required to participate in rehearsals and performances as assigned; all BFA students are required to attend performance auditions unless other arrangements have been made with the Chair"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Transfer students are placed at the appropriate ballet/modern level at matriculation. Additional off-campus performances may be scheduled throughout the year."
+    },
+    {
+      "name": "Dance Theory & Composition",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.830.101", "title": "Music for Dance", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.810.201", "title": "Somatic Practices 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.810.202", "title": "Somatic Practices 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.820.301", "title": "Dance of the African Diaspora", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.820.201", "title": "Critical Dance Studies 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.820.202", "title": "Critical Dance Studies 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.830.202", "title": "Improv/Authentic Movement", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.830.301", "title": "Choreography 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.830.302", "title": "Choreography 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.830.303", "title": "Choreography 3", "credits": 3 },
+          "alternatives": [ { "code": "PY.830.404", "title": "Choreography 3", "credits": 3 } ] },
+        { "primary": { "code": "PY.830.102", "title": "Dance Production", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.820.401", "title": "Dance Pedagogy", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Dance Theory courses must be taken in the order recommended in the curricular grid; any substitution must be approved by the Chair",
+        "Choreography courses must be taken in sequential order: Improv/Authentic Movement (PY.830.202) followed by Choreography 1-3"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue is internally inconsistent about the Choreography 3 course code: the Dance Theory and Choreography narrative section lists it as PY.830.404 (3 credits), while the main Curriculum table and the Sample Program of Study list it as PY.830.303. PY.830.303 is used as primary here with PY.830.404 recorded as an alternative code, not a true student-choice alternative."
+    },
+    {
+      "name": "The Breakthrough Curriculum",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.123.111", "title": "Exploring Arts Careers", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.311", "title": "Building a Brand and Portfolio", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.312", "title": "Pitching Your Creative Idea (UG)", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.123.311 and PY.123.312 are taken in the third year of study; PY.123.111 is taken at matriculation (sample program shows it may be taken either semester of sophomore year)",
+        "Students may attempt to test out of the Building a Brand and Portfolio (PY.123.311) requirement; information on testing out can be requested from the LAUNCHPad office"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The culmination of study is the preparation and presentation of a pitch, adjudicated by a panel of faculty and guests that also serves as an entry in a real competition for funding and project support."
+    },
+    {
+      "name": "General Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.260.115", "title": "Core 1: Analytical Thinking and Writing", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.216", "title": "Core 2: Writing and Research Methods", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.810.302", "title": "Kinesiology", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students in need of intense writing instruction take six credits of Critical Writing Intensive (PY.260.023 Critical Writing Intensive 1 and PY.260.024 Critical Writing Intensive 2, a yearlong course) in their first year and begin the Core Curriculum in their second year; Writing Intensive is in addition to, not in place of, the Core Curriculum",
+        "ESL 1 does not count toward fulfillment of degree requirements and its grades are not calculated in the student's GPA, but the hours count toward course load for tuition and full-time enrollment determination"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The Humanities Core Curriculum (Core 1 fall, Core 2 spring) is a one-year, 6-credit sequence normally taken in the first year."
+    },
+    {
+      "name": "Liberal Arts Elective Courses",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "slots": [
+        { "primary": { "code": "PY.260.xxx", "title": "Liberal Arts Elective Courses", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students begin Liberal Arts electives upon completion of the first year of the Liberal Arts core or by the third year of study"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Listed in the Curriculum table under General Studies as 'PY.260.xxx Liberal Arts Elective Courses, 15 credits'. Students may take some courses at Homewood or elsewhere; Peabody's Liberal Arts Department provides courses designed specifically for Peabody students. allows_transfer_credit reflects the catalogue's statement that courses may be taken at Homewood or elsewhere."
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 9,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "9 credits of free electives; no restrictions stated in the catalogue."
+    },
+    {
+      "name": "Cognate in Dance Science (optional)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.200.222", "title": "Positive Psychology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.810.201", "title": "Somatic Practices 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.810.202", "title": "Somatic Practices 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.810.302", "title": "Kinesiology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.810.303", "title": "Kinesiology 2", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "This cognate is OPTIONAL, not required for the BFA; it totals fifteen (15) credits",
+        "Somatic Practices 1-2 and Kinesiology (PY.810.302) are already required in the BFA curriculum, so the cognate implicitly double-counts them; only AS.200.222 and PY.810.303 are additional"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Optional emphasis. The catalogue lists Somatic Practices 1 and 2 jointly for 6 credits and Kinesiology & Kinesiology 2 jointly for 6 credits; 3 credits each is inferred from the required curriculum and sample program."
+    }
+  ],
+  "offered_terms_known": {
+    "PY.260.115": "Fall",
+    "PY.260.216": "Spring",
+    "PY.800.501": "Fall",
+    "PY.800.502": "Spring"
+  },
+  "gpa_rules": "To maintain Good Academic Standing, students must earn at least a B- in Ballet and Modern in each semester of study. Grades earned in ESL 1 are not calculated in the student's GPA.",
+  "double_count_policy": "Not stated for the degree overall. The optional Cognate in Dance Science is composed largely of courses (PY.810.201, PY.810.202, PY.810.302) that are already required in the BFA curriculum, implying they count for both.",
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/dance-bachelor-fine-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Choreography 3 course code conflict within the catalogue: narrative 'Dance Theory and Choreography' section says PY.830.404 (and describes the sequence as 'PY.830.301-302.404'), but the Curriculum table and Sample Program of Study use PY.830.303. PY.830.303 chosen as primary; PY.830.404 recorded as an alternative.",
+    "Per-course credits for grouped sequence rows (e.g. Ballet 1a-4a listed as one 21-credit row, Somatic Practices 1-2 as one 6-credit row) were split evenly at 3 credits per course, consistent with the Sample Program of Study.",
+    "Rehearsal/Performance Collaboration (PY.800.501/502) is listed as one 6-credit row with the note 'Six (6) Semesters Required'; modeled as two 1-credit courses each taken three times.",
+    "The Curriculum table places 'PY.260.xxx Liberal Arts Elective Courses, 15 credits' inside the General Studies section; it is modeled here as a separate choose_n_credits group because it is a credit pool rather than specific courses.",
+    "catalog_year '2026-27' is taken from the task instruction; the catalogue page itself does not state an edition year in the extracted content.",
+    "Program completion time limit (not part of schema): students must complete the program within seven (7) years of entering."
+  ]
+}

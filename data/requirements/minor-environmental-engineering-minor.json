@@ -1,0 +1,101 @@
+{
+  "program": "Environmental Engineering, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": 20,
+  "requirement_groups": [
+    {
+      "name": "Minor Prerequisites - Mathematics",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+        { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+        { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null },
+        { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": 4 },
+        { "code": "AS.110.302", "title": "Differential Equations and Applications", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Prerequisite group, total 16 credits. AS.110.211 is an 'or' alternative to AS.110.202; AS.110.302 is an 'or' alternative to EN.553.291 (catalogue table shows no credit value on the 'or' lines). Grades of C- or higher are required; no Satisfactory/Unsatisfactory (S/U) grade will be accepted."
+    },
+    {
+      "name": "Minor Prerequisites - Basic Sciences",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+        { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 },
+        { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 },
+        { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": 1 },
+        { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+        { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null },
+        { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Prerequisite group, total 13 credits. AS.171.107 is an 'or' alternative to AS.171.101 (no credit value shown on the 'or' line). Footnote 1: Students who have exam credits for Chemistry I and the lab must take AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab rather than AS.030.102 Introductory Chemistry II and AS.030.106 Introductory Chemistry Laboratory II. Grades of C- or higher are required; no S/U grade accepted."
+    },
+    {
+      "name": "Required Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "EN.570.303", "title": "Environmental Engineering Principles and Applications", "credits": 3 },
+        { "code": "EN.570.304", "title": "Environmental Engineering Laboratory", "credits": 4 },
+        { "code": "EN.570.305", "title": "Environmental Health and Engineering Systems Design", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 11 credits. Part of the minor requirement: 'The minor in Environmental Engineering requires six courses and at least 20 credits. Grades of C- or higher are required. No Satisfactory/Unsatisfactory (S/U) grades will be accepted.'"
+    },
+    {
+      "name": "Elective Courses - Group A",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.020.151", "title": "General Biology I", "credits": 3 },
+        { "code": "EN.570.201", "title": "Environmental Biology and Ecology", "credits": null },
+        { "code": "AS.270.220", "title": "The Dynamic Earth: An Introduction to Geology", "credits": 3 },
+        { "code": "EN.570.108", "title": "Introduction to Environmental Engineering and Design", "credits": 3 },
+        { "code": "EN.570.239", "title": "Environmental Engineering Chemistry - Current and Emerging Topics", "credits": 3 },
+        { "code": "EN.570.350", "title": "Environmental Hazards and Health Risks", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Elective structure: 'One course from Group A (3 credits); One course from Group B (3-4 credits); One course from Group A or B (3-4 credits); Total Credits 9-11.' EN.570.201 is an 'or' alternative to AS.020.151 (no credit value shown on the 'or' line). The third elective may be drawn from either Group A or Group B."
+    },
+    {
+      "name": "Elective Courses - Group B",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.030.205", "title": "Introductory Organic Chemistry I", "credits": 4 },
+        { "code": "AS.030.301", "title": "Physical Chemistry I", "credits": 3 },
+        { "code": "EN.540.301", "title": "Kinetic Processes", "credits": 4 },
+        { "code": "EN.540.303", "title": "Transport Phenomena I", "credits": 3 },
+        { "code": "EN.570.353", "title": "Hydrology", "credits": 3 },
+        { "code": "EN.570.411", "title": "Engineering Microbiology", "credits": 3 },
+        { "code": "EN.570.442", "title": "Environmental and Analytical Organic Chemistry", "credits": 3 },
+        { "code": "EN.570.443", "title": "Aquatic and Biofluid Chemistry", "credits": 3 },
+        { "code": "EN.570.445", "title": "Physical and Chemical Processes I", "credits": 3 },
+        { "code": "EN.570.490", "title": "Solid Waste Engineering and Management", "credits": 3 },
+        { "code": "EN.570.491", "title": "Hazardous Waste Engineering and Management", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue note for Group B: 'A 600-level version of a 400-level course may be substituted to satisfy the requirement without the need for an exception.' The third elective may be drawn from either Group A or Group B (elective total 9-11 credits)."
+    }
+  ],
+  "gpa_rules": "Grades of C- or higher are required for both the minor prerequisites and the minor courses. No Satisfactory/Unsatisfactory (S/U) grades will be accepted. No overall minor GPA threshold is stated.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/environmental-health-engineering/environmental-engineering-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Output directory 'undefined' in the requested path appears to be an unresolved orchestrator placeholder; file written to D:\\Transfer tool\\undefined\\minor-environmental-engineering-minor.json as instructed.",
+    "total_credits_required = 20 reflects the minor itself ('six courses and at least 20 credits'); the Mathematics (16 credits) and Basic Sciences (13 credits) prerequisite groups are additional and listed separately.",
+    "Credits for 'or'-alternative courses (AS.110.211, AS.110.302, AS.171.107, EN.570.201) are recorded as null because the catalogue tables show no credit value on the 'or' lines.",
+    "The elective rule 'One course from Group A or B' (the third elective) cannot be represented as its own group without duplicating course lists; it is captured in the notes of both elective groups.",
+    "AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab (footnote substitute for students with exam credit) is recorded in the Basic Sciences notes rather than the course list.",
+    "The requirements container states it applies to students entering JHU as degree-seeking students in Fall 2026 (2025-2026 e-catalogue edition); students entering earlier should consult archived catalogues.",
+    "Eligibility note from the Overview: only students in an undergraduate major in the Whiting School of Engineering are eligible for admission to this minor."
+  ]
+}

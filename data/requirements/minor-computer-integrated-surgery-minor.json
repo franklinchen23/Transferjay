@@ -1,0 +1,87 @@
+{
+  "program": "Computer Integrated Surgery, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "FUNDAMENTAL MATHEMATICS COURSES",
+      "rule": "all",
+      "n": 4,
+      "courses": [
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+        { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": null },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+        { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": null },
+        { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+        { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null },
+        { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": 4 },
+        { "code": "AS.110.201", "title": "Linear Algebra", "credits": null },
+        { "code": "AS.110.212", "title": "Honors Linear Algebra", "credits": null },
+        { "code": "EN.553.295", "title": "Linear Algebra for Data Science", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "A total of four courses in Fundamental Mathematics must be completed (catalogue lists Total Credits: 16). Four required slots, each with alternatives: Calculus I (AS.110.108 or AS.110.106); Calculus II (AS.110.109 or AS.110.107); Calculus III (AS.110.202 or AS.110.211 Honors Multivariable Calculus); Linear Algebra (EN.553.291 or AS.110.201 or AS.110.212 or EN.553.295). Credits shown only for the primary option in the catalogue table; 'or' alternatives have no credit value printed."
+    },
+    {
+      "name": "FUNDAMENTAL COMPUTER SCIENCE COURSES",
+      "rule": "all",
+      "n": 2,
+      "courses": [
+        { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 },
+        { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": null },
+        { "code": "EN.601.226", "title": "Data Structures", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "A total of two courses in Fundamental Computer Science must be completed (catalogue lists Total Credits: 7): Gateway Computing (EN.500.112 or EN.500.113) and EN.601.226 Data Structures. Footnote 1 on Gateway Computing: 'Previous equivalent experience may satisfy or waive this requirement as determined by the Director of Undergraduate Studies - Computer Integrated Surgery.'"
+    },
+    {
+      "name": "FUNDAMENTAL CIS COURSES",
+      "rule": "all",
+      "n": 2,
+      "courses": [
+        { "code": "EN.601.455", "title": "Computer Integrated Surgery I", "credits": 4 },
+        { "code": "EN.601.456", "title": "Computer Integrated Surgery II", "credits": 3 },
+        { "code": "EN.601.496", "title": "Computer Integrated Surgery II - Teams", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "A total of two courses in Fundamental CIS must be completed (catalogue lists Total Credits: 7): EN.601.455 and (EN.601.456 or EN.601.496). Footnote 1 on EN.601.456: 'Or another design course in CIS approved by the Director of Undergraduate Studies - Computer Integrated Surgery.'"
+    },
+    {
+      "name": "UPPER-LEVEL CIS ELECTIVES",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "courses": [
+        { "code": "EN.520.414", "title": "Image Processing & Analysis", "credits": 3 },
+        { "code": "EN.520.432", "title": "Medical Imaging Systems", "credits": 3 },
+        { "code": "EN.520.433", "title": "Medical Image Analysis", "credits": 3 },
+        { "code": "EN.601.461", "title": "Computer Vision", "credits": 3 },
+        { "code": "EN.601.783", "title": "Vision as Bayesian Inference", "credits": 3 },
+        { "code": "EN.530.420", "title": "Robot Sensors/Actuators", "credits": 4 },
+        { "code": "EN.530.421", "title": "Mechatronics", "credits": 3 },
+        { "code": "EN.530.603", "title": "Applied Optimal Control", "credits": 3 },
+        { "code": "EN.530.646", "title": "Robot Devices, Kinematics, Dynamics, and Control", "credits": 4 },
+        { "code": "EN.601.463", "title": "Algorithms for Sensor-Based Robotics", "credits": 3 },
+        { "code": "EN.530.445", "title": "Introduction to Biomechanics", "credits": 3 },
+        { "code": "EN.580.471", "title": "Principles of Design of BME Instrumentation", "credits": 4 },
+        { "code": "EN.601.454", "title": "Introduction to Augmented Reality", "credits": 3 },
+        { "code": "EN.601.482", "title": "Machine Learning: Deep Learning", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "A total of four courses in Upper-Level CIS must be completed (catalogue lists Total Credits: 12-15): 'One course from either Imaging or Robotics' (3-4 credits) and 'Three courses from Imaging, Robotics, or Other' (9-12 credits). Category listings — Imaging: EN.520.414, EN.520.432, EN.520.433, EN.601.461, EN.601.783. Robotics: EN.530.420, EN.530.421, EN.530.603, EN.530.646, EN.601.463. Other: EN.530.445, EN.580.471, EN.601.454, EN.601.482. Additional rules: 'A 600-level version of a 400-level course may be substituted to satisfy the requirement without the need for an exception.' and 'Newly-created and newly-approved courses for the Upper-Level CIS Electives may be applied to satisfy this requirement in prior catalogue years.'"
+    }
+  ],
+  "gpa_rules": "Grades of C- or higher are required for all courses. No Satisfactory/Unsatisfactory (S/U) grade is accepted.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/robotics-computational-sensing/computer-integrated-surgery-minor/#requirementstext",
+  "retrieved": "undefined",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalogue states the minor 'requires 12 courses and 42 to 45 credits' — a range, so total_credits_required is left null; minimum is 42, maximum 45.",
+    "In the catalogue tables, 'or' alternative courses (e.g., AS.110.106, EN.500.113, EN.601.496) have no credit value printed; their credits are recorded as null rather than inferred.",
+    "The four-course Upper-Level CIS Electives group is modeled as a single choose_n_courses group; the internal constraint (1 from Imaging/Robotics + 3 from Imaging/Robotics/Other) is captured in notes because the normalized shape has no sub-group structure.",
+    "Requirements are for students entering JHU as degree-seeking students in Fall 2026 (2026-27 catalogue edition); earlier cohorts are directed to archived catalogues.",
+    "No double-counting or transfer-credit policy is stated on the page; only a footnote allows the Gateway Computing requirement to be satisfied/waived by prior equivalent experience per the Director of Undergraduate Studies."
+  ]
+}

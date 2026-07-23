@@ -1,0 +1,476 @@
+{
+  "schema_version": 2,
+  "program": "Medicine, Science, and the Humanities, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 48,
+  "total_credits_max": 54,
+  "requirement_groups": [
+    {
+      "name": "One introductory medical humanities course (AS.145.10x or AS.145.11x)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.145.10x", "title": "Introductory medical humanities course (any AS.145.10x)", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.145.11x", "title": "Introductory medical humanities course (any AS.145.11x)", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "AS.145.10x and AS.145.11x are course-number patterns (any course whose number matches), as printed in the catalogue"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Program-wide transfer policy: courses directly equivalent to JHU courses from study abroad or other universities may count towards requirements; non-direct equivalents must be approved by the director of undergraduate studies."
+    },
+    {
+      "name": "AS.145.219 Science Studies and Medical Humanities: Theory and Methods",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.145.219", "title": "Science Studies and Medical Humanities: Theory and Methods", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": true,
+      "notes": "Required 3-credit course; also fulfills 3 of the 6 required Writing and Communication in the Major credits."
+    },
+    {
+      "name": "Four courses in one pre-approved humanities focus area",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Student completes exactly ONE focus area (12 credits; History of Art totals 13)",
+        "Focus area choices: Africana Studies, Anthropology, Archaeology, Bioethics, Classics, East Asian Studies, English, Film and Media Studies, German, History, History of Art, History of Science Medicine and Technology, Italian, Latin American Studies, Near Eastern Studies, Philosophy, Science and Technology Studies, Writing Seminars",
+        "See the 'Focus Area:' groups in this file for each area's internal requirements"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "12 credits per the Major Requirements table (12-13 depending on focus area)."
+    },
+    {
+      "name": "Foreign language through the intermediate level",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Credit range is 12-18 depending on the language sequence",
+        "Languages that currently apply automatically: Akkadian, American Sign Language, Ancient Greek, Arabic, Biblical Hebrew, Chinese, French, German, Hebrew, Hindi, Italian, Japanese, Korean, Latin, Middle Egyptian, Portuguese, Russian, Sanskrit, Spanish, Yiddish, and Sumerian",
+        "Students should speak to the DUS to request that languages not taught at JHU apply"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Catalogue lists this row as 12-18 credits."
+    },
+    {
+      "name": "Three humanities electives with POS-Tag MSCH-HUM at the 300 or 400 level",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "MSCH-HUM",
+      "sub_constraints": [
+        "9 credits; courses offered through the Medicine, Science, and the Humanities Program, cross-listed with MSH, or carrying POS-Tag MSCH-HUM",
+        "Part of 'Six additional courses totaling at least 18 credits in the humanities and sciences'",
+        "At least one elective (>=3 credits) must be designated a Writing and Communications course to complete the Writing and Communication in the Major requirement",
+        "AS.145.350 MSH Research Capstone may count as a 300-level MSCH-HUM POS-Tagged course only if the student does not pursue honors"
+      ],
+      "allows_transfer_credit": true,
+      "notes": null
+    },
+    {
+      "name": "Three science electives (courses with a Science and Data tag)",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "Science and Data (foundational ability tag)",
+      "sub_constraints": [
+        "9 credits; part of 'Six additional courses totaling at least 18 credits in the humanities and sciences'",
+        "Two of the science courses must be from the same department (or cross-listed with the same department)",
+        "One of the science courses must be at the 200-level or higher",
+        "Accepted departments: Behavioral Biology, Biology, Biophysics, Chemistry, Cognitive Science, Earth and Planetary Science, Neuroscience, Physics and Astronomy, Computer Science, Mathematics, Engineering (all undergraduate programs, except the Center for Leadership Education)",
+        "All courses must carry the Science and Data foundational ability tag"
+      ],
+      "allows_transfer_credit": true,
+      "notes": null
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 6 credits of Writing and Communication foundational ability coursework in one major",
+        "Fulfilled by AS.145.219 (required, 3 credits) plus one major elective (at least 3 credits) designated as a Writing and Communications course"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "University foundational-abilities requirement satisfied within the major; not additional credits beyond the major requirements above."
+    },
+    {
+      "name": "Focus Area: Africana Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.362.112", "title": "Introduction to Africana Studies", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "One Africana Foundations course (select 1 course on the period of enslavement OR 1 course focused on the African continent)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Africana Studies elective at the 300 level or higher", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Africana Studies elective at the 300 level or higher", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "If the Africana Foundations course is at the 300+ level, a student may take one Africana Studies elective at the 100-400 level and one at the 300+ level"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: Anthropology",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": null, "title": "Anthropology Department course at the 100-400 level (AS.070.1xx-AS.070.4xx)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Anthropology Department course at the 100-400 level (AS.070.1xx-AS.070.4xx)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Anthropology Department course at the 300-400 level (AS.070.3xx-AS.070.4xx)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Anthropology Department course at the 300-400 level (AS.070.3xx-AS.070.4xx)", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: Archaeology",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.136.101", "title": "Introduction To Archaeology", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.130.177", "title": "World Prehistory: An Anthropological Perspective", "credits": null }
+          ]
+        },
+        { "primary": { "code": null, "title": "One course with POS-Tag ARCH-ARCH at the 100-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Course with POS-Tag ARCH-ARCH at the 300-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Course with POS-Tag ARCH-ARCH at the 300-400 level", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": "ARCH-ARCH",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: Bioethics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.150.219", "title": "Introduction to Bioethics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.150.220", "title": "Introduction to Moral Philosophy", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Philosophy Department course (AS.150.3xx-4xx) with POS-Tag PHIL-BIOETH at the 300-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Philosophy Department course (AS.150.3xx-4xx) with POS-Tag PHIL-BIOETH at the 300-400 level", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": "PHIL-BIOETH",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: Classics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": null, "title": "Classics course (or cross-listed with Classics) at the 100-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Classics course (or cross-listed with Classics) at the 100-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Classics course (or cross-listed with Classics) at the 300-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Classics course (or cross-listed with Classics) at the 300-400 level", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: East Asian Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": null, "title": "East Asian Studies course (or cross-listed with East Asian Studies) at the 100-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "East Asian Studies course (or cross-listed with East Asian Studies) at the 100-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "East Asian Studies course (or cross-listed with East Asian Studies) at the 300-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "East Asian Studies course (or cross-listed with East Asian Studies) at the 300-400 level", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "East Asian language courses cannot be used to fulfill the focus area requirement",
+        "Students pursuing this focus area are encouraged to study an East Asian language to fulfill the major's foreign language requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: English",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.060.107", "title": "Introduction to Literary Study", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "One period or theme course at any level (POS-Tag ENGL-PR1800 or ENGL-GLOBAL)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "English department course at the 300-400 level (AS.060.3xx-4xx)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "English department course at the 300-400 level (AS.060.3xx-4xx)", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "If the period/theme course is at the 300 or 400 level in the English department, students need another English course at the 100-400 level to complete a total of 4 courses for the focus area"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: Film and Media Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.061.140", "title": "Introduction to Cinema, 1892-1960", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.061.141", "title": "Introduction to Cinema, 1960-present", "credits": null }
+          ]
+        },
+        { "primary": { "code": null, "title": "One course with POS-Tag FILM-CRITST at the 200 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Course with POS-Tag FILM-CRITST at the 300-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Course with POS-Tag FILM-CRITST at the 300-400 level", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": "FILM-CRITST",
+      "sub_constraints": [
+        "Students are encouraged to take AS.061.226 Special Topics: Writing About Film; it counts as the 200-level FILM-CRITST course"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: German",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [
+        { "primary": { "code": null, "title": "Course designated AS.210.3xx (German language only), AS.211.3xx-4xx (with POS-Tag GRLL-GERM), or AS.213.3xx-4xx", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Course designated AS.210.3xx (German language only), AS.211.3xx-4xx (with POS-Tag GRLL-GERM), or AS.213.3xx-4xx", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Course designated AS.210.3xx (German language only), AS.211.3xx-4xx (with POS-Tag GRLL-GERM), or AS.213.3xx-4xx", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Course designated AS.210.3xx (German language only), AS.211.3xx-4xx (with POS-Tag GRLL-GERM), or AS.213.3xx-4xx", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": "GRLL-GERM",
+      "sub_constraints": [
+        "AS.210.xxx courses taught in German that apply are: AS.210.361, AS.210.362, AS.210.363, or AS.210.365",
+        "One of the four courses may be taught in English (identified with POS-Tag MLL-ENGL)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: History",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.100.293", "title": "Historical Methods, Archives and Interpretations", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "History Department course at the 100-200 level (AS.100.1xx-2xx)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "History Department course at the 300-400 level (AS.100.3xx-4xx)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "History Department course at the 300-400 level (AS.100.3xx-4xx)", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: History of Art",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.010.101", "title": "Introduction to Art History, Pre-1400", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.010.102", "title": "Introduction to Art History, 1400 to the Present", "credits": null }
+          ]
+        },
+        { "primary": { "code": null, "title": "History of Art course (cross-listed with History of Art) at the 200-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "History of Art course (or cross-listed with History of Art) at the 300-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "History of Art course (or cross-listed with History of Art) at the 300-400 level", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total 13 credits (the only focus area totaling more than 12). Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: History of Science, Medicine, and Technology",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.140.105", "title": "History of Medicine", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.140.106", "title": "History of Modern Medicine", "credits": null },
+            { "code": "AS.140.301", "title": "History of Science: Antiquity To Renaissance", "credits": null },
+            { "code": "AS.140.302", "title": "Rise Of Modern Science", "credits": null },
+            { "code": "AS.140.321", "title": "Scientific Revolution", "credits": null }
+          ]
+        },
+        { "primary": { "code": null, "title": "History of Science, Medicine, & Technology course (or cross-listed) at the 100-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "History of Science, Medicine & Technology course (or cross-listed) at the 300-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "History of Science, Medicine & Technology course (or cross-listed) at the 300-400 level", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "First slot is 'One survey course selected from' the five listed courses (3 credits)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: Italian",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.210.351", "title": "Advanced Italian I", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.210.352", "title": "Advanced Italian II", "credits": 3 }, "alternatives": [] },
+        {
+          "primary": { "code": "AS.214.362", "title": "Italian Journeys: Medieval and Early Modern", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.214.363", "title": "Italy Beyond Italy: Languages, Affects, and Geographies in Modern Literature", "credits": null }
+          ]
+        },
+        { "primary": { "code": null, "title": "One course AS.211.2xx-4xx with POS-Tag MLL-ITAL or AS.214.2xx-4xx", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": "MLL-ITAL",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: Latin American Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.100.115", "title": "Modern Latin America", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.100.105", "title": null, "credits": null },
+            { "code": "AS.100.239", "title": null, "credits": null }
+          ]
+        },
+        { "primary": { "code": null, "title": "Course cross-listed with Latin American Studies at the 100-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Course cross-listed with Latin American Studies at the 300-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Course cross-listed with Latin American Studies at the 300-400 level", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Survey course footnote: 'If offered, AS.100.105 and AS.100.239 would also apply' (titles not given in the catalogue)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: Near Eastern Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": null, "title": "Near Eastern Studies course (or cross-listed with Near Eastern Studies) at the 100-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Near Eastern Studies course (or cross-listed with Near Eastern Studies) at the 100-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Near Eastern Studies course (or cross-listed with Near Eastern Studies) at the 300-400 level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Near Eastern Studies course (or cross-listed with Near Eastern Studies) at the 300-400 level", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: Philosophy",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": null, "title": "One course in philosophy of science (POS-Tag PHIL-LOGSCI)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "One course with POS-Tag PHIL-ANCIEN, PHIL-MODERN, PHIL-ETHICS, or PHIL-MIND", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Additional philosophy course", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Additional philosophy course", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Of the four required courses, at least two must be at the 300-400 level",
+        "Either AS.150.111 Philosophic Classics or AS.150.112 Philosophical Problems will count, but not both",
+        "Some PHIL-LOGSCI courses are focused solely on logic and not science; students must confirm with the director of undergraduate studies whether a course applies"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: Science and Technology Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": null, "title": "MSH listed course at any level (AS.145.xxx)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "MSH listed course at any level (AS.145.xxx)", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "MSH listed course at the 300+ level", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.145.39x", "title": "Advanced Topics in Medicine, Science, and the Humanities", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "AS.145.39x is a course-number pattern as printed in the catalogue"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue table shows no Total Credits row for this focus area; 12 credits implied. Applies only if this focus area is the one selected."
+    },
+    {
+      "name": "Focus Area: Writing Seminars",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.220.105", "title": "Introduction to Fiction & Poetry I", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.220.108", "title": "Introduction to Fiction & Nonfiction", "credits": null }
+          ]
+        },
+        { "primary": { "code": "AS.220.106", "title": "Introduction to Fiction & Poetry II", "credits": 3 }, "alternatives": [] },
+        {
+          "primary": { "code": "AS.220.200", "title": "The Craft of Fiction", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.220.201", "title": "The Craft of Poetry", "credits": null }
+          ]
+        },
+        { "primary": { "code": null, "title": "One course in the Writing Seminars Department at the 300-400 level (AS.220.3xx-4xx)", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "MSH majors with a focus area in Writing Seminars are required to take a 4th MSH humanities elective at the 300+ level"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Applies only if this focus area is the one selected."
+    }
+  ],
+  "offered_terms_known": {
+    "AS.145.350": "Spring"
+  },
+  "gpa_rules": "A minimum grade of C- or better is required for all courses applying towards major requirements, and courses may not be taken satisfactory/unsatisfactory. Honors in the major is offered as an option to juniors with a minimum GPA of 3.50 in major requirements; honors requires the MSH Capstone (AS.145.350) in spring of junior year, application to the DUS by end of junior spring, and a 3-credit MSH Honors Thesis Seminar in senior fall culminating in a 20-25 page thesis.",
+  "double_count_policy": "No general double-counting policy stated. Specific rules: AS.145.219 also fulfills 3 of the 6 Writing and Communication in the Major credits; AS.145.350 (MSH Research Capstone) may count as a 300-level MSCH-HUM POS-Tagged elective only if the student does not pursue honors (honors students must take three other 300-level MSCH-HUM courses); MSH Honors Thesis Seminar credits do NOT count toward major requirements.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/medicine-science-humanities/medicine-science-humanities-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "AS.145.10x, AS.145.11x, and AS.145.39x are course-number patterns (not specific codes), transcribed exactly as printed in the catalogue.",
+    "Foreign language requirement is a 12-18 credit range depending on language; modeled as choose_n_credits n=12 with the range noted (this drives the program total range of 48-54).",
+    "The Sample Program of Study shows 'Total Credits 47', which conflicts with the stated 48-54 total; the Major Requirements table was treated as authoritative.",
+    "Focus areas: a student completes exactly ONE of the 18 'Focus Area:' groups; the flat schema cannot express this nesting, so each focus area is a separate group with an 'applies only if selected' note.",
+    "Science and Technology Studies focus area table has no Total Credits row in the catalogue; 12 credits implied.",
+    "History of Art focus area totals 13 credits (others total 12).",
+    "Credits for alternative courses shown in 'or' rows (e.g., AS.130.177, AS.061.141, AS.010.102, AS.140.106/301/302/321, AS.214.363, AS.220.108, AS.220.201, AS.100.105, AS.100.239) are not printed in the catalogue tables; set to null. Titles for AS.100.105 and AS.100.239 are not given in the catalogue.",
+    "Generic slots (e.g., 'Two courses at the 300-400 level') were split into one slot per course at 3 credits each based on the table's aggregate credit values.",
+    "offered_terms_known for AS.145.350 inferred from the honors text stating students take the capstone 'in the spring of their junior year'; the catalogue does not list term offerings for other courses.",
+    "Catalog year assumed to be 2026-27 based on the live e-catalogue as of the retrieval date; the page itself does not display a year in the extracted content."
+  ]
+}

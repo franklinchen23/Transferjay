@@ -1,0 +1,275 @@
+{
+  "schema_version": 2,
+  "program": "Environmental Science, Bachelor of Science",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 68,
+  "total_credits_max": 76,
+  "requirement_groups": [
+    {
+      "name": "Common ENVS Core",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.270.103", "title": "Introduction to Global Environmental Change", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.107", "title": "Introduction to Sustainability", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.202", "title": "Introduction to Ecology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.205", "title": "Introduction to Geographic Information Systems and Geospatial Analysis", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.360", "title": "Climate Change: Science & Policy", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.570.367", "title": "Sustainability Science and Policy: The Threat of Climate Change", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.271.402", "title": "Water, Energy, and Food Nexus", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.496", "title": "Senior Capstone", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.497", "title": "Senior Capstone Project (Taken concurrently with AS.271.496)", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.499", "title": "Senior Seminar", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.509", "title": "Applied Experience", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.180.102", "title": "Elements of Microeconomics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.230.205", "title": "Introduction to Social Statistics", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.280.345", "title": "Public Health Biostatistics", "credits": null },
+            { "code": "EN.553.111", "title": "Statistical Analysis I", "credits": null },
+            { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": null },
+            { "code": "EN.553.310", "title": "Probability & Statistics for the Physical Sciences & Engineering", "credits": null },
+            { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "AS.271.497 Senior Capstone Project must be taken concurrently with AS.271.496 Senior Capstone",
+        "AS.271.496, AS.271.497, and AS.271.499 must be taken in the fall semester of the senior year",
+        "AS.271.509 Applied Experience requires at least 80 hours of supervised, hands-on work and can be completed during any semester, including summers"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Core courses common to both ENVS majors plus additional required courses. With the exception of the Applied Experience, all courses must be taken for a letter grade with a grade of C- or better."
+    },
+    {
+      "name": "Natural Sciences Core",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": null },
+            { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists the AS.030.102/AS.030.103 row with a credit range of 3-4 (3 for AS.030.102; the alternative includes a lab). The 'Select two science courses' and 'Lab Experiences' subsections of the Natural Sciences Core are modeled as separate groups below."
+    },
+    {
+      "name": "Natural Sciences Core: Select two of the following science courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        {
+          "primary": { "code": "AS.020.151", "title": "General Biology I", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.020.152", "title": "General Biology II", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": null },
+          "alternatives": [
+            { "code": "AS.171.103", "title": "General Physics I for Biological Science Majors", "credits": null },
+            { "code": "AS.171.105", "title": "Classical Mechanics I", "credits": null },
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": null },
+          "alternatives": [
+            { "code": "AS.171.104", "title": "General Physics/Biology Majors II", "credits": null },
+            { "code": "AS.171.106", "title": "Electricity and Magnetism I", "credits": null },
+            { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Catalogue lists this selection at 6-8 total credits for the two courses"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Individual course credits are not shown in the catalogue table for this selection; the group total is 6-8 credits."
+    },
+    {
+      "name": "Lab Experiences",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [
+        {
+          "primary": { "code": "AS.020.153", "title": "General Biology Laboratory I", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.020.154", "title": "General Biology Lab II", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.173.115", "title": "Classical Mechanics Laboratory", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.173.116", "title": "Electricity and Magnetism Laboratory", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.221", "title": "The Dynamic Earth Laboratory", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.316", "title": "Agroecology: A Global Perspective", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.332", "title": "Soil Ecology", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.338", "title": "Field Methods in Ecology", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.355", "title": "Forested Landscapes and Ecology Lab", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "3 approved science lab courses are required; catalogue lists the group at 3-8 total credits",
+        "Lab courses waived due to Advanced Placement Exam credit cannot count toward this requirement",
+        "Approved labs include but are not limited to the listed courses",
+        "AS.270.316, AS.270.332, and AS.270.338, if used to satisfy the lab requirement, cannot count as electives",
+        "Students who earned a 4 on the AP Chemistry exam and took AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab will have fulfilled one lab course requirement and will complete two additional labs from this list"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Subsection of the Natural Sciences Core in the catalogue. Individual lab credits are not shown in the catalogue table."
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "slots": [],
+      "pool_tag": "ENVS-MAJOR",
+      "sub_constraints": [
+        "At least 12 of the 15 credits must be at the 300-level or above",
+        "ENVS independent study, independent research, and senior thesis courses can count as electives",
+        "Approved elective courses are those that concentrate directly on environmental or sustainability issues; courses with the POS tag ENVS-MAJOR in the Schedule of Classes automatically apply; approval for other courses can be sought by emailing the ENVS Director of Undergraduate Studies",
+        "AS.270.220 The Dynamic Earth: An Introduction to Geology is recommended (not required) and counts toward the elective requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students choose a coherent suite of electives with their advisor relevant to their interests and career plans."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": { "code": "AS.271.107", "title": "Introduction to Sustainability", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 6 credits of Writing and Communication foundational ability coursework must be completed in one major",
+        "Fulfilled by completing AS.271.107 Introduction to Sustainability (required 3-credit course) plus one major elective (at least 3 credits) designated as a Writing and Communications course"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "This is the university Writing and Communication foundational ability requirement as satisfied within this major; AS.271.107 double-counts from the Common ENVS Core."
+    }
+  ],
+  "offered_terms_known": {
+    "AS.271.496": "Fall",
+    "AS.271.497": "Fall",
+    "AS.271.499": "Fall"
+  },
+  "gpa_rules": "With the exception of the Applied Experience, all courses must be taken for a letter grade, and students must earn a grade of C- or better to apply the course to the major. Honors in the major requires a cumulative GPA of 3.50 in the courses taken to fulfill the major requirements, completion of AS.271.399 Research Design in the junior year (waiver by petition to the DUS), an approved senior thesis proposal before senior year, 6 credits of AS.271.511 Senior Honors Thesis, a rating of good or excellent on the thesis, and an oral presentation of the results.",
+  "double_count_policy": "Students are not permitted to double-major in both Environmental Science and Environmental Studies. AS.270.316, AS.270.332, and AS.270.338 cannot count as electives if used to satisfy the lab requirement. A thesis project completed to earn honors in an ENVS major cannot be double-counted with an honors thesis done in another department or program for a second major. Students in the B.S./M.S. option may apply up to three undergraduate courses toward the M.S. in Environmental Science and Policy or up to two courses toward the M.S. in GIS.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/earth-planetary-science/environmental-science-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Individual course credits are not printed in the catalogue table for the 'Select two science courses' and 'Lab Experiences' lists; left as null rather than invented.",
+    "The AS.030.102 / AS.030.103 row shows a credit range of 3-4; recorded as credits: 3 on the primary with the range noted in the group notes.",
+    "'Select two of the following science courses' and 'Lab Experiences' appear as subsections under the Natural Sciences Core heading in the catalogue; modeled here as separate requirement groups.",
+    "The approved lab list is explicitly non-exhaustive ('include but are not limited to').",
+    "AS.271.509 Applied Experience can be completed in any semester including summer, which the offered_terms_known enum (Fall/Spring/Fall and Spring) cannot express; omitted from that map.",
+    "'Writing and Communication in the Major' is a university foundational-ability requirement satisfied within the major; modeled as a requirement group with AS.271.107 double-counting from the Common ENVS Core.",
+    "Fall-only terms for AS.271.496/497/499 are inferred from the explicit statement that majors must enroll in capstone and senior seminar in the fall of senior year, not from a course schedule listing."
+  ]
+}

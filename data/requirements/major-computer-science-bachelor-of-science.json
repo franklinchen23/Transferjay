@@ -1,0 +1,535 @@
+{
+  "schema_version": 2,
+  "program": "Computer Science, Bachelor of Science",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 120,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "First-Year Seminar or Design Cornerstone Requirement",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "One FYS or Design Cornerstone course, 2-3 credits",
+        "Must be completed with a grade of Satisfactory (S)",
+        "Waived for students who transfer into the university after the first year (minimum credits to graduate still required)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "WSE school requirement for all WSE primary majors. No specific course codes are enumerated in the catalogue; any First-Year Seminar (FYS) or Design Cornerstone course qualifies."
+    },
+    {
+      "name": "FA1 Writing and Communication: Foundational Course in Writing",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required; no S/U grades accepted (except courses offered S/U only)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part 1 of 4 of the FA1 Foundational Ability (WSE school requirement)."
+    },
+    {
+      "name": "FA1 Writing and Communication: Writing ePortfolio Assignment",
+      "rule": "choose_n_courses",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA1.1eP",
+      "sub_constraints": [
+        "Must be assessed as at least Proficient in one or more writing ePortfolio assignments"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part 2 of 4 of FA1. Eligible courses are identified in SIS by the EN Foundational Ability tag FA1.1eP; this is an assignment-assessment requirement, not a fixed course list."
+    },
+    {
+      "name": "FA1 Writing and Communication: Foundational Course in Oral Communication",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.661.250", "title": "Oral Presentations", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required; no S/U grades accepted (except courses offered S/U only)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part 3 of 4 of FA1. The catalogue lists EN.661.250 as the course that satisfies this requirement."
+    },
+    {
+      "name": "FA1 Writing and Communication: Oral Communication ePortfolio Assignment",
+      "rule": "choose_n_courses",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA1.2eP",
+      "sub_constraints": [
+        "Must be assessed as at least Proficient in one or more oral communication ePortfolio assignments"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part 4 of 4 of FA1. Eligible courses are identified in SIS by the EN Foundational Ability tag FA1.2eP."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning: Calculus I",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part 1 of 5 of FA2. Applies to both the FA2 requirement and the CS Mathematics requirement (double-counts)."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning: Calculus II",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part 2 of 5 of FA2. Applies to both the FA2 requirement and the CS Mathematics requirement (double-counts)."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning: Probability and Statistics",
+      "rule": "choose_n_courses",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.420", "title": "Probability 1", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.421", "title": "Honors Probability 1", "credits": 4 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.111", "title": "Statistical Analysis I", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.413", "title": "Applied Statistics & Data Analysis I", "credits": 4 },
+            { "code": "EN.553.430", "title": "Mathematical Statistics 1", "credits": 4 },
+            { "code": "EN.553.431", "title": "Honors Mathematical Statistics 1", "credits": 4 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "EITHER One Combined Course Option: complete one combined course (slot 1: EN.553.211 or EN.553.311)",
+        "OR Two Separate Courses Option: complete one probability course (slot 2: EN.553.420 or EN.553.421) AND one statistics course (slot 3: EN.553.111, EN.553.413, EN.553.430, or EN.553.431)",
+        "The Probability and Statistics course(s) apply to both the FA2 requirement and the CS Mathematics requirement, with the exception of EN.553.111 Statistical Analysis I (does not count toward the CS math requirement; free elective only)",
+        "EN.553.420/EN.553.421 with EN.553.413/EN.553.430/EN.553.431 strongly recommended for students who will take machine learning courses",
+        "Grade of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part 3 of 5 of FA2. Same course options are referenced by the Mathematics major requirement. 4-8 credits total depending on option chosen."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning: Computing and Data Science",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part 4 of 5 of FA2. Intermediate Programming applies to both the FA2 requirement and the CS Core Course requirement (double-counts)."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning: Natural Science and Laboratory",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.020.151 & AS.020.153", "title": "General Biology I and General Biology Laboratory I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.020.152 & AS.020.154", "title": "General Biology II and General Biology Lab II", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.101 & AS.030.105", "title": "Introductory Chemistry I and Introductory Chemistry Laboratory I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.102 & AS.030.106", "title": "Introductory Chemistry II and Introductory Chemistry Laboratory II", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.101 & AS.173.111", "title": "General Physics: Physical Science Major I and General Physics Laboratory I", "credits": 5 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.102 & AS.173.112", "title": "General Physics: Physical Science Major II and General Physics Laboratory II", "credits": 5 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.107 & AS.173.111", "title": "General Physics for Physical Sciences Majors (AL) and General Physics Laboratory I", "credits": 5 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.108 & AS.173.112", "title": "General Physics for Physical Science Majors (AL) and General Physics Laboratory II", "credits": 5 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "One natural science lecture and its associated laboratory apply to both the FA2 requirement and the CS Basic Sciences requirement",
+        "Grade of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part 5 of 5 of FA2. Each slot is a lecture-plus-lab pair (both courses required together). Additional natural science lectures and labs are required for the major (see Basic Sciences group)."
+    },
+    {
+      "name": "FA3 Creative Expression",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA3",
+      "sub_constraints": [
+        "At least three credits must be earned through a course tagged FA3",
+        "Counts toward a combined minimum of 12 credits across FA3 and FA4",
+        "Grade of C- or higher required; no S/U grades accepted (except courses offered S/U only)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Courses identified in SIS by EN Foundational Ability tag FA3."
+    },
+    {
+      "name": "FA4 Engagement with Society",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA4",
+      "sub_constraints": [
+        "At least three credits must be earned through a course tagged FA4",
+        "Counts toward a combined minimum of 12 credits across FA3 and FA4",
+        "Grade of C- or higher required; no S/U grades accepted (except courses offered S/U only)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Courses identified in SIS by EN Foundational Ability tag FA4."
+    },
+    {
+      "name": "Additional FA3/FA4 Credits",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Six additional credits from any combination of FA3 or FA4 courses, for a total of 12 credits in FA3 and FA4"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "In addition to the required 3-credit FA3 course and 3-credit FA4 course."
+    },
+    {
+      "name": "FA5 Ethical Reflection: Foundational Course in Ethical Reflection",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.601.104", "title": "Computer Ethics", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.124", "title": "The Ethics of Artificial Intelligence and Automation", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.164", "title": "Human and Machine Intelligence Alignment", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required; no S/U grades accepted (except courses offered S/U only)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part 1 of 2 of FA5. The CS department specified these courses to satisfy both the FA5 Foundational Course in Ethical Reflection requirement and the CS course requirements (double-counts with the CS Ethics requirement)."
+    },
+    {
+      "name": "FA5 Ethical Reflection: ePortfolio Assignment",
+      "rule": "choose_n_courses",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA5eP",
+      "sub_constraints": [
+        "Must be assessed as at least Proficient in one or more ethical reflection ePortfolio assignments"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part 2 of 2 of FA5. Eligible courses identified in SIS by EN Foundational Ability tag FA5eP."
+    },
+    {
+      "name": "FA6 Conceiving of and Realizing Projects",
+      "rule": "choose_n_courses",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA6eP",
+      "sub_constraints": [
+        "Must be assessed as at least Proficient in two or more conceiving of and realizing projects ePortfolio assignments"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Eligible courses identified in SIS by EN Foundational Ability tag FA6eP."
+    },
+    {
+      "name": "Mathematics",
+      "rule": "choose_n_credits",
+      "n": 16,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.201", "title": "Linear Algebra", "credits": null },
+          "alternatives": [
+            { "code": "AS.110.212", "title": "Honors Linear Algebra", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": null },
+          "alternatives": [
+            { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 16 credits of mathematics is required",
+        "Probability & Statistics course(s) (4-8 credits) required; see the FA2 Probability and Statistics group for options: one combined course (EN.553.211 or EN.553.311) OR two separate courses (EN.553.420/EN.553.421 plus EN.553.111/EN.553.413/EN.553.430/EN.553.431)",
+        "EN.553.111 Statistical Analysis I does not count toward the CS math requirement; it may only be used as a free elective toward the total degree credits",
+        "If EN.553.420/EN.553.421 and one of EN.553.413, EN.553.430, or EN.553.431 are taken to satisfy the probability and statistics requirement, no additional math credits are needed",
+        "Additional course(s) to reach 16 credits (0-4 credits) must be at least 200 level or above: AS.110.2xx-4xx, EN.553.2xx-4xx, TR.110.2xx-4xx, or TR.553.2xx-4xx; Linear Algebra (AS.110.201/AS.110.212) and Calculus III (AS.110.202/AS.110.211) are recommended as prerequisites for many upper-level CS courses",
+        "If a student receives a waiver for Calculus I and/or II or transfers in courses with fewer credits than the corresponding JHU course credits, they must make up the difference with additional mathematics coursework",
+        "Grades of C- or higher required for courses fulfilling FA2 requirements; otherwise grades of D or higher required; no S/U grades accepted",
+        "EN.553.420/EN.553.421 and EN.553.430/EN.553.431 are preferred for CS upper-level Reasoning courses"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Calculus I, Calculus II, and the Probability & Statistics course(s) double-count with FA2. The Linear Algebra and Calculus III slots are recommended options for the 'additional courses to reach 16 credits' line, not strictly required."
+    },
+    {
+      "name": "Basic Sciences",
+      "rule": "choose_n_credits",
+      "n": 8,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of eight credits in basic sciences is required",
+        "One Biology, Chemistry, or Physics course with the associated lab (3-5 credits) — this one also fulfills the FA2 Natural Science and Laboratory requirement (see that group for the specific lecture+lab pairs)",
+        "A second Biology, Chemistry, or Physics course with the associated lab (3-5 credits)",
+        "Additional science with an area N (Natural Science) designation as needed to meet the 8-credit requirement",
+        "Exam credit may be used to satisfy both the science course and the associated lab requirements; students with exam credit for Biology are waived from the corresponding lab course(s) but do not earn lab credit, and must make up missing credit(s) with an additional N-designated course",
+        "AS.250.205 Introduction to Computing may not be used to satisfy this requirement",
+        "Grades of C- or higher required for courses fulfilling FA2 requirements; otherwise grades of D or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Transfer courses without direct JHU course equivalency may satisfy the Basic Sciences requirement without an exception form."
+    },
+    {
+      "name": "CS Core Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.226", "title": "Data Structures", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.229", "title": "Computer System Fundamentals", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.433", "title": "Intro Algorithms", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Total 17 credits",
+        "Gateway Computing requires a grade of C+ or higher; EN.500.112 Gateway Computing: JAVA is preferred as a Java background is needed for EN.601.226 Data Structures",
+        "All other CS courses require grades of C- or higher"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of the 40 total required CS credits. EN.601.220 Intermediate Programming double-counts with the FA2 requirement."
+    },
+    {
+      "name": "Ethics",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "CSCI-ETHS",
+      "sub_constraints": [
+        "One course with POS Tag CSCI-ETHS, 1-3 credits",
+        "May overlap with other requirements, including the FA5 Foundational Course in Ethical Reflection requirement, if also tagged as such"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of the 40 total required CS credits. The FA5 group lists CS-specified options EN.601.104, EN.601.124, EN.601.164."
+    },
+    {
+      "name": "Foundations",
+      "rule": "choose_n_courses",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.601.230", "title": "Mathematical Foundations for Computer Science", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.553.171", "title": "Discrete Mathematics", "credits": null },
+          "alternatives": [
+            { "code": "EN.553.172", "title": "Honors Discrete Mathematics", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.601.431", "title": "Theory of Computation", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Complete one of two options: Option 1 = EN.601.230 (slot 1) alone; Option 2 = (EN.553.171 or EN.553.172) (slot 2) AND EN.601.431 (slot 3)",
+        "If Option 1 is chosen, the course will count toward the CS Elective credits",
+        "If Option 2 is chosen, only EN.601.431 Theory of Computation will count toward Upper-Level or CS Elective credits; Discrete Mathematics will count as a Free Elective only",
+        "For AMS double majors: since Discrete Mathematics is required for the AMS major, students should take EN.553.171/EN.553.172 before taking EN.601.230; if EN.601.230 is taken before declaring the AMS double major, students must take an upper-level AMS course to satisfy the discrete math requirement for the AMS major"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Either-or option structure: not a simple choose-n rule; see sub_constraints."
+    },
+    {
+      "name": "Team",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "CSCI-TEAM",
+      "sub_constraints": [
+        "One course with POS Tag CSCI-TEAM, 3-4 credits",
+        "May overlap with other requirements"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of the 40 total required CS credits."
+    },
+    {
+      "name": "Upper-Level Courses",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 12 Upper-Level CS credits, not including the required core course EN.601.433 Intro Algorithms",
+        "Classification Areas requirement: at least six of the 12 credits must be earned from courses in two of the four Classification Areas: Applications (POS Tag CSCI-APPL), Reasoning (POS Tag CSCI-RSNG), Software (POS Tag CSCI-SOFT), Systems (POS Tag CSCI-SYST); Theory courses do not count toward this portion",
+        "Additional CS Upper-Level Credit requirement: the remaining six credits may be satisfied by CS courses numbered EN.601.3xx-EN.601.7xx, TR.601.3xx-TR.601.4xx, or courses carrying any of the five CS Classification Areas (the four above plus Theory: POS Tag CSCI-THRY)",
+        "A maximum of three credits of Customized Academic Learning (CAL, EN.601.5xx) can be applied toward the upper-level requirement; students doing the Senior Honors Thesis option (EN.601.519 and EN.601.520) may use an additional 3 credits of CAL, for a total of six",
+        "EN.601.433 Intro Algorithms cannot be counted toward the 12 credits, even though it is in the Theory classification area",
+        "Some upper-level courses may have Calculus III, Probability/Statistics, or Linear Algebra as prerequisites"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of the 40 total required CS credits."
+    },
+    {
+      "name": "CS Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Additional CS courses as needed to reach a total of 40 CS credits",
+        "Eligible: courses numbered EN.601.xxx or TR.601.xxx, or courses with POS tag CSCI-APPL, CSCI-RSNG, CSCI-SOFT, CSCI-SYST, or CSCI-THRY",
+        "A maximum of six credits from non-departmental courses with POS Tag CSCI-OTHER may be applied toward the 40 total CS credits, counted only toward the CS Electives requirement regardless of course number",
+        "A maximum of six credits of EN.601.5xx coursework may be applied toward the 40 total CS credits; students doing the Senior Honors Thesis option (EN.601.519 and EN.601.520) may apply an additional three credits of Customized Academic Learning, for a total of 9 credits",
+        "A maximum of four credits with Satisfactory (S) grades may be applied toward the 40 total CS credits, and only for courses that are not offered for a letter grade (S/U-only for all students, not a student-selected option)",
+        "A maximum of four credits of 1-credit or 2-credit courses (POS tag CSCI-SHORT) may be applied toward the 40 total CS credits"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Credit count needed varies by student depending on credits earned in CS Core, Ethics, Foundations, Team, and Upper-Level groups; the binding constraint is 40 total CS credits."
+    },
+    {
+      "name": "Free Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Elective courses to reach 120 total credits",
+        "Grades of D or higher are required; Satisfactory (S) grades will be accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "EN.553.111 (if used for probability/statistics) and Discrete Mathematics under Foundations Option 2 count only as free electives."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Departmental Honors: awarded to students with a 3.75 or above GPA in the courses applied to their 40-credit CS requirement; these 40 credits must include at least 30 letter-graded credits; students with a primary or additional major in CS are evaluated. Grade minimums: Foundational Abilities courses require C- or higher (no S/U grades except courses offered S/U only, e.g. Bootcamp Computing; ePortfolio assignments require minimum assessment of 'Proficient'); Gateway Computing requires C+ or higher; all other CS courses require C- or higher (at most 4 credits of Satisfactory grades, only for S/U-only courses); Mathematics and Basic Sciences courses require C- or higher if fulfilling FA2, otherwise D or higher, no S/U; Free Electives require D or higher, S accepted.",
+  "double_count_policy": "Calculus I and Calculus II apply to both the FA2 requirement and the CS Mathematics requirement. The Probability and Statistics course(s) apply to both FA2 and the CS Mathematics requirement, except EN.553.111 Statistical Analysis I (free elective only). EN.601.220 Intermediate Programming applies to both FA2 and the CS Core Course requirement. One natural science lecture and its associated laboratory apply to both FA2 and the CS Basic Sciences requirement. The CS-specified FA5 ethical reflection courses (EN.601.104, EN.601.124, EN.601.164) satisfy both FA5 and CS course requirements; Ethics (CSCI-ETHS) courses may overlap with other requirements including FA5 if also tagged. Team (CSCI-TEAM) courses may overlap with other requirements. The primary major determines school-wide requirements; students pursuing CS as an additional major fulfill only the Major Requirements (Mathematics, Basic Sciences, CS Course Requirements, Free Electives context).",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/computer-science/computer-science-bs/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Catalogue page states requirements apply to students entering JHU as degree-seeking students in Fall 2026 (catalog_year 2026-27); students who entered earlier should consult archived catalogues.",
+    "Natural science lecture+lab pairs are transcribed as a combined code string 'LECTURE & LAB' in a single slot primary (e.g. 'AS.020.151 & AS.020.153') because both must be taken together; the credit value shown is for the pair.",
+    "The Probability and Statistics requirement and the Foundations requirement are either-or option structures (one combined course vs. two separate courses; one course vs. two courses) that the rule enum cannot fully express; the exact logic is captured in sub_constraints.",
+    "The catalogue does not print individual credit values for alternative courses listed with 'or' (AS.110.106, AS.110.107, EN.500.113, EN.553.171, EN.553.172, AS.110.201, AS.110.212, AS.110.202, AS.110.211, EN.553.111 in the math options table); credits left null rather than invented.",
+    "EN.601.520 (second half of Senior Honors Thesis) is referenced in footnotes without a printed title.",
+    "FA1/FA5/FA6 ePortfolio requirements and FA3/FA4 are defined by SIS tags (FA1.1eP, FA1.2eP, FA5eP, FA6eP, FA3, FA4) rather than enumerated course lists; these tags are recorded in pool_tag even though they are Foundational Ability tags rather than POS tags.",
+    "First-Year Seminar / Design Cornerstone requirement (2-3 credits) has no enumerated course list in the catalogue.",
+    "The FYS/Design Cornerstone 2-3 credit range and Ethics 1-3 / Team 3-4 credit ranges are recorded in sub_constraints rather than as numeric credits.",
+    "University requirements and general WSE Requirements for a Bachelor's Degree are cross-referenced by the catalogue but described elsewhere; only what appears on this program page was extracted.",
+    "No term-offering (Fall/Spring) information appears on the requirements page, so offered_terms_known is empty."
+  ]
+}

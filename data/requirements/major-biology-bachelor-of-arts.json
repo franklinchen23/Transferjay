@@ -1,0 +1,113 @@
+{
+  "program": "Biology, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "Writing and Communication Requirement in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [
+        { "code": "AS.020.315", "title": "Biochemistry Project lab", "credits": 2 },
+        { "code": "AS.020.340", "title": "Developmental Genetics Lab", "credits": 2 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication Foundational Ability coursework in one major. 4-5 credits of FA1 work are fulfilled through the required laboratory courses, either via Biochemistry Project Lab (2 credits) + Developmental Genetics Lab (2 credits), OR PEBL (3 credits) + Developmental Genetics Lab (2 credits). The additional 1-2 credits of writing are fulfilled through upper-level electives including Biology of Disease (Fall), Microbiology (Spring), Cancer Biology (Fall and Spring), among others. (PEBL course code not stated on this page.)"
+    },
+    {
+      "name": "Mathematics",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null },
+        { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": 4 },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": null },
+        { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Two required course slots. Slot 1 (4 credits): AS.110.106 OR AS.110.108. Slot 2 (4 credits): AS.110.107 OR AS.110.109 OR AS.110.113. Alternative ('or') courses are listed without a separate credit value in the catalogue table."
+    },
+    {
+      "name": "Physics",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+        { "code": "AS.171.103", "title": "General Physics I for Biological Science Majors", "credits": null },
+        { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null },
+        { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+        { "code": "AS.171.104", "title": "General Physics/Biology Majors II", "credits": null },
+        { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null },
+        { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+        { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Physics I slot (4 credits): AS.171.101 OR AS.171.103 OR AS.171.107. Physics II slot (4 credits): AS.171.102 OR AS.171.104 OR AS.171.108. Both physics labs (AS.173.111 and AS.173.112) are required. Alternative ('or') courses listed without separate credit values in the table."
+    },
+    {
+      "name": "Chemistry",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 4 },
+        { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": null },
+        { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 4 },
+        { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": null },
+        { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null },
+        { "code": "AS.030.205", "title": "Introductory Organic Chemistry I", "credits": 4 },
+        { "code": "AS.030.206", "title": "Introductory Organic Chemistry II", "credits": 4 },
+        { "code": "AS.030.212", "title": "Honors Organic Chemistry II", "credits": null },
+        { "code": "AS.030.225", "title": "Introductory Organic Chemistry Laboratory", "credits": 3 },
+        { "code": "AS.030.227", "title": "Chemical Chirality: An Introduction in Organic Chem. Lab, Techniques", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Intro Chem I slot (4 credits): AS.030.101 & AS.030.105 taken together (lecture + lab). Intro Chem II slot (4 credits): AS.030.102 & AS.030.106 together, OR AS.030.103 (Applied Chemical Equilibrium and Reactivity w/lab). Organic Chem I: AS.030.205 (4 credits). Organic Chem II slot (4 credits): AS.030.206 OR AS.030.212. Organic Chem Lab slot (3 credits): AS.030.225 OR AS.030.227."
+    },
+    {
+      "name": "Biology",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.020.151", "title": "General Biology I", "credits": 3 },
+        { "code": "AS.020.152", "title": "General Biology II", "credits": 3 },
+        { "code": "AS.020.303", "title": "Genetics", "credits": 3 },
+        { "code": "AS.020.304", "title": "Molecular Biology", "credits": 3 },
+        { "code": "AS.020.306", "title": "Cell Biology", "credits": 3 },
+        { "code": "AS.020.305", "title": "Biochemistry", "credits": 3 },
+        { "code": "AS.020.315", "title": "Biochemistry Project lab", "credits": "2-3" },
+        { "code": "AS.250.253", "title": "Protein Engineering and Biochemistry Lab", "credits": null },
+        { "code": "AS.020.340", "title": "Developmental Genetics Lab", "credits": 2 },
+        { "code": "AS.020.316", "title": "Cell Biology Lab", "credits": 1 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "All listed biology courses required. Biochemistry lab slot (2-3 credits): AS.020.315 (Biochemistry Project lab) OR AS.250.253 (Protein Engineering and Biochemistry Lab)."
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "At least three courses totaling at least seven (7) credits (see POS-Tag BIOL-UL in the Schedule of Classes) from the courses approved by the Director of Undergraduate Studies. At least one course must be taught by the Biology Department (AS.020.xxx) and be a 2 or 3 credit course. No fixed list of courses is enumerated in the catalogue; electives are upper-level biology courses tagged BIOL-UL."
+    }
+  ],
+  "gpa_rules": "All courses required for the biology major must be taken for a letter grade (not S/U) and passed with a grade of C- or better, with one exception: the department will accept one passing grade below C- in the senior year provided that the average for all formal lecture and laboratory courses is at least 2.0. Honors in Biology: in addition to the regular B.A. requirements, requires a 3.8 GPA for natural sciences and quantitative studies courses, two semesters of research, a physical presentation of the student's independent research as a seminar or poster presentation, and a recommendation from the research sponsor.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/biology/biology-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue's Course List states 'Total Credits 67-68' (a range), so total_credits_required is set to null; the stated range is 67-68 credits. A separate 'Sample Program of Study' table shows a different total of 68-72 credits.",
+    "Credits for 'or' alternative courses are set to null because the catalogue table shows a credit value only on the primary course of each slot; the alternative shares the slot's credit value (Math slots = 4, Physics I/II slots = 4, Organic Chem II slot = 4, Organic Chem Lab slot = 3, Biochemistry lab slot = 2-3).",
+    "AS.020.315 (Biochemistry Project lab) is shown as '2-3' credits in the Biology group table but as '2 credits' in the Writing/Communication requirement text; transcribed as '2-3' in the Biology group and 2 in the Writing group to match each section verbatim.",
+    "The Electives group has a dual constraint (at least 3 courses AND at least 7 credits, with at least one AS.020.xxx 2-3 credit course); encoded as rule 'choose_n_courses' with n=3 and the credit/level constraints captured in notes. No enumerated course list is provided (courses identified via POS-Tag BIOL-UL, approved by the Director of Undergraduate Studies).",
+    "PEBL (an alternative FA1 lab in the Writing and Communication requirement, 3 credits) is named without a course code on this page.",
+    "double_count_policy is null: no double-counting policy is stated on this program page (see the linked 'Requirements for a Bachelor's Degree' page for university-wide rules).",
+    "allows_transfer_credit is null for all groups: the program page does not state transfer/AP credit rules.",
+    "The task template specified an output directory of 'undefined' and a 'retrieved' value of 'undefined'; the file was written to D:\\Transfer tool\\undefined\\major-biology-bachelor-of-arts.json and 'retrieved' was set to today's date (2026-07-21). These appear to be un-substituted template placeholders.",
+    "Page footer/print metadata indicates '2025-2026 JHU Academic Catalogue' while the program header shows edition '2026-27'; catalogue edition labeling is inconsistent on the page."
+  ]
+}

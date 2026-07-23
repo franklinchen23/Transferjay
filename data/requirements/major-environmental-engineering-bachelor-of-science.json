@@ -1,0 +1,453 @@
+{
+  "schema_version": 2,
+  "program": "Environmental Engineering, Bachelor of Science",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 125,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "First-Year Seminar or Design Cornerstone Requirement",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.501.124", "title": "FYS: Design Cornerstone", "credits": 2 },
+          "alternatives": [
+            { "code": "EN.501.125", "title": "FYS: Envisioning Antarctica: Science, Diplomacy, and the Arts", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Must be completed with a grade of Satisfactory (S)",
+        "Any First-Year Seminar (FYS) or Design Cornerstone course satisfies; the two listed courses are 'recommended courses' only",
+        "Total credits: 2-3"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "WSE school requirement for all WSE primary majors. The first-year seminar requirement is waived for students who transfer into the university after the first year; these students must still complete the minimum number of required credits to graduate."
+    },
+    {
+      "name": "FA1 Writing and Communication (Foundational Abilities)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.661.250", "title": "Oral Presentations", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Part 1: one foundational course in writing (AS.004.101 or EN.661.110)",
+        "Part 2: assessed at least 'Proficient' in one or more writing ePortfolio assignments (courses identified in SIS by tag FA1.1eP)",
+        "Part 3: one foundational course in oral communication (EN.661.250)",
+        "Part 4: assessed at least 'Proficient' in one or more oral communication ePortfolio assignments (courses identified in SIS by tag FA1.2eP)",
+        "Grades of C- or higher required; no S/U grades accepted except courses offered on an S/U basis only"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Within this major, EN.570.419 carries FA1.1eP and EN.570.421 carries FA1.1eP and FA1.2eP. Sample program shows EN.661.110 also satisfying the FA5 foundational course in ethical reflection."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning (Foundational Abilities)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.101 & AS.030.105", "title": "Introductory Chemistry I and Introductory Chemistry Laboratory I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.030.102 & AS.030.106", "title": "Introductory Chemistry II and Introductory Chemistry Laboratory II", "credits": 4 },
+            { "code": "AS.171.101 & AS.173.111", "title": "General Physics: Physical Science Major I and General Physics Laboratory I", "credits": 5 },
+            { "code": "AS.171.107 & AS.173.111", "title": "General Physics for Physical Sciences Majors (AL) and General Physics Laboratory I", "credits": 5 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Calculus I, Calculus II, and Probability and Statistics apply to both the FA2 requirement and the EHE Mathematics requirement",
+        "The computing course applies to both the FA2 requirement and the EHE Core requirement; EN.500.113 Gateway Computing: Python is strongly recommended, but EN.500.112 Gateway Computing: JAVA will also be accepted",
+        "One natural science lecture and its associated laboratory apply to both the FA2 requirement and the EHE Basic Sciences requirement; choose one lecture+lab pair from the listed options",
+        "Grades of C- or higher required; no S/U grades accepted except courses offered on an S/U basis only (e.g., Bootcamp Computing courses)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "All five FA2 parts are fully satisfied by courses already required for the major (Mathematics, Core/General Engineering, and Basic Sciences groups)."
+    },
+    {
+      "name": "FA3 Creative Expression (Foundational Abilities)",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA3",
+      "sub_constraints": [
+        "At least 3 credits must be earned through a course tagged FA3 (identified in SIS)",
+        "A minimum of 12 credits combined across FA3 and FA4 coursework is required: 3 credits tagged FA3, 3 credits tagged FA4, plus 6 additional credits from any combination of FA3 or FA4 courses",
+        "Grades of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "FA4 Engagement with Society (Foundational Abilities)",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA4",
+      "sub_constraints": [
+        "At least 3 credits must be earned through a course tagged FA4 (identified in SIS)",
+        "A minimum of 12 credits combined across FA3 and FA4 coursework is required: 3 credits tagged FA3, 3 credits tagged FA4, plus 6 additional credits from any combination of FA3 or FA4 courses",
+        "Grades of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "FA5 Ethical Reflection (Foundational Abilities)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "FA5",
+      "sub_constraints": [
+        "Part 1: one foundational course in ethical reflection (courses identified in SIS by tag FA5)",
+        "Part 2: assessed at least 'Proficient' in one or more ethical reflection ePortfolio assignments (courses identified in SIS by tag FA5eP)",
+        "Grades of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Within this major, EN.570.108 Introduction to Environmental Engineering and Design carries the FA5eP ePortfolio tag. Sample program shows EN.661.110 satisfying the FA5 foundational course."
+    },
+    {
+      "name": "FA6 Conceiving of and Realizing Projects (Foundational Abilities)",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA6eP",
+      "sub_constraints": [
+        "Must be assessed at least 'Proficient' in two or more conceiving of and realizing projects ePortfolio assignments (courses identified in SIS by tag FA6eP)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Within this major, EN.570.304 Environmental Engineering Laboratory (FA6eP project 1) and EN.570.421 Environmental Engineering Design II (FA6eP project 2) carry the FA6eP tag."
+    },
+    {
+      "name": "Mathematics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.302", "title": "Differential Equations and Applications", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 20 credits in mathematics is required",
+        "AS.110.108, AS.110.109, and EN.553.311 also satisfy the FA2 requirement",
+        "Students who receive a waiver for Calculus I and/or II or transfer courses with fewer credits than the corresponding JHU course credits must make up the difference by completing additional mathematics coursework",
+        "Grades of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total credits: 20."
+    },
+    {
+      "name": "Basic Sciences",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": 1 },
+          "alternatives": [
+            { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.201", "title": "Environmental Biology and Ecology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.220", "title": "The Dynamic Earth: An Introduction to Geology", "credits": null },
+          "alternatives": [
+            { "code": "AS.270.325", "title": "Introductory Oceanography", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 19 credits in basic sciences is required",
+        "One natural science lecture and its associated laboratory will apply to both the FA2 requirement and the EHE Basic Sciences requirement",
+        "The final slot is 'one additional science course in geology, soil science, hydrologic science, meteorology, oceanography, or limnology' (3 credits); AS.270.220 and AS.270.325 are course suggestions only, not an exhaustive list",
+        "Students who have exam credits for Chemistry I and the lab must take AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab rather than AS.030.102 Introductory Chemistry II and AS.030.106 Introductory Chemistry Laboratory II",
+        "EN.570.201 is highly recommended, but can be substituted for any Biology or Ecology course on a case-by-case basis",
+        "Students who receive a laboratory course waiver from Physics I exam credit or transfer courses with fewer credits than the corresponding JHU courses must make up the difference by completing additional coursework with a Natural Sciences (N) area designation",
+        "Grades of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total credits: 19. Premedical students should take additional chemistry courses as electives."
+    },
+    {
+      "name": "Core Requirements: General Engineering (GE)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.510.312", "title": "Thermodynamics/Materials", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.560.201", "title": "Statics & Mechanics of Materials", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.560.211", "title": "Statics & Mechanics of Materials Laboratory", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.108", "title": "Introduction to Environmental Engineering and Design", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.351", "title": "Introduction to Fluid Mechanics", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "EN.500.113 Gateway Computing: Python is preferred (and satisfies the FA2 computing requirement), but EN.500.112 Gateway Computing: JAVA will also be accepted",
+        "EN.570.108 carries the FA5eP ePortfolio tag",
+        "Grades of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 16."
+    },
+    {
+      "name": "Environmental Engineering Requirement (EER)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.570.100", "title": "A Survey of Environmental Health and Engineering: Ask the Lorax", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.239", "title": "Environmental Engineering Chemistry - Current and Emerging Topics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.303", "title": "Environmental Engineering Principles and Applications", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.304", "title": "Environmental Engineering Laboratory", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.334", "title": "Engineering Microeconomics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.350", "title": "Environmental Hazards and Health Risks", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.353", "title": "Hydrology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.420", "title": "Air Pollution", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "EN.570.304 carries the FA6eP ePortfolio tag (project 1)",
+        "Grades of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 23."
+    },
+    {
+      "name": "Design Experience and Engineering Laboratory (D)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.570.305", "title": "Environmental Health and Engineering Systems Design", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.419", "title": "Environmental Engineering Design I", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.570.421", "title": "Environmental Engineering Design II", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must be senior standing in the Environmental Engineering major to take EN.570.419 and EN.570.421",
+        "EN.570.419 carries FA1.1eP; EN.570.421 carries FA1.1eP, FA1.2eP, and FA6eP (project 2)",
+        "Grades of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 9. The Design and Synthesis Sequence, EN.570.419 Environmental Engineering Design I (fall semester) and EN.570.421 Environmental Engineering Design II (spring semester), involves a comprehensive study of the engineering design process from problem definition to the final design."
+    },
+    {
+      "name": "Environmental Engineering Focus Area Electives (EEFA)",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        { "primary": { "code": "EN.520.370", "title": "Introduction to Renewable Energy Engineering", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.540.407", "title": "Renewable Energy Technologies", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.560.449", "title": "Energy Systems", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.480", "title": "Energy Use, Climate Change, and Our Engineered Infrastructure", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.497", "title": "Risk and Decision Analysis", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.607", "title": "Energy Policy and Planning Models", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.320", "title": "Case Studies in Climate Change - A Field Course", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.411", "title": "Engineering Microbiology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.423", "title": "Environmental Impacts of Climate Change", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.441", "title": "Environmental Inorganic Chemistry", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.443", "title": "Aquatic and Biofluid Chemistry", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.445", "title": "Physical and Chemical Processes I", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.446", "title": "Biological Process of Wastewater Treatment", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.448", "title": "Physical and Chemical Processes II", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.456", "title": "Environmental Electrochemistry", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.463", "title": "Analytical Chemistry and Product Design. An Environmental Perspective", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.490", "title": "Solid Waste Engineering and Management", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.491", "title": "Hazardous Waste Engineering and Management", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PH.182.613", "title": "Exposure Assessment Techniques for Health Risk Management", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PH.182.614", "title": "Laboratory Techniques to Measure Environmental and Occupational Contaminants", "credits": 5 }, "alternatives": [] },
+        { "primary": { "code": "PH.182.615", "title": "Airborne Particles", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "PH.182.622", "title": "Ventilation and Hazard Control", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.416", "title": "Data Analytics in Environmental Health and Engineering", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.270.618", "title": "Remote Sensing of the Environment", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.349", "title": "Water quality of rivers, lakes, and estuaries", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.425", "title": "Environmental Physics and Engineering", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Both EEFA electives must be from the same (one) Focus Area; total 6 credits",
+        "Focus Area 'Energy Systems Analysis': EN.520.370, EN.540.407, EN.560.449, EN.570.480, EN.570.497, EN.570.607",
+        "Focus Area 'Environmental Engineering and Science': EN.570.320, EN.570.411, EN.570.423, EN.570.441, EN.570.443, EN.570.445, EN.570.446, EN.570.448, EN.570.456, EN.570.463, EN.570.490, EN.570.491",
+        "Focus Area 'Environmental Health Engineering': PH.182.613, PH.182.614, PH.182.615, PH.182.622 (offered at the Bloomberg School of Public Health during 8-week terms; instructor's permission required for 600-level courses; one BSPH credit equals 2/3 of a Homewood credit, e.g., 4 credits at BSPH = 2.7 credits at Homewood)",
+        "Focus Area 'Environmental Management and Economics': EN.570.416, EN.570.423, EN.570.490, EN.570.491, EN.570.497, EN.570.607",
+        "Focus Area 'Land, Air, and Water Resources': AS.270.618, EN.570.320, EN.570.349, EN.570.423, EN.570.425, EN.570.443",
+        "Focus Area courses may not overlap with required courses",
+        "A 600-level version of a 400-level course may be substituted to satisfy the requirement without the need for an exception",
+        "Newly-created and newly-approved courses for the Focus Area may be applied to satisfy this requirement in prior catalogue years",
+        "Exceptions to Focus Area course requirements are granted only in rare circumstances and must be approved by the Director of Undergraduate Studies prior to registration",
+        "Grades of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students should work with their advisor to select a Focus Area and elective courses that best support their career or research goals. Slots are deduplicated: some courses appear in more than one Focus Area (see Focus Area membership in sub_constraints)."
+    },
+    {
+      "name": "Additional Environmental Engineering or Free Electives",
+      "rule": "choose_n_credits",
+      "n": 11,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "To reach the 125-credit requirement, at least 11-12 credits of additional environmental engineering or free electives are needed",
+        "A grade of D or higher is required; no Satisfactory/Unsatisfactory (S/U) grade will be accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Additional EHE Focus Area courses or other relevant courses are recommended but not required. 'Other Relevant Courses' listed as recommendations: AS.270.323 Ocean Biogeochemical Cycles (3), AS.270.325 Introductory Oceanography (3), AS.270.641 Present and Future Climate (3), AS.270.679 Atmospheric Science (3), AS.271.402 Water, Energy, and Food Nexus (3), EN.500.133 Bootcamp: Python (1, if EN.500.112 was taken), EN.553.413 Applied Statistics & Data Analysis I (4), EN.553.433 Monte Carlo Methods (4), EN.570.415 Current Trends in Environmental Microbiology (3), PH.140.615 Statistics for Laboratory Scientists I (4), PH.182.626 Water and Sanitation in Low-Income Communities (2), PH.182.637 Noise and Other Physical Agents in the Environment (4), PH.182.638 Environmental and Health Concerns in Water Use and Reuse (4), PH.182.640 Food- and Water- Borne Diseases (3), PH.187.610 Public Health Toxicology (4), PH.188.680 Fundamentals of Occupational Health (3), PH.317.600 Introduction to the Risk Sciences and Public Policy (4), PH.317.605 Methods in Quantitative Risk Assessment (4). Other departmental courses also recommended."
+    }
+  ],
+  "offered_terms_known": {
+    "EN.570.419": "Fall",
+    "EN.570.421": "Spring"
+  },
+  "gpa_rules": "Major requirements (Mathematics, Basic Sciences, Core/General Engineering, Environmental Engineering Requirement, Design, Focus Area electives): grades of C- or higher required, no Satisfactory/Unsatisfactory (S/U) grades accepted. Foundational Abilities (FA1-FA6): grades of C- or higher required, no S/U grades accepted except where a course is offered on an S/U basis only (e.g., Bootcamp Computing courses); ePortfolio assignments require a minimum assessment of 'Proficient'. First-Year Seminar or Design Cornerstone: grade of Satisfactory (S) required. Additional environmental engineering or free electives: grade of D or higher required, no S/U grades accepted. The EHE department does not award Departmental Honors.",
+  "double_count_policy": "Calculus I (AS.110.108), Calculus II (AS.110.109), and Intermediate Probability and Statistics (EN.553.311) apply to both the FA2 requirement and the EHE Mathematics requirement. The computing course (EN.500.113 or EN.500.112) applies to both the FA2 requirement and the EHE Core requirement. One natural science lecture and its associated laboratory apply to both the FA2 requirement and the EHE Basic Sciences requirement. EEFA Focus Area courses may not overlap with required courses. Students in a WSE combined bachelor's/master's program should refer to the academic policies on the Graduate Academic Policies and Procedures website for how courses may be double-counted towards both degrees.",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/environmental-health-engineering/environmental-engineering-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue states these are requirements for students entering JHU as degree-seeking students in Fall 2026; recorded catalog_year 2026-27 per task instruction.",
+    "FA2 natural science lecture+lab pairs are represented as combined codes joined with ' & ' (e.g., 'AS.030.101 & AS.030.105') because the catalogue lists them as paired options with a single combined credit value.",
+    "Catalogue 'or' rows do not print credits for the alternative course; those credits are recorded as null rather than guessed (AS.110.211, AS.110.302, AS.030.103, AS.171.107, EN.500.112 in the GE table).",
+    "Basic Sciences final slot is defined by subject area ('one additional science course in geology, soil science, hydrologic science, meteorology, oceanography, or limnology', 3 credits); AS.270.220 and AS.270.325 are catalogue 'course suggestions' placed as primary/alternative, not an exhaustive list, and the catalogue prints no per-course credits for them.",
+    "First-Year Seminar/Design Cornerstone slot lists 'recommended courses' only; any FYS or Design Cornerstone course qualifies (2-3 credits).",
+    "EN.570.201 Environmental Biology and Ecology may be substituted with any Biology or Ecology course on a case-by-case basis; no specific alternative codes are listed in the catalogue.",
+    "Additional electives group is '11-12 credits' to reach 125 total; n recorded as 11 (minimum), range noted in sub_constraints.",
+    "Sample program totals 125-126 credits due to the 2-3 credit FYS range; the stated degree requirement is 125 credits.",
+    "FA3, FA4, FA5 (foundational course), and FA6 requirements are defined by SIS Foundational Ability tags rather than fixed course lists; pool_tag holds the tag and slots are empty.",
+    "Students with exam credit for Chemistry I and its lab must take AS.030.103 instead of AS.030.102 + AS.030.106; AS.030.103 is recorded as the alternative on both the AS.030.102 and AS.030.106 slots (it is a single combined lecture+lab course replacing both).",
+    "In the EEFA group, 'choose 2 courses' applies within a single Focus Area; slots list the union of all five Focus Areas' courses (deduplicated), with per-Focus-Area membership captured in sub_constraints."
+  ]
+}

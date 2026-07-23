@@ -1,0 +1,200 @@
+{
+  "schema_version": 2,
+  "program": "Writing Seminars, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2025-26",
+  "total_credits_required": 54,
+  "total_credits_max": 68,
+  "requirement_groups": [
+    {
+      "name": "Introduction to Fiction & Poetry I and II",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.220.105", "title": "Introduction to Fiction & Poetry I", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.220.108", "title": "Introduction to Fiction & Nonfiction", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.220.106", "title": "Introduction to Fiction & Poetry II", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "These courses are required for all majors and serve as prerequisite courses to all other courses offered by the department"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "This sequence also fulfills the Writing and Communication in the Major foundational ability requirement (at least 6 credits): AS.220.105 and AS.220.106 are each required 3-credit courses for the major."
+    },
+    {
+      "name": "Two courses in literature",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Two classes of literature at the 100-400 level, in the Department of English (060) or cross-listed in English (with the exception of Expository Writing)",
+        "Courses in literature offered in departments other than English, whether in the original language or in translation, also fulfill this requirement when the department is numbered AS.212-216 (German and Romance Languages and Literatures) and AS.300 (Comparative Thought and Literature)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "6 credits. The current literature requirements (two literature courses outside the department and two Readings classes within the department) apply to students matriculating in 2023 and after; students who matriculated before 2023 have a requirement of four literature courses, up to two of which can be Readings classes taken within the Writing Seminars."
+    },
+    {
+      "name": "Two courses in the Department of Philosophy",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "It is recommended that one of these classes be an introductory-level class"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "6 credits."
+    },
+    {
+      "name": "Two courses in the Department of History",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "May include courses from History of Art or from History of Science and Technology"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "6 credits."
+    },
+    {
+      "name": "The Craft of Fiction and The Craft of Poetry",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.220.200", "title": "The Craft of Fiction", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.220.201", "title": "The Craft of Poetry", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Two Readings courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Readings classes are taken within the Writing Seminars department"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "6 credits. A Writing Seminars Readings class focusing exclusively on work in translation may count towards the language requirement or the readings classes requirement but may not double count."
+    },
+    {
+      "name": "One additional course of fiction at the 300-400 level",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "WRIT-FICT",
+      "sub_constraints": [
+        "Must be at the 300-400 level"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "3 credits. The sample program of study identifies this as a course with POS-Tag WRIT-FICT at the 300-400 level."
+    },
+    {
+      "name": "One additional course of poetry at the 300-400 level",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "WRIT-POET",
+      "sub_constraints": [
+        "Must be at the 300-400 level"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "3 credits. The sample program of study identifies this as a course with POS-Tag WRIT-POET at the 300-400 level."
+    },
+    {
+      "name": "Advanced Workshop",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.220.400", "title": "Advanced Poetry Workshop", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.220.401", "title": "Advanced Fiction Workshop", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists this as 'AS.220.400 Advanced Poetry Workshop or AS.220.401 Advanced Fiction Workshop' (3 credits)."
+    },
+    {
+      "name": "Three elective courses at the 200-400 level within the department (AS.220.2xx-4xx)",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Any Writing Seminars course numbered above AS.220.200 The Craft of Fiction or AS.220.201 The Craft of Poetry may be used to fulfill this requirement",
+        "Courses cross-listed with The Writing Seminars may count here with approval from the DUS; approval is given for courses with a strong creative writing component (e.g., AS.061.205 Introduction to Screenwriting)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "9 credits."
+    },
+    {
+      "name": "Foreign language requirement",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Option A: foreign language proficiency through the second semester of the intermediate level",
+        "Option B: basic knowledge of a foreign language through the second semester of the introductory level AND two courses on literature in translation",
+        "Languages automatically accepted include American Sign Language, Ancient Greek, Arabic, Chinese, Heritage Chinese, French, German, Hebrew, Hindi, Italian, Japanese, Korean, Latin, Portuguese, Russian, Spanish, and Yiddish; students with proficiency in one of these or other languages may obtain waivers (see Office of Academic Advising website or DUS)",
+        "Any course that exclusively studies literature originally written in a language other than English can count towards the literature-in-translation component",
+        "Dual-degree Peabody/KSAS students studying languages as part of their Peabody major should consult with their Writing Seminars mentor about the best way to satisfy both sets of requirements"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "0-14 credits. Catalogue wording: 'Either foreign language proficiency through the second semester of the intermediate level OR basic knowledge of a foreign language through the second semester of the introductory level AND two courses on literature in translation.'"
+    },
+    {
+      "name": "Minimum of 15 credits at the 300-level or higher",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "These fifteen credits can come from any combination of Writing Seminars courses and courses towards the outside requirements (literature, history, philosophy)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Cross-cutting constraint over the whole major, not an additional set of courses beyond the groups above."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Majors must receive a grade of C- or better in all courses required for the major and no major requirements may be taken satisfactory/unsatisfactory. Honors: a GPA of 3.5 or better in all major requirements is required to earn honors in the major.",
+  "double_count_policy": "A course on literature in translation may count towards the literature requirement or the language requirement for the Writing Seminars major but may not double count. Any Writing Seminars Readings class focusing exclusively on work in translation may count towards the language requirement or the readings classes requirement but may not double count.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/writing-seminars/writing-seminars-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The fetched page is from the 2025-2026 JHU Academic Catalogue, not 2026-27 as the requested template suggested; catalog_year set to 2025-26 to match the source actually fetched.",
+    "AS.220.108 and AS.220.401 appear only as 'or' alternative rows with no credit value printed in the requirements table; credits left null for those alternatives (each is almost certainly 3).",
+    "Total credits shown by the catalogue as a range '54-68' (the foreign language requirement contributes 0-14 credits); recorded as total_credits_required 54 and total_credits_max 68.",
+    "The requirements table has no group headings; group names were taken from the wording of each table row.",
+    "WRIT-FICT and WRIT-POET pool tags come from the Sample Program of Study section ('Course with POS-Tag WRIT-FICT/WRIT-POET at the 300-400 level'), not from the requirements table itself.",
+    "offered_terms_known left empty: the Sample Program of Study places AS.220.105 in a first semester and AS.220.106 in a second semester, but this is a sample plan, not an explicit statement of term offerings.",
+    "Pre-2023 matriculants have a different literature requirement (four literature courses, up to two of which can be Readings classes within Writing Seminars); this JSON encodes the current (2023 and after) rules."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "program": "Women, Gender, and Sexuality, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 18,
+  "requirement_groups": [
+    {
+      "name": "Core Courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [
+        {
+          "code": "AS.363.201",
+          "title": "Introduction to the Study of Women, Gender, and Sexuality",
+          "credits": 3
+        },
+        {
+          "code": "AS.363.331",
+          "title": "Gender and Sexuality beyond the Global West",
+          "credits": 3
+        }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue rule: 'Two courses numbered AS.363.XXX (such as AS.363.201)' for 6 credits. The listed courses are examples of the WGS core curriculum (363 prefix), not an exhaustive list. Additional core-curriculum examples given without course codes: 'Health, Medicine, Gender, and Sexuality' and 'Internship/Practicum (offered in collaboration with the JHU Center for Social Concern, the internship-practicum combines academic work with volunteer experience)'. Students are asked to complete at least two courses from the core WGS curriculum."
+    },
+    {
+      "name": "Additional Women, Gender, and Sexuality courses",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue rule: 'Select four additional Women, Gender, and Sexuality courses' for 12 credits. Footnote 1: 'These are either courses cross-listed with the Study of Women, Gender, and Sexuality or courses AS.363.xxx.' Students may choose among the courses cross-listed with other departments for the remaining four courses. Overall minor constraint: at least four 300- or 400-level courses are required for the minor; no more than two courses can be at the 100- or 200-level."
+    }
+  ],
+  "gpa_rules": "Students must earn a C- or better in all minor requirements and courses may not be taken satisfactory/unsatisfactory.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/study-women-gender-sexuality/women-gender-sexuality-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Per-course credit values are not printed next to individual courses; the value 3 is taken from the catalogue's own statement that the minor consists of 'six 3-credit courses' (and the table's 6 credits for two core courses / 12 credits for four electives).",
+    "Two core-curriculum examples ('Health, Medicine, Gender, and Sexuality' and 'Internship/Practicum') are listed in the catalogue prose without course codes, so they could not be transcribed as coded courses; they are recorded in the Core Courses group notes.",
+    "The catalogue does not enumerate the full list of eligible courses for either group; eligibility is defined by rule (AS.363.XXX-numbered courses for the core, and cross-listed or AS.363.xxx courses for the electives).",
+    "The task-specified output path contained the literal placeholder 'undefined' (apparent failed template substitution); the file was written to '<cwd>/undefined/minor-women-gender-and-sexuality-minor.json' as instructed. The 'retrieved' field placeholder was likewise 'undefined'; the actual fetch date 2026-07-21 was used instead."
+  ]
+}

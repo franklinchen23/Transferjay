@@ -1,0 +1,150 @@
+{
+  "schema_version": 2,
+  "program": "Psychology, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 35,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Experimental Methods, Design & Analysis",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.200.200", "title": "Research Methods in Psychology", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.200.300", "title": "Design & Statistical Analysis for Psychology", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Should be taken as a two-course sequence in Fall and Spring of Year 2"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Listed as required courses in the 'Required Courses Within the Department' table (4 credits each, 8 credits total)."
+    },
+    {
+      "name": "Intro-Level Course Requirement",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [
+        {
+          "primary": { "code": "AS.200.101", "title": "Introduction To Psychology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.200.110", "title": "Introduction to Cognitive Psychology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.200.132", "title": "Introduction to Developmental Psychology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.200.133", "title": "Introduction to Social Psychology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.200.141", "title": "Foundations of Brain, Behavior and Cognition", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Three 100-level psychology courses from an approved list",
+        "Typically taken during Year 1 and Year 2"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Requirements table wording: 'Select three of the following:' (9 credits total). Per-course credits not shown individually in the table; 3 credits each inferred from the 9-credit group total and the Sample Program of Study."
+    },
+    {
+      "name": "Small Group Experience",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "PSYC-SEM",
+      "sub_constraints": [
+        "3 credits of either research, internship, independent study, or an additional 300-400 level psychology course with an enrollment cap of 19 students or less",
+        "The 300-400 level seminar course must have a maximum enrollment of 19 students; these courses can be identified by the POS-Tag PSYC-SEM (the tag identifies only the designated-seminar option; research, internship, and independent study also qualify)",
+        "Courses used to fulfill the upper-level course requirement may not be used to satisfy this requirement",
+        "Students may take 1-3 credits of independent work (AS.200.5xx) in any given semester to fulfill this requirement",
+        "All students are required to discuss their plans with their faculty mentor before Pre-Graduation Check"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Requirements table wording: 'Research, internship, independent study, or a designated seminar course' (3 credits). Students interested in graduate work are encouraged to get involved in research/internship activity starting in Year 2 and to continue throughout their time at Hopkins."
+    },
+    {
+      "name": "Upper-Level Course Requirement",
+      "rule": "choose_n_courses",
+      "n": 5,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Two additional courses at the 200-400 level",
+        "Three additional courses at the 300-400 level",
+        "Courses must be at least 3 credits",
+        "All courses must be AS.200.xxx or cross-listed with Psychological and Brain Sciences, except for up to one upper-level course in Cognitive Science (AS.050.3xx-4xx)",
+        "Research, independent study, and internships may not be used to satisfy these course requirements"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Requirements table wording: 'Five additional (3-credit) psychology courses distributed as follows:' (15 credits total). Specific Requirements wording: 'Five upper-level psychology courses (200-400 level), three of which must be at the 300-400 level. These are typically dispersed through Years 2-4.'"
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": { "code": "AS.200.200", "title": "Research Methods in Psychology", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.200.300", "title": "Design & Statistical Analysis for Psychology", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must complete at least 6 Writing and Communication credits in one major"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "For this major, students would be able to fulfill this requirement by completing the required courses of the major AS.200.200 Research Methods in Psychology and AS.200.300 Design & Statistical Analysis for Psychology. No additional coursework beyond the major's required methods sequence is needed."
+    },
+    {
+      "name": "9 Science and Data Credits",
+      "rule": "choose_n_credits",
+      "n": 9,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Courses must not be taught within the psychology department (AS.200.xxx)",
+        "Courses must not otherwise count toward the psychology major"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete 9 additional Science and Data credits. These 9 credits are in addition to the 35-credit total of the 'Required Courses Within the Department' table."
+    }
+  ],
+  "offered_terms_known": {
+    "AS.200.200": "Fall",
+    "AS.200.300": "Spring"
+  },
+  "gpa_rules": "General Requirement: All classes taken for the major (including those for Honors) must be taken for a grade and be completed with a grade of C- or better. Courses taken at another institution that are not directly equivalent to a JHU course may not apply toward the major without permission of the Director of Undergraduate Studies. Honors Program (optional): a minimum grade point average of 3.5 or better in psychology (AS.200.xxx) courses through the semester before the student graduates.",
+  "double_count_policy": "Courses used to fulfill the upper-level course requirement may not be used to satisfy the Small Group Experience (designated seminar) requirement. The 9 Science and Data credits must use courses not taught within the psychology department (AS.200.xxx) and not otherwise counting toward the psychology major. The 6 Writing and Communication credits are fulfilled by the major's own required courses AS.200.200 and AS.200.300. For Honors: the two additional 300- or 600-level psychology courses can count toward the 120 credits required for graduation but are in addition to those required for the major.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/psychological-brain-science/psychology-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Per-course credits for the five 100-level intro options are not listed individually in the requirements table; 3 credits each was inferred from the group total of 9 credits and the Sample Program of Study.",
+    "Offered terms for AS.200.200 (Fall) and AS.200.300 (Spring) are inferred from the catalogue statement that they 'should be taken as a two-course sequence in Fall and Spring of Year 2' and from the Sample Program of Study grid; the catalogue does not publish per-course term offerings on this page.",
+    "The 'Writing and Communication in the Major' (6 credits) and '9 Science and Data Credits' groups are degree-level distribution requirements attached to the major; they are not part of the 35-credit table total (the 35 credits = 8 methods + 9 intro + 3 small group + 15 upper-level).",
+    "Program-wide restrictions not attached to a single group: no courses through the School of Education or the Carey Business School may count toward the major; most Intersession courses (graded S/U or under 3 credits) do not apply; some summer courses offered by Psychological and Brain Sciences do not count; not all AS.200.xxx courses fulfill the major/minor (e.g., AS.200.162 Childhood Disorders & Treatments is cited as not fulfilling requirements).",
+    "The optional Honors Program requires, beyond the regular B.A. requirements: a 3.5+ GPA in AS.200.xxx courses, a public presentation of the honors research at a recognized conference (research for AS.200.200/AS.200.300 does not count), a faculty sponsor with a primary or joint appointment in Psychological and Brain Sciences, two additional 300- or 600-level psychology courses (not independent study/research/internship/readings), and six credits of research (AS.200.515 Psychological Research) beyond research credits counting toward the major. These were not modeled as requirement_groups because the track is optional.",
+    "The Intro-Level bullet says 'from an approved list'; the requirements table enumerates five specific options which were transcribed as the pool."
+  ]
+}

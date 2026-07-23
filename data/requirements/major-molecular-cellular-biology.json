@@ -1,0 +1,103 @@
+{
+  "program": "Molecular and Cellular Biology, Bachelor of Science",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BS",
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "Mathematics",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+        { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "AS.110.108 Calculus I (Physical Sciences & Engineering) may be taken instead of AS.110.106. AS.110.109 Calculus II (For Physical Sciences and Engineering) may be taken instead of AS.110.107."
+    },
+    {
+      "name": "Physics",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+        { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+        { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+        { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Alternatives for AS.171.101: AS.171.103 General Physics I for Biological Science Majors, or AS.171.107 General Physics for Physical Sciences Majors (AL). Alternatives for AS.171.102: AS.171.104 General Physics/Biology Majors II, or AS.171.108 General Physics for Physical Science Majors (AL). Both semesters of the physics lab (AS.173.111 and AS.173.112) are required."
+    },
+    {
+      "name": "Chemistry",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+        { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 },
+        { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 },
+        { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": 1 },
+        { "code": "AS.030.205", "title": "Introductory Organic Chemistry I", "credits": 4 },
+        { "code": "AS.030.206", "title": "Introductory Organic Chemistry II", "credits": 4 },
+        { "code": "AS.030.225", "title": "Introductory Organic Chemistry Laboratory", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists AS.030.101 & AS.030.105 as a combined 4-credit row, and AS.030.102 & AS.030.106 as a combined 4-credit row (individual credits of 3+1 confirmed by the catalogue's Sample Program of Study). AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab may be taken instead of the AS.030.102 & AS.030.106 pair. AS.030.212 Honors Organic Chemistry II may be taken instead of AS.030.206. AS.030.227 Chemical Chirality: An Introduction in Organic Chem. Lab, Techniques may be taken instead of AS.030.225."
+    },
+    {
+      "name": "Biology",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.020.303", "title": "Genetics", "credits": 3 },
+        { "code": "AS.020.304", "title": "Molecular Biology", "credits": 3 },
+        { "code": "AS.020.306", "title": "Cell Biology", "credits": 3 },
+        { "code": "AS.020.305", "title": "Biochemistry", "credits": 3 },
+        { "code": "AS.020.315", "title": "Biochemistry Project lab", "credits": 2 },
+        { "code": "AS.020.340", "title": "Developmental Genetics Lab", "credits": 2 },
+        { "code": "AS.020.316", "title": "Cell Biology Lab", "credits": 1 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "AS.020.315 Biochemistry Project lab is listed in the catalogue course list with credits '2-3'; the writing-requirement text states Biochemistry Project Lab is 2 credits. AS.250.253 Protein Engineering and Biochemistry Lab (PEBL, 3 credits per the writing-requirement text) may be taken instead of AS.020.315."
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "At least four courses totaling at least 12 credits (see POS-Tag BIOL-UL in the Schedule of Classes) from the courses approved by the Director of Undergraduate Studies. At least one course must be taught by the Biology Department (AS.020.xxx) and be a 2 or 3 credit course."
+    },
+    {
+      "name": "Research",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Research totaling at least 6 credits. Footnote: The supervised research will include participation in group meetings and writing a summary of accomplished work at the end of the year. AS.020.325 will satisfy 3 credits of research and can also be used to satisfy a biology elective requirement."
+    },
+    {
+      "name": "Writing and Communication Requirement in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication Foundational Ability (FA1) coursework in one major. Students fulfill 4-5 credits of FA1 work in the required laboratory courses for the major, either through Biochemistry Project Lab (2 credits) and Developmental Genetics Lab (2 credits) or PEBL (3 credits) and Developmental Genetics Lab (2 credits). The additional 1-2 credits will be fulfilled through upper level electives including Biology of Disease (Fall), Microbiology (Spring), Cancer Biology (Fall and Spring), among others."
+    }
+  ],
+  "gpa_rules": "All courses required for the molecular and cellular biology major must be taken for a letter grade (not S/U) and be passed with a grade of C- or better with one exception: the department will accept one passing grade below C- in senior year provided that the average for all formal lecture and laboratory courses is at least 2.0. Honors in Molecular and Cellular Biology requires, in addition to the regular requirements for the major, a 3.8 GPA for natural sciences and quantitative studies courses, a physical presentation of independent research as a seminar or poster presentation, and a recommendation from the research sponsor; the honors research requirement must be completed under the direction of a faculty member in a department associated with the Johns Hopkins University or the Johns Hopkins Medical Institutions (if the research director is not a member of the Department of Biology, a Biology faculty member must serve as a sponsor and approve the recommendation).",
+  "double_count_policy": "Within the major: AS.020.325 will satisfy 3 credits of research and can also be used to satisfy a biology elective requirement. The writing (FA1) credits are fulfilled by courses that already count toward the major (required labs plus upper-level electives). The catalogue page states no policy about double-counting courses with other majors/minors.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/biology/molecular-cellular-biology-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Total Credits is listed in the catalogue as a range, '72-73', which cannot be represented as a single number; total_credits_required set to null. The range arises because AS.020.315 Biochemistry Project lab is listed as 2-3 credits (its alternative AS.250.253/PEBL is 3 credits).",
+    "The catalogue page contains NO explicit rule about which courses must be taken at JHU versus which may be satisfied by transfer or AP credit; allows_transfer_credit set to null for every group. The only residency-like statement is for Honors: the research must be completed under the direction of a faculty member associated with Johns Hopkins University or the Johns Hopkins Medical Institutions. Department- or school-level transfer policies (KSAS academic policies, Biology department advising site) are not stated on this program page and were not invented.",
+    "The catalogue does not print credit values on the 'or' alternative rows (e.g., AS.110.108, AS.171.103, AS.030.103, AS.030.212, AS.030.227, AS.250.253); alternatives are recorded in group notes without credit values rather than guessed, except PEBL (3 credits) which is stated in the writing-requirement paragraph.",
+    "Elective and Research groups have no fixed course list in the catalogue (electives are identified by POS-Tag BIOL-UL in the Schedule of Classes and approved by the Director of Undergraduate Studies), so their courses arrays are empty.",
+    "The task template specified retrieved: 'undefined'; the actual retrieval date 2026-07-21 was recorded instead.",
+    "The Writing and Communication requirement was modeled as its own requirement group for completeness even though its credits overlap with (double-count against) the Biology labs and Electives groups.",
+    "Course titles transcribed exactly as printed, including the catalogue's lowercase 'lab' in 'Biochemistry Project lab' and the ampersand spacing quirks in combined rows."
+  ]
+}

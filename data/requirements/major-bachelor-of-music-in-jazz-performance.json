@@ -1,0 +1,174 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Music in Jazz Performance",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2025-26",
+  "total_credits_required": 141,
+  "total_credits_max": 143,
+  "requirement_groups": [
+    {
+      "name": "Major Area",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.100.100", "title": "Major Lesson 1 HR", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.101", "title": "Jazz Seminar", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.102", "title": "Jazz Seminar", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.109", "title": "Jazz 109 Jury", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.209", "title": "Jazz 209 Jury", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.309", "title": "Jazz Junior Recital", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.711", "title": "Recording Project", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.910.537", "title": "Peabody Jazz Ensemble", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.910.538", "title": "Peabody Jazz Ensemble", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.950.525", "title": "Jazz Combo", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.950.526", "title": "Jazz Combo", "credits": 1 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.100.100 Major Lesson 1 HR: eight (8) semesters required, 32 credits total (4 credits per semester)",
+        "PY.570.101 & PY.570.102 Jazz Seminar: four (4) semesters required, 4 credits total (1 credit per semester)",
+        "PY.570.109 & PY.570.209 (Jazz 109 Jury and Jazz 209 Jury): 2 credits total (1 credit each)",
+        "PY.910.537 & PY.910.538 Peabody Jazz Ensemble: six (6) semesters required, 12 credits total (2 credits per semester)",
+        "PY.950.525 & PY.950.526 Jazz Combo: six (6) semesters required, 6 credits total (1 credit per semester)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists multi-semester sequences as combined rows (e.g. 'PY.570.101 & PY.570.102'); each course code is given its own slot here with per-semester credits taken from the Sample Program of Study on the same page. Group subtotal: 59 credits."
+    },
+    {
+      "name": "The Breakthrough Curriculum",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.123.111", "title": "Exploring Arts Careers", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.311", "title": "Building a Brand and Portfolio", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.312", "title": "Pitching Your Creative Idea (UG)", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Group subtotal: 5 credits."
+    },
+    {
+      "name": "Supportive Courses in Music",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.715.123", "title": "Ear Training 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.124", "title": "Ear Training 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.223", "title": "Ear Training 3", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.155", "title": "Keyboard Studies 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.156", "title": "Keyboard Studies 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.111", "title": "Theory 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.112", "title": "Theory 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.211", "title": "Theory 3", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.127", "title": "Jazz Theory Fundamentals 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.128", "title": "Jazz Theory Fundamentals 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.259", "title": "Jazz Keyboard Studies 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.260", "title": "Jazz Keyboard Studies 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.459", "title": "Jazz Composition 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.460", "title": "Jazz Composition 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.561", "title": "Jazz Improvisation 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.562", "title": "Jazz Improvisation 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.569", "title": "Jazz Analysis/History 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.570.570", "title": "Jazz Analysis/History 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.210", "title": "Introduction to Musicology", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Catalogue combined-row credit totals: Ear Training 1-3 = 6; Keyboard Studies 1-2 = 4; Theory 1-3 = 9; Jazz Theory Fundamentals 1-2 = 4; Jazz Keyboard Studies 1-2 = 4; Jazz Composition 1-2 = 4; Jazz Improvisation 1-2 = 4; Jazz Analysis/History 1-2 = 4"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Group subtotal: 42 credits. Per-course credits taken from the Sample Program of Study on the same page."
+    },
+    {
+      "name": "General Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.260.115", "title": "Core 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.216", "title": "Core 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.xxx", "title": "Liberal Arts Elective Courses", "credits": 18 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "18 credits of Liberal Arts Elective Courses chosen from PY.260.xxx offerings"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Group subtotal: 24 credits. 'PY.260.xxx' is the catalogue's own placeholder for any Liberal Arts elective course."
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 11,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "8 credits must be Jazz Electives",
+        "3 credits are free Electives"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists two rows under the 'Electives' heading: 'Jazz Electives | 8' and 'Electives | 3'. No course codes are specified."
+    },
+    {
+      "name": "Variation: Jazz Voice (129 Credits)",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Remove: PY.910.537 & PY.910.538 Peabody Jazz Ensemble (-12 credits)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Instrument-specific variation of the base curriculum for Jazz Voice majors. Total for this variation: 129 credits."
+    },
+    {
+      "name": "Variation: Jazz Bass, Jazz Guitar, Jazz Percussion (143 Credits)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.570.615", "title": "Jazz Rhythm Section Topics 1", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.570.616", "title": "Jazz Rhythm Section Topics 2", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Add: PY.570.615 & PY.570.616 Jazz Rhythm Section Topics 1 and 2 (+2 credits total)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Instrument-specific variation of the base curriculum for Jazz Bass, Jazz Guitar, and Jazz Percussion majors. Total for this variation: 143 credits. Per-course credit split of the +2 credits is not stated."
+    },
+    {
+      "name": "Variation: Jazz Piano (139 Credits)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.570.615", "title": "Jazz Rhythm Section Topics 1", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.570.616", "title": "Jazz Rhythm Section Topics 2", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Remove: PY.570.259 & PY.570.260 Jazz Keyboard Studies 1 and 2 (-4 credits)",
+        "Add: PY.570.615 & PY.570.616 Jazz Rhythm Section Topics 1 and 2 (+2 credits total)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Instrument-specific variation of the base curriculum for Jazz Piano majors. Total for this variation: 139 credits."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/jazz-performance-bachelor-music/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The live e-catalogue page is labeled '2025-2026 JHU Academic Catalogue'; catalog_year is recorded as 2025-26 rather than the requested 2026-27 because a 2026-27 edition was not published at the fetched URL.",
+    "The catalogue lists multi-semester sequences as single combined rows (e.g. 'PY.570.101 & PY.570.102 ... 4 credits'). These were split into one slot per course code; per-course credits were taken from the Sample Program of Study table on the same catalogue page, and the combined totals plus semester-count requirements are preserved in sub_constraints.",
+    "The page contains no 'or'-alternatives for any course; all alternatives arrays are legitimately empty.",
+    "The requirements section states 'For common requirements, please see the Bachelor of Music Degree page' (e-catalogue.jhu.edu/peabody/bachelor-music-degree/); that page's common requirements (GPA, residency, transfer/double-count policies) could not be extracted, so gpa_rules and double_count_policy are null.",
+    "'Jazz Electives' (8 credits) and 'Electives' (3 credits) have no course codes specified in the catalogue.",
+    "Total credits vary by instrument: base curriculum 141; Jazz Voice 129; Jazz Piano 139; Jazz Bass/Guitar/Percussion 143. total_credits_required = 141 (base), total_credits_max = 143 (highest variation).",
+    "The Sample Program of Study implies fall/spring placement of courses but the catalogue does not explicitly state offered terms, so offered_terms_known is left empty.",
+    "'PY.260.xxx' is transcribed exactly as printed in the catalogue as a placeholder for Liberal Arts elective courses."
+  ]
+}

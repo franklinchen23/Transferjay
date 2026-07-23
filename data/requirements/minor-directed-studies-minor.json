@@ -1,0 +1,28 @@
+{
+  "program": "Directed Studies, Minor",
+  "type": "minor",
+  "school": "Peabody",
+  "degree": null,
+  "total_credits_required": 21,
+  "requirement_groups": [
+    {
+      "name": "Customized Minor Plan (21 credits of coursework, approximately 7 classes)",
+      "rule": "choose_n_credits",
+      "n": 21,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "The Directed Studies minor allows students to pursue a structured academic focus in a specific field outside of music (e.g., mathematics, political science, or another non-music discipline). The minor plan is flexible and does not need to match a degree plan exactly, but all courses should be cohesive and centered around a single field of study. At least 15 credits must be taken from a Homewood school. Up to 6 credits may be taken at Peabody, an accredited external institution, or Homewood. AP, IB, or dual enrollment credits cannot be used to fulfill minor requirements. Students select courses using JHU's Programs page as a reference and record them on the Directed Studies Minor Plan PDF."
+    }
+  ],
+  "gpa_rules": "Students must have a minimum cumulative GPA of 3.5 to be accepted into the minor. Students may apply anytime between the end of freshman year (once grades are posted and GPA can be verified) and the spring semester of sophomore year; the Office of Academic Affairs verifies GPA and reviews the plan.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/directed-studies-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue lists no specific courses for this minor: it is a student-designed plan, so the courses array is intentionally empty (0 courses).",
+    "The page has no separate Requirements tab or #requirementstext section; all requirements come from the single 'Directed Studies Minor - Application Process' page content (2026-27 catalogue edition).",
+    "Transfer credit: up to 6 of the 21 credits may come from an accredited external institution (or Peabody/Homewood), but AP, IB, and dual enrollment credits are explicitly excluded; allows_transfer_credit is set true on that basis.",
+    "No double-counting policy, degree designation, or per-course level requirements are stated on the page."
+  ]
+}

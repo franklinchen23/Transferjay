@@ -1,0 +1,131 @@
+{
+  "schema_version": 2,
+  "program": "Physics, Bachelor of Science/Master of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Requirements for acceptance into the four-year Bachelor/Master's in Physics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.171.105", "title": "Classical Mechanics I", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.171.106", "title": "Electricity and Magnetism I", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.173.115", "title": "Classical Mechanics Laboratory", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.173.116", "title": "Electricity and Magnetism Laboratory", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.171.201", "title": "Special Relativity/Waves", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.171.204", "title": "Classical Mechanics II", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.171.301", "title": "Electromagnetic Theory II", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.171.303", "title": "Quantum Mechanics I", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.171.312", "title": "Statistical Physics/Thermodynamics", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Program is open only to current JHU undergraduates.",
+        "Interested students should apply no later than the end of the fall semester of their junior year.",
+        "A minimum GPA of 3.6 in courses taken in the Department of Physics & Astronomy (PHA) at the time of application is required.",
+        "The listed courses, or their analogs, must be completed or in progress by the time of the application."
+      ],
+      "allows_transfer_credit": true,
+      "notes": "The 'or their analogs' language permits equivalent/transfer courses. In the source, slashes pack paired courses into a compact list: AS.171.105/AS.171.106 and AS.173.115/AS.173.116 are each two distinct required courses (not 'or' alternatives), while 'Special Relativity/Waves' (AS.171.201) and 'Statistical Physics/Thermodynamics' (AS.171.312) are single course titles that contain a slash."
+    },
+    {
+      "name": "Application Process",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Contact the Director of Undergraduate Studies.",
+        "Submit an online application via the Krieger Graduate Admissions website (https://krieger.jhu.edu/graduate-admissions/) by selecting 'Apply Now'.",
+        "Submit a research advisor form signed by a Department of Physics & Astronomy faculty member who has agreed to supervise a minimum of two semesters of graduate-level research of a scope appropriate for the M.A. degree and on a subject appropriate for the department.",
+        "Submit a research plan approved by the research advisor.",
+        "Submit a plan to satisfy the course requirements for both the B.A. or B.S. degree in Physics and the M.A. degree in Physics by the end of the fourth year at JHU."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Administrative application steps; no course credit attached."
+    },
+    {
+      "name": "Undergraduate degree (B.A. or B.S. in Physics)",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "The student must satisfy all JHU requirements for a B.A. in Physics OR a B.S. in Physics to be eligible for the M.A. degree."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The specific undergraduate B.A./B.S. in Physics course requirements are defined on the separate B.A. and B.S. in Physics catalogue pages and are not enumerated on this combined-degree page."
+    },
+    {
+      "name": "M.A. in Physics graduate courses",
+      "rule": "choose_n_courses",
+      "n": 8,
+      "slots": [
+        {
+          "primary": { "code": "AS.171.501", "title": "Independent Research-Undergraduate", "credits": 3 },
+          "alternatives": [ { "code": "AS.171.502", "title": "Undergraduate Independent Research", "credits": 3 } ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "For the M.A. in Physics, the student must complete eight graduate courses.",
+        "The M.A. course requirements must be completed using courses outside of those used for the B.A. or B.S. degree.",
+        "Between two and four of the eight graduate courses must be research semester courses (AS.171.501 / AS.171.502) at 3 credits per semester."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Eight graduate courses total. The eight are not fully enumerated beyond the four core courses and the 2-4 research semesters; the balance are unspecified graduate courses."
+    },
+    {
+      "name": "M.A. core graduate courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.171.605", "title": "Quantum Mechanics I", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.171.606", "title": "Quantum Mechanics", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.171.703", "title": "Advanced Statistical Mechanics", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.171.603", "title": "Electromagnetic Theory", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "The core graduate courses must be passed with a grade of B- or better.",
+        "At most one of the core graduate courses may be replaced with another graduate course with a comparable workload and level, with prior approval of the graduate program committee."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "These four core courses are counted among the eight graduate courses required for the M.A."
+    },
+    {
+      "name": "M.A. research and completion requirements",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "For every semester of research, the student must submit written research reports to the graduate program committee in the same format required for first- and second-year students in the Ph.D. program.",
+        "The student must pass a research examination of the same format required for second-year students in the Ph.D. program.",
+        "The student must maintain status as a full-time undergraduate while completing the M.A. requirements.",
+        "The full program (B.A. or B.S. plus the M.A. degree) should be completed in four years or less."
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Acceptance: a minimum GPA of 3.6 in courses taken in the Department of Physics & Astronomy (PHA) at the time of application is required. Completion: the core graduate courses (AS.171.605, AS.171.606, AS.171.703, AS.171.603) must be passed with a grade of B- or better.",
+  "double_count_policy": "The student must complete the course requirements for the M.A. degree using courses outside of those used for the B.A. or B.S. degree; courses may not be double-counted between the bachelor's and master's degrees.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/physics-astronomy/physics-bachelor-science-master-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "This is a combined Bachelor of Science/Master of Arts (B.S./M.A.) program. The 'degree' enum (BA/BS/BM/BFA/null) cannot express the combined B.S.+M.A. award; 'BS' is recorded for the undergraduate track, but the undergraduate portion may instead be a B.A. in Physics per the completion rules.",
+    "No total credit count is stated for the combined program. The M.A. requires eight graduate courses (with 2-4 of them being 3-credit research semesters). Per-course credits for the acceptance prerequisites and the core graduate courses are not published on this page, so those credit fields are null.",
+    "The undergraduate B.A./B.S. in Physics course requirements are not enumerated on this combined-degree page; they are defined on the separate B.A. and B.S. in Physics catalogue pages.",
+    "Requirements content was extracted from the catalogue's printable PDF (physics-bachelor-science-master-science.pdf); the interactive HTML page and #requirementstext anchor returned only site navigation to the fetch tool.",
+    "Note a naming inconsistency in the source URL slug ('physics-bachelor-science-master-science'), whereas the page title and content read 'Bachelor of Science/Master of Arts'.",
+    "AS.171.501 and AS.171.502 are the two undergraduate independent-research course numbers used across the required research semesters; they are recorded as primary/alternative within a single research slot."
+  ]
+}

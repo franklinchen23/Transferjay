@@ -1,0 +1,160 @@
+{
+  "schema_version": 2,
+  "program": "International Studies, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 63,
+  "total_credits_max": 65,
+  "requirement_groups": [
+    {
+      "name": "Foreign Language Study",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Demonstrate proficiency in at least one modern foreign language other than English; American Sign Language is not accepted for the major",
+        "For Arabic, Chinese (not including Heritage Chinese), Japanese, and Korean: complete coursework through the second semester of the intermediate/second-year (200-level)",
+        "For all other languages (including Heritage Chinese): complete coursework through the second semester of the advanced/third-year (300-level)",
+        "All students must complete at least two modern foreign language courses for JHU credit, regardless of proficiency or placement level",
+        "Students who place above the required level must complete two additional modern foreign language courses (in the same language) for JHU credit at any level of instruction; these may include literature courses taught in a foreign language",
+        "Languages that currently apply automatically: Arabic, Chinese, Heritage Chinese, French, German, Hebrew, Hindi, Italian, Japanese, Korean, Portuguese, Russian, and Spanish; students proficient in another language should consult the program"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue course-list table shows 6-8 credits for this component; actual credit count varies with placement level and language."
+    },
+    {
+      "name": "Gateway Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.190.108", "title": "Contemporary International Politics", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.190.111", "title": "Introduction to Global Studies", "credits": null },
+            { "code": "AS.192.150", "title": "States, Regimes & Contentious Politics", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": "INST-GATEWAY",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "One of the designated Gateway courses; identified by POS-Tag INST-GATEWAY in the Schedule of Classes."
+    },
+    {
+      "name": "Political Science Courses: One international relations course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "INST-IR",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "3 credits. Qualifying courses listed each semester on the International Studies website; identified by POS-Tag INST-IR."
+    },
+    {
+      "name": "Political Science Courses: One American politics course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "INST-AP",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "3 credits. Qualifying courses listed each semester on the International Studies website; identified by POS-Tag INST-AP."
+    },
+    {
+      "name": "Political Science Courses: Two comparative politics courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": "INST-CP",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "6 credits. Qualifying courses listed each semester on the International Studies website; identified by POS-Tag INST-CP."
+    },
+    {
+      "name": "Political Science Courses: One political theory course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "INST-PT",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "3 credits. Qualifying courses listed each semester on the International Studies website; identified by POS-Tag INST-PT."
+    },
+    {
+      "name": "Economics Courses",
+      "rule": "all",
+      "n": 4,
+      "slots": [
+        {
+          "primary": { "code": "AS.180.101", "title": "Elements of Macroeconomics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.180.102", "title": "Elements of Microeconomics", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": "INST-ECON",
+      "sub_constraints": [
+        "One additional course must be identified by the POS-Tag INST-ECON in the Schedule of Classes (3 credits)",
+        "The final course may be of the student's choosing from courses offered in the Economics Department at Johns Hopkins University (one AS.180.xxx course, 3 credits)",
+        "Both Elements courses (AS.180.101 and AS.180.102) should be completed by the end of the sophomore year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Four courses in economics total (12 credits): the two required Elements courses in slots, plus one INST-ECON tagged course and one free-choice AS.180.xxx Economics Department course described in sub_constraints. pool_tag applies only to the third (approved economics) course."
+    },
+    {
+      "name": "History Courses: Five global history courses",
+      "rule": "choose_n_courses",
+      "n": 5,
+      "slots": [],
+      "pool_tag": "INST-GLOBAL",
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "15 credits. Approved global history courses are listed each semester on the International Studies website; identified by POS-Tag INST-GLOBAL."
+    },
+    {
+      "name": "Focus Area",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Four courses within a coherent field of interest; specialization fields may be organized by area (e.g., Latin America, East Asia), theme (e.g., security studies, international economics), or language (e.g., Chinese, Spanish)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "12 credits. Focus area courses may also be used to satisfy other requirements of the major. Successful completion of an approved double-major or major-minor program satisfies the focus area requirement."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 6 credits of Writing and Communication foundational ability coursework in one major; for International Studies, fulfilled by selecting 6 credits of elective courses in the major designated as Writing and Communications courses"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "These credits are fulfilled by courses that simultaneously satisfy other major requirements, not additional courses."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Students must earn a grade of C- or better in all courses applied towards major requirements; courses may not be taken satisfactory/unsatisfactory. Honors in the major: awarded to students with a major GPA in the top 20% of the International Studies graduating class OR a major GPA above 3.7 who have written a senior thesis.",
+  "double_count_policy": "Focus area courses may also be used to satisfy other requirements of the major. Successful completion of an approved double-major or major-minor program (offered with affiliated departments) satisfies the focus area requirement. The program offers double-major tracks (e.g., Global Social Change and Development with Sociology) and major-minor tracks (e.g., Global Italy with Italian Studies).",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/international-studies/international-studies-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Program-wide constraint not attachable to a single group: at least 5 courses at the 300-level or higher are required within the history, political science, and/or economics components combined (excludes courses used for the language requirement and focus area).",
+    "The catalogue's 'Political Science Courses' table section was split into four requirement groups (IR, American politics, comparative politics, political theory) so each carries its correct POS-Tag pool.",
+    "Foreign Language Study is shown as 6-8 credits in the catalogue course-list table; represented as choose_n_credits n=6 with the range noted; actual course count depends on placement (minimum two JHU-credit language courses regardless of placement).",
+    "Total credits listed as 63-65 in the requirements table; the Sample Plan of Study totals 77 credits because it assumes language study starting at the first-year level.",
+    "Credits for Gateway alternatives AS.190.111 and AS.192.150 are not stated in the catalogue table (only AS.190.108 shows 3 credits), so they are null.",
+    "Courses satisfying the POS-Tag pools (INST-IR, INST-AP, INST-CP, INST-PT, INST-ECON, INST-GLOBAL) are listed each semester on the International Studies website and are not enumerated in the catalogue.",
+    "The catalogue does not state which terms specific courses are offered, so offered_terms_known is empty (the sample plan's placement of AS.180.101 in fall and AS.180.102 in spring is illustrative, not an offering statement).",
+    "Transfer credit policy for individual groups is not stated in the catalogue (null), except the language rule that at least two modern foreign language courses must be taken for JHU credit."
+  ]
+}

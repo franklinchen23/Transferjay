@@ -1,0 +1,52 @@
+{
+  "program": "Writing Seminars, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 21,
+  "requirement_groups": [
+    {
+      "name": "AS.220.105 Introduction to Fiction & Poetry I or AS.220.108 Introduction to Fiction & Nonfiction",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.220.105", "title": "Introduction to Fiction & Poetry I", "credits": 3 },
+        { "code": "AS.220.108", "title": "Introduction to Fiction & Nonfiction", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue table lists AS.220.105 (3 credits) with 'or AS.220.108 Introduction to Fiction & Nonfiction' as an alternative on the same 3-credit line."
+    },
+    {
+      "name": "Required courses (AS.220.106, AS.220.200, AS.220.201)",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.220.106", "title": "Introduction to Fiction & Poetry II", "credits": 3 },
+        { "code": "AS.220.200", "title": "The Craft of Fiction", "credits": 3 },
+        { "code": "AS.220.201", "title": "The Craft of Poetry", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "All three courses are individually required per the catalogue text and requirements table."
+    },
+    {
+      "name": "Three additional 200-400 level Writing Seminars courses (AS.200.2xx-4xx)",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "9 credits total. Footnote 1: 'A maximum of one course outside the Writing Seminars may count here with approval from the DUS; approval is given for courses with a strong creative writing component (e.g., 061.205, Introduction to Screenwriting).' The catalogue prints the code range as '(AS.200.2xx-4xx)' although the prose says 'Writing Seminars courses at the 200-400 level' (Writing Seminars department courses are AS.220.xxx), so the printed range appears to be a catalogue typo for AS.220.2xx-4xx; transcribed exactly as printed."
+    }
+  ],
+  "gpa_rules": "Students must earn a grade of C- or better in all courses required for the minor and no minor requirements may be taken satisfactory/unsatisfactory.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/writing-seminars/writing-seminars-minor/writing-seminars-minor.pdf",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The HTML page returned only navigation/header content to the fetcher; requirements were extracted from the catalogue's official print-view PDF of the same page (2026-27 edition), which contains the full requirements table.",
+    "The elective group's code range is printed as '(AS.200.2xx-4xx)' in the catalogue, which appears to be a typo for AS.220.2xx-4xx since the prose specifies 'three additional Writing Seminars courses at the 200-400 level'; transcribed as printed.",
+    "AS.220.108 has no separate credit value in the table; it appears as an 'or' alternative on the 3-credit AS.220.105 line, so 3 credits is inferred from that shared line.",
+    "Transfer credit and double-counting policies are not stated on this page; set to null rather than invented.",
+    "Output path 'undefined/minor-writing-seminars-minor.json' was specified by the caller with a literal 'undefined' directory; written as given relative to the working directory."
+  ]
+}

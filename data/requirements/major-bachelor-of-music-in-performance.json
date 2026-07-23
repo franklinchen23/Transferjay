@@ -1,0 +1,118 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Music in Performance",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2026-27",
+  "total_credits_required": 122,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "The Breakthrough Curriculum",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.123.111", "title": "Exploring Arts Careers", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.311", "title": "Building a Brand and Portfolio", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.312", "title": "Pitching Your Creative Idea (UG)", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Group totals 5 credits."
+    },
+    {
+      "name": "General Studies",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.260.115", "title": "Core 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.216", "title": "Core 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.xxx", "title": "Liberal Arts Elective Courses", "credits": 18 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.260.xxx is a pool placeholder: 18 credits of Liberal Arts Elective courses from the PY.260 subject area are required, not a single course."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Group totals 24 credits."
+    },
+    {
+      "name": "Major Area",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.100.100", "title": "Major Lesson 1 HR", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": "PY.020.100", "title": "Minor Lesson 1 Hour", "credits": 12 }, "alternatives": [] },
+        { "primary": { "code": "PY.360.450", "title": "Performance Bachelor Capstone", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.910.xxx", "title": "Large Ensemble", "credits": 4 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.100.100 Major Lesson 1 HR: catalogue comment 'Two (2) Semesters Required'; the line carries 8 credits total.",
+        "PY.020.100 Minor Lesson 1 Hour: catalogue comment 'Required each semester in which Major Lessons are not taken.'; the line carries 12 credits total.",
+        "PY.910.xxx is a pool placeholder: 4 credits of Large Ensemble (PY.910 subject area), not a single course."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Group totals 26 credits."
+    },
+    {
+      "name": "Supportive Courses in Music",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.715.123", "title": "Ear Training 1", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.124", "title": "Ear Training 2", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.223", "title": "Ear Training 3", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.224", "title": "Ear Training 4", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.155", "title": "Keyboard Studies 1", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.156", "title": "Keyboard Studies 2", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.255", "title": "Keyboard Studies 3", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.715.256", "title": "Keyboard Studies 4", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.710.111", "title": "Theory 1", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.710.112", "title": "Theory 2", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.710.211", "title": "Theory 3", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "PY.710.3xx", "title": "Topics in Music Theory", "credits": 6 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.450", "title": "Music Theory Capstone", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.210", "title": "Introduction to Musicology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.215", "title": "Western Art Music, 1600-1950", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.3xx", "title": "Topics in Musicology", "credits": 6 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Ear Training 1-4 (PY.715.123 & PY.715.124 & PY.715.223 & PY.715.224) is an 'and' sequence carrying 8 credits total in the catalogue; per-course credits are not stated on this page.",
+        "Keyboard Studies 1-4 (PY.715.155 & PY.715.156 & PY.715.255 & PY.715.256) is an 'and' sequence carrying 8 credits total; per-course credits are not stated on this page.",
+        "Theory 1-3 (PY.710.111 & PY.710.112 & PY.710.211) is an 'and' sequence carrying 9 credits total; per-course credits are not stated on this page.",
+        "PY.710.3xx is a pool placeholder: 6 credits of Topics in Music Theory courses.",
+        "PY.610.3xx is a pool placeholder: 6 credits of Topics in Musicology courses."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Group totals 46 credits."
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 21,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "21 credits of free electives; the catalogue lists no restrictions on this page."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/performance-general-bachelor-music/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The page's Overview tab is empty; the only content is the Program Requirements course list, which was extracted in full from the page HTML.",
+    "No 'or' alternatives, footnotes, GPA rules, or double-count policy appear anywhere on this page.",
+    "Placeholder codes PY.260.xxx, PY.910.xxx, PY.710.3xx, and PY.610.3xx are pool lines as printed in the catalogue; their credit values are aggregate credit requirements for the pool, not single-course credits.",
+    "The Ear Training, Keyboard Studies, and Theory sequences are listed as combined '&' rows with aggregate credits (8, 8, 9); individual course credits are not given on the page, so slot-level credits are null with totals recorded in sub_constraints.",
+    "Catalogue comments on lesson lines ('Two (2) Semesters Required' for PY.100.100; 'Required each semester in which Major Lessons are not taken.' for PY.020.100) are preserved in sub_constraints; the exact semester-by-semester distribution is not otherwise specified on this page.",
+    "This is the general BM in Performance page; instrument-specific variants (Voice, Piano, Guitar, Orchestral Instruments, Organ, Harpsichord, Historical Performance, Computer Music) have separate catalogue pages with their own requirements."
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "schema_version": 2,
+  "program": "Environmental Studies, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 58,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Common ENVS Core",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.270.103", "title": "Introduction to Global Environmental Change", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.107", "title": "Introduction to Sustainability", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.202", "title": "Introduction to Ecology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.205", "title": "Introduction to Geographic Information Systems and Geospatial Analysis", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.360", "title": "Climate Change: Science & Policy", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.570.367", "title": "Sustainability Science and Policy: The Threat of Climate Change", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.271.402", "title": "Water, Energy, and Food Nexus", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.496", "title": "Senior Capstone", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.497", "title": "Senior Capstone Project", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.499", "title": "Senior Seminar", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.271.509", "title": "Applied Experience", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.020.151", "title": "General Biology I", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.180.102", "title": "Elements of Microeconomics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.190.101", "title": "Introduction to American Politics", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.190.102", "title": "Introduction To Comparative Politics", "credits": null },
+            { "code": "AS.190.111", "title": "Introduction to Global Studies", "credits": null },
+            { "code": "AS.190.108", "title": "Contemporary International Politics", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.230.205", "title": "Introduction to Social Statistics", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.280.345", "title": "Public Health Biostatistics", "credits": null },
+            { "code": "EN.553.111", "title": "Statistical Analysis I", "credits": null },
+            { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": null },
+            { "code": "EN.553.310", "title": "Probability & Statistics for the Physical Sciences & Engineering", "credits": null },
+            { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "AS.271.497 Senior Capstone Project must be taken concurrently with AS.271.496 Senior Capstone",
+        "All ENVS majors must enroll in the capstone (AS.271.496/AS.271.497) and senior seminar (AS.271.499) courses in the fall semester of their senior year",
+        "AS.271.509 Applied Experience requires at least 80 hours of supervised, hands-on work (research, internship, or similar work/volunteer experience on environmental or sustainability issues); can be completed during any semester, including summers; journal entries and synthesizing assignments are required"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Core courses common to both ENVS majors, including the senior capstone and applied experience, plus introductory science, calculus, economics, politics, and statistics coursework."
+    },
+    {
+      "name": "Social Sciences Core",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.180.101", "title": "Elements of Macroeconomics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.230.202", "title": "Research Methods for the Social Sciences", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.070.317", "title": "Methods", "credits": null },
+            { "code": "AS.190.365", "title": "Research and Inquiry in the Social Sciences", "credits": null },
+            { "code": "AS.200.200", "title": "Research Methods in Psychology", "credits": null },
+            { "code": "AS.230.323", "title": "Qualitative Research Practicum", "credits": null },
+            { "code": "AS.280.240", "title": "Research Methods in Public Health", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Electives",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "slots": [],
+      "pool_tag": "ENVS-MAJOR",
+      "sub_constraints": [
+        "At least 9 of the 12 elective credits must be at the 300-level or above",
+        "Approved elective courses are those that concentrate directly on environmental or sustainability issues",
+        "ENVS independent study, independent research, and senior thesis courses can count as electives",
+        "Courses with the POS-Tag ENVS-MAJOR in the Schedule of Classes automatically apply toward this requirement; approval for other courses can be sought by emailing the Director of Undergraduate Studies"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Each student should work with their advisor to choose a coherent and meaningful suite of elective courses relevant to the student's individual interests and career plans. The ENVS DUS distributes a list of approved elective courses each semester."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": { "code": "AS.271.107", "title": "Introduction to Sustainability", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major",
+        "For this major, fulfilled by AS.271.107 Introduction to Sustainability (a required 3-credit core course) plus one major elective (at least 3 credits) designated as a Writing and Communications course"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "This is a foundational-abilities overlay requirement satisfied by courses already counted in the core and electives, not additional credits beyond the 58."
+    }
+  ],
+  "offered_terms_known": {
+    "AS.271.496": "Fall",
+    "AS.271.497": "Fall",
+    "AS.271.499": "Fall"
+  },
+  "gpa_rules": "With the exception of the Applied Experience, all courses must be taken for a letter grade, and students must earn a grade of C- or better to apply the course to the major. Honors in the major requires a cumulative GPA of 3.50 in the courses taken to fulfill the major requirements, plus AS.271.399 Research Design in the junior year, an approved senior thesis proposal, 6 credits of AS.271.511 Senior Honors Thesis, a rating of good or excellent on the thesis, and an oral presentation of the results.",
+  "double_count_policy": "Students are not permitted to double-major in both Environmental Studies and Environmental Science. A thesis project completed to earn honors in an ENVS major cannot be double-counted with an honors thesis done in another department or program for a second major.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/earth-planetary-science/environmental-studies-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Alternative ('or') courses in the catalogue course list table do not display their own credit values; credits set to null for alternatives rather than assumed equal to the primary.",
+    "Offered terms are only explicitly stated for the capstone/seminar courses (fall of senior year); the sample program of study places other courses in specific semesters (e.g., AS.270.205 fall, AS.270.202 spring) but this is a sample plan, not a statement of when courses are offered, so those were not recorded in offered_terms_known.",
+    "The 'Writing and Communication in the Major' requirement is an overlay (6 credits satisfied by AS.271.107 plus one W&C-designated elective already counting toward the major); modeled as a separate requirement group with choose_n_credits n=6 even though it adds no credits to the 58 total.",
+    "Optional B.A./M.S. accelerated option (up to 3 courses toward M.S. Environmental Science and Policy, up to 2 toward M.S. GIS) and Honors-in-the-Major track (AS.271.399 Research Design, AS.271.511 Senior Honors Thesis 6 credits) are described on the page but are not degree requirements, so they were captured in gpa_rules/double_count_policy text rather than requirement_groups.",
+    "The page does not state a transfer-credit policy specific to this major; allows_transfer_credit left null."
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Music in Hip Hop",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2026-27",
+  "total_credits_required": 143,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "The Breakthrough Curriculum",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.123.111", "title": "Exploring Arts Careers", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.311", "title": "Building a Brand and Portfolio", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.312", "title": "Pitching Your Creative Idea (UG)", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "MAJOR",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.100.100", "title": "Major Lesson 1 HR", "credits": 32 }, "alternatives": [] },
+        { "primary": { "code": "PY.950.512", "title": "Hip Hop Ensemble", "credits": 16 }, "alternatives": [] },
+        { "primary": { "code": "PY.340.701", "title": "Hip Hop Recital (UG)", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.123", "title": "Ear Training 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.124", "title": "Ear Training 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.340.223", "title": "Hip Hop Ear Training 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.340.224", "title": "Hip Hop Ear Training 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.111", "title": "Theory 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.710.112", "title": "Theory 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.340.211", "title": "Hip Hop Theory 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.340.212", "title": "Hip Hop Theory 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.155", "title": "Keyboard Studies 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.715.156", "title": "Keyboard Studies 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.210", "title": "Introduction to Musicology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.610.215", "title": "Western Art Music, 1600-1950", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.340.321", "title": "History of Hip-Hop 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.340.322", "title": "History of Hip Hop 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.115", "title": "Core 1", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.216", "title": "Core 2", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.260.xxx", "title": "Liberal Arts Elective Courses", "credits": 18 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.100.100 Major Lesson 1 HR: Eight (8) Semesters Required (32 credits total, listed as one line)",
+        "PY.950.512 and PY.950.513 (Hip Hop Ensemble and Hip Hop Ensemble) are taken together as a sequence pair; Eight (8) Semesters Required; 16 credits total for the line (per-course credit split not stated)",
+        "Liberal Arts Electives (PY.260.xxx, 18 credits) must include \"Gender and Sexuality in Hip Hop\" and an elective from the Krieger School of Arts and Sciences Africana Studies Department"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The PY.950.512 slot represents the catalogue line 'PY.950.512 & PY.950.513 Hip Hop Ensemble and Hip Hop Ensemble (Eight (8) Semesters Required), 16 credits' — both codes are required (an 'and' pair, not an alternative). PY.260.xxx is the catalogue's placeholder notation for Liberal Arts Elective Courses, not a specific course code."
+    },
+    {
+      "name": "ELECTIVES",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": null, "title": "Electives", "credits": 0 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue lists a single comment line 'Electives' with 0 credits and no further detail."
+    },
+    {
+      "name": "SPECIALIZATION",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "PY.340.545", "title": "Hip Hop Seminar", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": null, "title": "Juries - 109, 209, 309", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.340.409", "title": "Hip Hop Music Production 1", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.340.410", "title": "Hip Hop Music Production 2", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.350.463", "title": "Introduction to Computer Music", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.350.835", "title": "Studio Techniques", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.350.421", "title": "Mixing Electronic Music", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "PY.340.351", "title": "Art of Sampling", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "PY.123.412", "title": "Music and the Law", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "PY.340.545 and PY.340.546 (Hip Hop Seminar and Hip Hop Seminar) are taken together as a sequence pair; Eight (8) Semesters Required; 8 credits total for the line (per-course credit split not stated)",
+        "'Juries - 109, 209, 309' is a comment line worth 3 credits total; the catalogue gives only the numbers 109, 209, 309, no full course codes"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The PY.340.545 slot represents the catalogue line 'PY.340.545 & PY.340.546 Hip Hop Seminar and Hip Hop Seminar (Eight (8) Semesters Required), 8 credits' — both codes are required (an 'and' pair, not an alternative)."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/hip-hop-bachelor-music/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The Requirements tab states 'For common requirements, please see the Bachelor of Music Degree page' (https://e-catalogue.jhu.edu/peabody/bachelor-music-degree); those common BM degree requirements are not enumerated on this program page and are not included here.",
+    "'Juries - 109, 209, 309' (3 credits) is listed without full course codes; only the course numbers 109, 209, 309 are given.",
+    "The ELECTIVES group is a single line 'Electives' with 0 credits and no rule or course list stated.",
+    "Two lines are '&' sequence pairs with combined credits (PY.950.512 & PY.950.513 = 16 credits; PY.340.545 & PY.340.546 = 8 credits); the per-course credit split is not stated, so the combined credits are recorded on the primary slot and the second code is documented in sub_constraints/notes.",
+    "PY.260.xxx (Liberal Arts Elective Courses, 18 credits) is a placeholder pattern, not a specific course code; footnote requires including 'Gender and Sexuality in Hip Hop' and one KSAS Africana Studies elective.",
+    "The Overview tab (textcontainer) of the page is empty; no GPA rules, double-counting policy, or term-offering information appears on this page."
+  ]
+}

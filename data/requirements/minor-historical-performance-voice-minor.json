@@ -1,0 +1,55 @@
+{
+  "program": "Historical Performance: Voice, Minor",
+  "type": "minor",
+  "school": "Peabody",
+  "degree": null,
+  "total_credits_required": 16,
+  "requirement_groups": [
+    {
+      "name": "Early Vocal Literature",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "PY.380.544", "title": "Art Song Before Handel 1", "credits": 2 },
+        { "code": "PY.380.545", "title": "Art Song Before Handel 2", "credits": 2 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Baroque Ornamentation",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "PY.380.441", "title": "Baroque Ornamentation 1", "credits": 2 },
+        { "code": "PY.380.442", "title": "Baroque Ornamentation 2", "credits": 2 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Historical Performance Ensembles",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "PY.910.527 & PY.910.528", "title": "Baltimore Baroque Band", "credits": 4 },
+        { "code": "PY.910.529 & PY.910.530", "title": "Renaissance Ensemble", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Each ensemble is listed in the catalogue as a two-course sequence (e.g., PY.910.527 & PY.910.528) worth 4 credits for the pair. Both sequences are listed as regular (non-'or') rows and their credits are needed to reach the stated 16-credit total, so both appear to be required. Program-level note from the catalogue: 'Students approved for this minor are excused from four credits of Chorus and one opera performance elective.'"
+    }
+  ],
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/historical-performance-voice-minor/#requirementstext",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Ensemble credits are stated per two-course sequence (4 credits for PY.910.527 & PY.910.528; 4 credits for PY.910.529 & PY.910.530), not per individual course; per-course credit split is not stated in the catalogue, so each sequence is transcribed as a single combined entry.",
+    "The catalogue rows for the two ensembles carry no 'or' marker and the group credits (4 + 4) are required to reach the stated Total Credits of 16, so the rule was recorded as 'all'; the catalogue does not state a choose-one option.",
+    "Program-level note ('Students approved for this minor are excused from four credits of Chorus and one opera performance elective') had no dedicated field in the schema; it was placed in the Historical Performance Ensembles group notes.",
+    "The requirements page links to additional minor requirements and application-process information at https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/minors/ which was not transcribed here.",
+    "Page footer identifies the edition as the 2025-2026 JHU Academic Catalogue.",
+    "n_courses_listed reported as 8 distinct course codes; they appear as 6 rows in the JSON because two rows are two-course sequences."
+  ]
+}

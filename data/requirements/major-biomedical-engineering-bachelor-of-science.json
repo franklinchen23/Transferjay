@@ -1,0 +1,446 @@
+{
+  "schema_version": 2,
+  "program": "Biomedical Engineering, Bachelor of Science",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 129,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Design Cornerstone Requirement",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "EN.501.124", "title": "FYS: Design Cornerstone", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "Must be completed with a grade of Satisfactory (S)." ],
+      "allows_transfer_credit": null,
+      "notes": "WSE School Requirement. All BME students are required to complete a Design Cornerstone course. Total Credits: 2."
+    },
+    {
+      "name": "FA1 Writing and Communication — Foundational Course in Writing",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        { "primary": { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "Grades of C- or higher are required. No S/U grades accepted." ],
+      "allows_transfer_credit": null,
+      "notes": "Foundational Abilities requirement (part 1 of 4 of FA1). Complete one foundational course in writing from the list."
+    },
+    {
+      "name": "FA1 Writing and Communication — Writing ePortfolio Assignment",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA1.1eP",
+      "sub_constraints": [ "Must be assessed as at least 'Proficient' in one or more writing ePortfolio assignments.", "Eligible courses identified in SIS by the EN Foundational Ability tag FA1.1eP." ],
+      "allows_transfer_credit": null,
+      "notes": "Foundational Abilities requirement (part 2 of 4 of FA1). Satisfied by ePortfolio assignment, not a fixed course."
+    },
+    {
+      "name": "FA1 Writing and Communication — Foundational Course in Oral Communication",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "EN.661.250", "title": "Oral Presentations", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "Grades of C- or higher are required. No S/U grades accepted." ],
+      "allows_transfer_credit": null,
+      "notes": "Foundational Abilities requirement (part 3 of 4 of FA1). Complete one foundational course in oral communication."
+    },
+    {
+      "name": "FA1 Writing and Communication — Oral Communication ePortfolio Assignment",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA1.2eP",
+      "sub_constraints": [ "Must be assessed as at least 'Proficient' in one or more oral communication ePortfolio assignments.", "Eligible courses identified in SIS by the EN Foundational Ability tag FA1.2eP." ],
+      "allows_transfer_credit": null,
+      "notes": "Foundational Abilities requirement (part 4 of 4 of FA1). All Design Sequence I courses carry FA1.2eP."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning — Calculus I",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "Grades of C- or higher are required to apply for FA2 requirements. No S/U grades accepted." ],
+      "allows_transfer_credit": null,
+      "notes": "FA2 part 1 of 5. Calculus I applies to both the FA2 requirement and the BME Mathematics requirement (see double_count_policy)."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning — Calculus II",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "Grades of C- or higher are required to apply for FA2 requirements. No S/U grades accepted." ],
+      "allows_transfer_credit": null,
+      "notes": "FA2 part 2 of 5. Calculus II applies to both the FA2 requirement and the BME Mathematics requirement (see double_count_policy)."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning — Probability and Statistics",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        { "primary": { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.433", "title": "Monte Carlo Methods", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.420 & EN.553.430", "title": "Probability; and Mathematical Statistics", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.421 & EN.553.431", "title": "Honors Probability; and Honors Mathematical Statistics", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.420 & EN.553.413", "title": "Probability; and Applied Statistics & Data Analysis I", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": "EN.553.421 & EN.553.413", "title": "Honors Probability; and Applied Statistics & Data Analysis I", "credits": 8 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "One Combined Course Option: choose EN.553.311 or EN.553.433 (4 credits).", "Two Separate Courses Option: choose one 8-credit pair — EN.553.420 & EN.553.430, EN.553.421 & EN.553.431, EN.553.420 & EN.553.413, or EN.553.421 & EN.553.413.", "The Probability and Statistics course(s) apply to both the FA2 requirement and the BME Mathematics requirement." ],
+      "allows_transfer_credit": null,
+      "notes": "FA2 part 3 of 5. Students may choose either one combined course or two separate courses to satisfy this requirement."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning — Computing and Data Science",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        { "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python (preferred)", "credits": 3 }, "alternatives": [ { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 } ] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "EN.500.113 Gateway Computing: Python is preferred, but EN.500.112 Gateway Computing: JAVA is also accepted (footnote 1)." ],
+      "allows_transfer_credit": null,
+      "notes": "FA2 part 4 of 5. The computing course applies to both the FA2 requirement and the BME Core requirement (see double_count_policy)."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning — Natural Science and Laboratory",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        { "primary": { "code": "AS.030.101 & AS.030.105", "title": "Introductory Chemistry I; and Introductory Chemistry Laboratory I", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.030.102 & AS.030.106", "title": "Introductory Chemistry II; and Introductory Chemistry Laboratory II", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.171.101 & AS.173.111", "title": "General Physics: Physical Science Major I; and General Physics Laboratory I", "credits": 5 }, "alternatives": [] },
+        { "primary": { "code": "AS.171.102 & AS.173.112", "title": "General Physics: Physical Science Major II; and General Physics Laboratory II", "credits": 5 }, "alternatives": [] },
+        { "primary": { "code": "AS.171.107 & AS.173.111", "title": "General Physics for Physical Sciences Majors (AL); and General Physics Laboratory I", "credits": 5 }, "alternatives": [] },
+        { "primary": { "code": "AS.171.108 & AS.173.112", "title": "General Physics for Physical Science Majors (AL); and General Physics Laboratory II", "credits": 5 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "One natural science lecture and its associated laboratory apply to both the FA2 requirement and the BME Basic Sciences requirement.", "Additional natural science lectures and labs are required for the major (see Basic Sciences)." ],
+      "allows_transfer_credit": null,
+      "notes": "FA2 part 5 of 5. Complete one lecture-plus-lab pair from the list."
+    },
+    {
+      "name": "FA3 Creative Expression",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA3",
+      "sub_constraints": [ "At least 3 credits must be earned through a course tagged FA3.", "A minimum of 12 credits combined across FA3 (creative expression) and FA4 (engagement with society) is required; beyond the required 3 FA3 and 3 FA4 credits, complete 6 additional credits from any combination of FA3 or FA4 courses." ],
+      "allows_transfer_credit": null,
+      "notes": "Courses identified in SIS by the EN Foundational Ability tag FA3. Part of the combined 12-credit FA3+FA4 requirement."
+    },
+    {
+      "name": "FA4 Engagement with Society",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA4",
+      "sub_constraints": [ "At least 3 credits must be earned through a course tagged FA4.", "A minimum of 12 credits combined across FA3 (creative expression) and FA4 (engagement with society) is required; beyond the required 3 FA3 and 3 FA4 credits, complete 6 additional credits from any combination of FA3 or FA4 courses." ],
+      "allows_transfer_credit": null,
+      "notes": "Courses identified in SIS by the EN Foundational Ability tag FA4. Part of the combined 12-credit FA3+FA4 requirement."
+    },
+    {
+      "name": "FA5 Ethical Reflection — Foundational Course in Ethical Reflection",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "EN.580.111", "title": "Biomedical Engineering: Health and Human Physiology", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "The BME department specifies EN.580.111 to satisfy this requirement." ],
+      "allows_transfer_credit": null,
+      "notes": "FA5 part 1 of 2. EN.580.111 satisfies both the FA5 Foundational Course in Ethical Reflection requirement and the BME Core requirement (see double_count_policy)."
+    },
+    {
+      "name": "FA5 Ethical Reflection — Ethical Reflection ePortfolio Assignment",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA5eP",
+      "sub_constraints": [ "Must be assessed as at least 'Proficient' in one or more ethical reflection ePortfolio assignments.", "Eligible courses identified in SIS by the EN Foundational Ability tag FA5eP." ],
+      "allows_transfer_credit": null,
+      "notes": "FA5 part 2 of 2. All Design Sequence II courses carry FA5eP."
+    },
+    {
+      "name": "FA6 Conceiving of and Realizing Projects",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA6eP",
+      "sub_constraints": [ "Must be assessed as at least 'Proficient' in two or more conceiving of and realizing projects ePortfolio assignments.", "Eligible courses identified in SIS by the EN Foundational Ability tag FA6eP." ],
+      "allows_transfer_credit": null,
+      "notes": "All BME Core Electives carry FA6eP - Project 1; all Design Sequence II courses carry FA6eP - Project 2."
+    },
+    {
+      "name": "Mathematics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": 4 }, "alternatives": [ { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": 4 } ] },
+        { "primary": { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": 4 }, "alternatives": [ { "code": "AS.110.201 & AS.110.302", "title": "Linear Algebra; and Differential Equations and Applications", "credits": null }, { "code": "AS.110.212 & AS.110.302", "title": "Honors Linear Algebra; and Differential Equations and Applications", "credits": null }, { "code": "EN.553.295 & AS.110.302", "title": "Linear Algebra for Data Science; and Differential Equations and Applications", "credits": null } ] },
+        { "primary": { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 }, "alternatives": [ { "code": "EN.553.433", "title": "Monte Carlo Methods", "credits": 4 }, { "code": "EN.553.420 & EN.553.430", "title": "Probability; and Mathematical Statistics", "credits": 8 }, { "code": "EN.553.421 & EN.553.431", "title": "Honors Probability; and Honors Mathematical Statistics", "credits": 8 }, { "code": "EN.553.420 & EN.553.413", "title": "Probability; and Applied Statistics & Data Analysis I", "credits": 8 }, { "code": "EN.553.421 & EN.553.413", "title": "Honors Probability; and Applied Statistics & Data Analysis I", "credits": 8 } ] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "A minimum of 20 credits in mathematics is required (table total ranges 20-28 credits depending on options chosen).", "The EN.553.291 line is listed at 4-8 credits and the Probability/Statistics line at 4-8 credits; primary credits recorded as the low value.", "Students who receive a waiver for Calculus I and/or II must replace those credits with mathematics (AS.110) or applied mathematics (EN.553) courses at the 200-level or higher.", "Grades of C- or higher are required to apply for FA2 requirements; BME allows up to 6 credits of D grades in mathematics, basic science, and engineering courses. No S/U grades accepted." ],
+      "allows_transfer_credit": true,
+      "notes": "Major Requirement. Students who transfer in courses with fewer credits than the corresponding JHU courses are not required to make up the credit difference in mathematics, but must still complete 129 credits total. Calculus I, Calculus II, and Probability and Statistics also satisfy FA2. Total Credits: 20-28."
+    },
+    {
+      "name": "Basic Sciences",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 }, "alternatives": [ { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": 4 } ] },
+        { "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 }, "alternatives": [ { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": 4 } ] },
+        { "primary": { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "A minimum of 18 credits in basic sciences is required.", "Students who have exam credits for Chemistry I and the lab must take AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab rather than AS.030.102 Introductory Chemistry II and AS.030.106 Introductory Chemistry Laboratory II (footnote 1, applies to AS.030.102 and AS.030.106).", "One natural science lecture and its associated laboratory may count toward both the FA2 requirement and the BME Basic Sciences requirement.", "Grades of C- or higher are required to apply for FA2 requirements; BME allows up to 6 credits of D grades in mathematics, basic science, and engineering courses. No S/U grades accepted." ],
+      "allows_transfer_credit": true,
+      "notes": "Major Requirement. Students who receive laboratory course waivers or transfer courses with fewer credits than the equivalent JHU courses are not required to make up the credit difference, but must still complete 129 credits total. Total Credits: 18."
+    },
+    {
+      "name": "BME Core Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python (preferred)", "credits": 3 }, "alternatives": [ { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 } ] },
+        { "primary": { "code": "EN.580.111", "title": "Biomedical Engineering: Health and Human Physiology", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.151", "title": "Cellular and Molecular Foundations", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.231", "title": "Biochemistry and Molecular Engineering", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.233", "title": "Biochemistry and Molecular Engineering Laboratory", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.240", "title": "Introduction to Biomedical Data Science", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.241", "title": "Statistical Physics", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.242", "title": "Biological Models and Simulations", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.243", "title": "Linear Signals and Systems", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.246", "title": "Systems and Controls", "credits": 2 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.248", "title": "Systems Biology of the Cell", "credits": 2 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "EN.500.113 (or EN.500.112) also satisfies the FA2 Computing and Data Science requirement; EN.580.111 also satisfies the FA5 Foundational Course in Ethical Reflection requirement.", "EN.580.221 was renumbered to EN.580.231 Biochemistry and Molecular Engineering and EN.580.233 Biochemistry and Molecular Engineering Laboratory in Spring 2026; students who entered in Fall 2025 take the renumbered courses (footnote 1).", "Grades of C- or higher are required; BME allows up to 6 credits of D grades in mathematics, basic science, and engineering courses (excluding courses that apply to FA requirements). No S/U grades accepted." ],
+      "allows_transfer_credit": null,
+      "notes": "Core Requirement. Total Credits: 23."
+    },
+    {
+      "name": "BME Core Electives",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [
+        { "primary": { "code": "EN.580.324", "title": "Neuroengineering and Lab: Neural Encoding and Sensation", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.351", "title": "Immunoengineering Laboratory", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.352", "title": "Cell and Tissue Engineering Lab", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.354", "title": "Methods in Nucleic Acid Sequencing Lab", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.375", "title": "Intermediate Biomedical Data Science and Laboratory", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.385", "title": "Computational Medicine Cardiology Lab", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.394", "title": "Build an Imager", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "Complete four courses from the list, totaling 12 credits (individual course credits not stated in the catalogue).", "All Core Electives courses carry the Foundational Abilities ePortfolio components FA1.1eP and FA6eP - Project 1." ],
+      "allows_transfer_credit": null,
+      "notes": "Core Requirement. Total Credits: 12."
+    },
+    {
+      "name": "Design",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        { "primary": { "code": "EN.530.403 & EN.530.404", "title": "MechE Senior Design Project I; and MechE Senior Design Project II", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.311 & EN.580.312", "title": "Design Team Health-Tech Project I; and Design Team Health-Tech Project II", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.411 & EN.580.412", "title": "Design Team Health-Tech Project I; and Design Team Health-Tech Project II", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.437 & EN.580.438", "title": "Biomedical Data Design; and Biomedical Data Design II", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.471 & EN.580.472", "title": "Principles of Design of BME Instrumentation; and Advanced Projects in Biomedical Instrumentation", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": "EN.580.480 & EN.580.481", "title": "Precision Care Medicine I; and Precision Care Medicine II", "credits": 8 }, "alternatives": [] },
+        { "primary": { "code": "EN.660.345 & EN.660.346", "title": "Multidisciplinary Engineering Design 1; and Multidisciplinary Engineering Design 2", "credits": 8 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "Complete one two-semester design sequence in its entirety (both courses of the chosen pair).", "The EN.530.403 & EN.530.404 (MechE) option is suitable for students double-majoring in Mechanical Engineering; instructor/departmental approval required (footnote 1).", "All Design Sequence I courses carry FA1.2eP; all Design Sequence II courses carry FA5eP and FA6eP - Project 2." ],
+      "allows_transfer_credit": null,
+      "notes": "Core Requirement. Total Credits: 8."
+    },
+    {
+      "name": "Focus Area (choose one of seven focus areas)",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [ "At least 18 credits are required within one chosen Focus Area.", "A maximum of 4 credits of approved Lower-Level Engineering Courses may apply toward the 18 credits. Immunoengineering and Translational Cell and Tissue Engineering Focus Areas do not offer Lower-Level Engineering Courses.", "A maximum of 3 credits of EN.580.497 Advanced Design Project or EN.580.561 Advanced Focus Area Research may be applied toward the 18 credits.", "A maximum of 2 courses from Engineering for Professionals (EP) may be used to satisfy BME degree requirements, with DUS approval, provided they are not redundant with on-campus BME courses." ],
+      "allows_transfer_credit": null,
+      "notes": "Core Requirement. Parent group; students complete one of the seven Focus Areas listed below (Biomedical Data Science, Computational Medicine, Genomics and Systems Biology, Imaging and Medical Devices, Immunoengineering, Neuroengineering, Translational Cell and Tissue Engineering). Total Credits: 18."
+    },
+    {
+      "name": "Focus Area: Biomedical Data Science",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "slots": [
+        { "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.601.226", "title": "Data Structures", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.520.465", "title": "Machine Perception", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.449", "title": "Artificial Intelligence and Machine Learning (AI-ML) for Global Health", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.464", "title": "Advanced Data Science for Biomedical Engineering", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": "BME-BDS",
+      "sub_constraints": [ "Lower-Level Engineering Course: a maximum of one course from EN.601.220 or EN.601.226 may be applied.", "Mastery Course: at least one from EN.520.465, EN.580.449, or EN.580.464.", "Upper-Level Engineering Courses: courses with the SIS POS Tag BME-BDS, to reach at least 18 credits." ],
+      "allows_transfer_credit": null,
+      "notes": "Focus Area option. Upper-level requirement is defined by the SIS POS Tag BME-BDS rather than an enumerated course list. Total Credits: 18."
+    },
+    {
+      "name": "Focus Area: Computational Medicine",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "slots": [
+        { "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.601.226", "title": "Data Structures", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.430", "title": "Systems Pharmacology and Personalized Medicine", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.431", "title": "Introduction to Computational Medicine: Imaging", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.433", "title": "Introduction to Computational Medicine: The Physiome", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.447", "title": "Computational Stem Cell Biology", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.464", "title": "Advanced Data Science for Biomedical Engineering", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": "BME-CM",
+      "sub_constraints": [ "Lower-Level Engineering Course: a maximum of one course from EN.601.220 or EN.601.226 may be applied.", "Mastery Courses: at least 6 credits from EN.580.430, EN.580.431, EN.580.433, EN.580.447, or EN.580.464.", "Upper-Level Engineering Courses: courses with the SIS POS Tag BME-CM, to reach at least 18 credits." ],
+      "allows_transfer_credit": null,
+      "notes": "Focus Area option. Upper-level requirement is defined by the SIS POS Tag BME-CM. Total Credits: 18."
+    },
+    {
+      "name": "Focus Area: Genomics and Systems Biology",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "slots": [
+        { "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.601.226", "title": "Data Structures", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.417", "title": "Algorithms for Analysis of Genomic Sequence Data", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.448", "title": "Computational Genomics: Data Analysis", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.458", "title": "Computing the Transcriptome", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.483", "title": "Annotate a Genome", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": "BME-GSB",
+      "sub_constraints": [ "Lower-Level Engineering Course: a maximum of one course from EN.601.220 or EN.601.226 may be applied.", "Mastery Courses: at least two from EN.580.417, EN.580.448, EN.580.458, or EN.580.483.", "Upper-Level Engineering Courses: courses with the SIS POS Tag BME-GSB, to reach at least 18 credits." ],
+      "allows_transfer_credit": null,
+      "notes": "Focus Area option. Upper-level requirement is defined by the SIS POS Tag BME-GSB. Total Credits: 18."
+    },
+    {
+      "name": "Focus Area: Imaging and Medical Devices",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "slots": [
+        { "primary": { "code": "EN.520.230", "title": "Mastering Electronics", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.520.241", "title": "Introduction to Mechatronics: Sensing, Processing, Learning and Actuation", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.520.433", "title": "Medical Image Analysis", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.530.420", "title": "Robot Sensors/Actuators", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.463", "title": "Physics of Medical Imaging", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.520.412", "title": "Machine Learning for Signal Processing", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.553.436", "title": "Introduction to Data Science", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.464", "title": "Advanced Data Science for Biomedical Engineering", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.601.464", "title": "Artificial Intelligence", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.601.475", "title": "Machine Learning", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": "BME-IMD",
+      "sub_constraints": [ "Lower-Level Engineering Course: a maximum of one course from EN.520.230, EN.520.241, or EN.601.220 may be applied.", "Mastery Courses: at least one from EN.520.433, EN.530.420, or EN.580.463; AND at least one from EN.520.412, EN.553.436, EN.580.464, EN.601.464, or EN.601.475.", "Upper-Level Engineering Courses: courses with the SIS POS Tag BME-IMD, to reach at least 18 credits." ],
+      "allows_transfer_credit": null,
+      "notes": "Focus Area option. This focus area has two separate Mastery Course sub-lists ('at least one from each'). Upper-level requirement is defined by the SIS POS Tag BME-IMD. Total Credits: 18."
+    },
+    {
+      "name": "Focus Area: Immunoengineering",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "slots": [
+        { "primary": { "code": "EN.580.420", "title": "Immunomodulatory Biomaterials: Design, Synthesis, and Applications", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.453", "title": "Immunoengineering Principles and Applications", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": "BME-IMMU",
+      "sub_constraints": [ "No Lower-Level Engineering Course is offered for this Focus Area.", "Mastery Course: at least one from EN.580.420 or EN.580.453.", "Upper-Level Engineering Courses: courses with the SIS POS Tag BME-IMMU, to reach at least 18 credits." ],
+      "allows_transfer_credit": null,
+      "notes": "Focus Area option. Upper-level requirement is defined by the SIS POS Tag BME-IMMU. Total Credits: 18."
+    },
+    {
+      "name": "Focus Area: Neuroengineering",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "slots": [
+        { "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.601.226", "title": "Data Structures", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.439", "title": "Models of the Neuron", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.468", "title": "Practical Human Neuroimaging", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.495", "title": "Neural Signals and Computation", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": "BME-NE",
+      "sub_constraints": [ "Lower-Level Engineering Course: a maximum of one course from EN.601.220 or EN.601.226 may be applied.", "Mastery Course: at least one from EN.580.439, EN.580.468, or EN.580.495.", "Upper-Level Engineering Courses: courses with the SIS POS Tag BME-NE, to reach at least 18 credits." ],
+      "allows_transfer_credit": null,
+      "notes": "Focus Area option. Upper-level requirement is defined by the SIS POS Tag BME-NE. Total Credits: 18."
+    },
+    {
+      "name": "Focus Area: Translational Cell and Tissue Engineering",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "slots": [
+        { "primary": { "code": "EN.580.441", "title": "Cellular Engineering", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "EN.580.442", "title": "Tissue Engineering", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": "BME-TCTE",
+      "sub_constraints": [ "No Lower-Level Engineering Course is offered for this Focus Area.", "Mastery Course: at least one from EN.580.441 or EN.580.442.", "Upper-Level Engineering Courses: courses with the SIS POS Tag BME-TCTE, to reach at least 18 credits." ],
+      "allows_transfer_credit": null,
+      "notes": "Focus Area option. Upper-level requirement is defined by the SIS POS Tag BME-TCTE. Total Credits: 18."
+    },
+    {
+      "name": "Career Exploration in BME",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [ "0-credit, self-identified set of career-related events (lectures, panels, journal clubs, etc.) beginning in the spring semester of year one and continuing until graduation.", "Administered through a learning management site; students are auto-enrolled by the department." ],
+      "allows_transfer_credit": null,
+      "notes": "Core Requirement. 0 credits."
+    },
+    {
+      "name": "Free Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [ "Elective courses to reach the 129-credit total.", "Grades of D or higher are required. Satisfactory (S) grades will be accepted." ],
+      "allows_transfer_credit": null,
+      "notes": "Number of free-elective credits is the balance needed to reach 129 total credits after all other requirements."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Departmental Honors is awarded to students with a cumulative Grade Point Average of 3.50 or higher. Grades of C- or higher are required for the Foundational Abilities (FA) requirements and for the Mathematics, Basic Sciences, and Core requirements. A maximum of 6 credits with grades of D may be applied in mathematics, basic science, and engineering courses not used to satisfy a Foundational Abilities requirement. No Satisfactory/Unsatisfactory (S/U) grades are accepted, except where a course is offered on an S/U basis only (e.g., Bootcamp Computing courses). Free Electives require a grade of D or higher and accept S grades. For Foundational Abilities requiring ePortfolio assignments, students must achieve a minimum assessment of 'Proficient'.",
+  "double_count_policy": "Several courses satisfy both a Foundational Ability and a major/core requirement (the credits count once toward the 129 total): Calculus I (AS.110.108), Calculus II (AS.110.109), and the Probability and Statistics course(s) apply to both the FA2 requirement and the BME Mathematics requirement; one natural science lecture and its associated laboratory apply to both the FA2 requirement and the BME Basic Sciences requirement; the Gateway Computing course (EN.500.113 or EN.500.112) applies to both the FA2 requirement and the BME Core requirement; EN.580.111 applies to both the FA5 Foundational Course in Ethical Reflection requirement and the BME Core requirement. No general cross-major double-counting policy is stated in this program's requirements.",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/biomedical-engineering/biomedical-engineering-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The Mathematics table displays a footnote marker ('1') on EN.553.291 Linear Algebra and Differential Equations, but the source page provides no corresponding footnote text for the Mathematics section (orphaned reference).",
+    "EN.553.291 and the Probability/Statistics line in the Mathematics group are listed with a credit range of 4-8; the primary credits field records the low value (4) and the Mathematics group total is 20-28 credits (min 20 required).",
+    "BME Core Electives lists individual course credits as blank in the catalogue; the group total is 12 credits across the 4 chosen courses (typically 3 credits each), so per-course credits are recorded as null.",
+    "Focus Area course credits are not printed in the catalogue (only the 18-credit group total); per-course credits recorded as null.",
+    "Two-course sequences and paired options joined by '&' in the catalogue (e.g., 'EN.553.420 & EN.553.430', design sequences, chemistry/physics lecture+lab pairs) are recorded as combined code strings to preserve both exact course codes; each pair must be taken in its entirety.",
+    "Focus Area 'Upper-Level Engineering Courses' rows are defined only by a SIS Program-of-Study (POS) tag (BME-BDS, BME-CM, BME-GSB, BME-IMD, BME-IMMU, BME-NE, BME-TCTE); individual upper-level courses are not enumerated in the catalogue and are captured via pool_tag.",
+    "FA2 (Scientific & Quantitative Reasoning) overlaps intentionally with the Major Mathematics/Basic Sciences and Core requirements; the same courses appear under multiple groups by design (see double_count_policy), not as duplicate credit.",
+    "The FA3 and FA4 requirements share a combined 12-credit minimum (3 credits FA3 tag + 3 credits FA4 tag + 6 additional credits from any FA3/FA4 combination); this is captured in the sub_constraints of both groups.",
+    "No per-course Fall/Spring offering information is provided in the requirements text, so offered_terms_known is empty."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "program": "Chemistry, Bachelor of Science/Master of Science",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BS",
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "Requirements for the BS/MS Degree",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Admission requirements for current JHU undergraduate Chemistry majors applying in their junior or senior year (prior to applying): Minimum GPA of 3.0 in science courses (students not meeting the GPA requirement may be considered if they have strong research). Two semesters (6 credits) of previously completed research with a member of the Chemistry Department or an approved JHU faculty member in a related field are required. The application for admission should include the student's CV, an official transcript, and a statement of purpose. Letter of support from the student's research advisor. The combined degree is open only to Johns Hopkins University undergraduates majoring in Chemistry."
+    },
+    {
+      "name": "I. Course Requirements",
+      "rule": "choose_n_credits",
+      "n": 18,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Part of 'Additional Requirements for the MS Degree.' Six advanced courses (18 credits) in Chemistry at the 400-level or higher must be completed to fulfill the course requirements of the MS degree. In addition, six credits of research must be accomplished during the final year. Courses relevant to the proposed MS degree may be taken from other departments; these must be at the graduate level (generally 400-level or above) and approved by the Director of Graduate Studies or the Director of Undergraduate Studies in consultation with the Director of Graduate Studies. Courses at the 400-level and above that are used to fulfill the BS degree may also count toward the MS degree. The candidate must have at least a 3.0 GPA in the 6 required courses (18 credits) for the MS degree. No specific course codes are listed in the catalogue for this program."
+    },
+    {
+      "name": "II. Teaching Requirements",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Part of 'Additional Requirements for the MS Degree.' In the final year of the combined BS/MS program, there is a one-course per semester teaching requirement. By fulfilling these duties, students receive a one-half tuition reduction for their final year in a 5-year program. Assignments of teaching duties are made at the end of August for the fall semester and in January for the spring semester. Students typically teach courses from the freshmen or sophomore years, which can include labs or lectures. All BS-MS students are required to attend the school's TA orientation/training."
+    },
+    {
+      "name": "III. Thesis & Oral Exam",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Part of 'Additional Requirements for the MS Degree.' Four semesters of research leading to a written departmental thesis, submitted to the student's thesis committee by December 1 if graduating in the Fall, or in the third week of April (final forms signed by the end of the first week of May) if graduating in the Spring. The thesis committee consists of the student's research advisor and a second member chosen in consultation with the research mentor. The thesis should include a historical introduction and detail the results and conclusions of all research to date, with appropriate literature documentation. It must be approved (after any required revisions) by the research advisor and submitted to the thesis committee. The results of the research must also be presented orally to the thesis committee, equivalent to a Departmental Oral exam."
+    }
+  ],
+  "gpa_rules": "For admission: minimum GPA of 3.0 in science courses (students not meeting the GPA requirement may be considered if they have strong research). For the MS degree: the candidate must have at least a 3.0 GPA in the 6 required courses (18 credits).",
+  "double_count_policy": "Courses at the 400-level and above that are used to fulfill the BS degree may also count toward the MS degree.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/chemistry/chemistry-bachelors-masters-combined/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue page lists no individual course codes, titles, or per-course credits for this program; course requirements are stated only as level/credit rules (six 400-level-or-higher Chemistry courses totaling 18 credits, plus 6 credits of final-year research).",
+    "This is a combined BS/MS program; 'degree' is recorded as 'BS' for the undergraduate component since the schema only allows BA/BS/null. The BS-portion course requirements are those of the standard Chemistry BS major, which is documented on a separate catalogue page and not restated on this page.",
+    "Total credits required for the combined degree is not stated on the page; only the MS-portion figures (18 course credits + 6 research credits) are given.",
+    "The task-specified output directory was the literal string 'undefined' (an unset variable in the orchestration script); the file was written to 'D:\\Transfer tool\\undefined\\major-chemistry-bachelor-of-science-master-of-science.json'.",
+    "The 'retrieved' field was specified as 'undefined' in the template; the actual retrieval date (2026-07-21) was used instead."
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": 2,
+  "program": "Bachelor of Music in Music Education",
+  "type": "major",
+  "school": "Peabody",
+  "degree": "BM",
+  "catalog_year": "2026-27",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Common to Both Specializations",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.510.112", "title": "Introduction to Music Education", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.237", "title": "Conducting the Secondary Choral Ensemble 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.238", "title": "Conducting the Secondary Instrumental Ensemble 1", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.337", "title": "Conducting the Secondary Choral Ensemble 2", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.311", "title": "Techniques for Teaching Elementary General Music", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "ED.884.508", "title": "Literacy in the Content Areas Part I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.414", "title": "Music & the Neurodiverse Learner", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.411", "title": "Intern Teaching", "credits": 6 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.441", "title": "Intern Teaching Seminar", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.260.261", "title": "Introduction to Psychology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.260.xxx", "title": "1 US History Liberal Arts Elective", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.010.100", "title": "Minor Lesson 1/2 Hour", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.425", "title": "Capstone and Licensure Seminar", "credits": 1 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Group total is 31 credits as stated in the catalogue course list.",
+        "PY.510.237 & PY.510.238 are listed in the catalogue as a single combined row worth 4 credits; the sample program shows 2 credits each, so they are split into two 2-credit slots here.",
+        "Footnote 1: Intro to Psychology (PY.260.261) and the US History elective double count as Liberal Arts electives in the applied music major.",
+        "Footnote 2: Students double majoring in Composition and Music Education need two (2) credits of Minor Lessons (PY.010.100).",
+        "All Music Education students must complete 15 weeks of intern teaching in a Maryland public school under the direction of the clinical supervisor; intern teaching is the capstone requirement and students must meet all prerequisites and requirements in the Handbook for Intern Teaching.",
+        "The US History Liberal Arts Elective slot is defined as a PY.260.xxx course, not a single fixed course."
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Music Education is an extension major, not a stand-alone program; it must be studied alongside an applied music major (Performance, Composition, Computer Music, Hip Hop, Jazz Performance, or New Media). These requirements are added to the requirements of the applied music major. PY.510.425 and PY.510.120 appear as plain-text (unlinked) course entries in the catalogue table."
+    },
+    {
+      "name": "Instrumental Specialization - add to the above",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.510.120", "title": "Basic Vocal Pedagogy", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.211", "title": "Brass Class", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.212", "title": "Woodwinds Class", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.223", "title": "Percussion Class", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.324", "title": "Strings Class", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.338", "title": "Conducting the Secondary Instrumental Ensemble 2", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.312", "title": "Progressive Methods: Instrumental Music", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.710.412", "title": "Instrumentation & Arranging", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Required only for students choosing the Instrumental specialization; students specialize in either Instrumental or General/Vocal education (choose one specialization).",
+        "Group table total is 19 credits; combined with the 31-credit common group this totals 50 credits, which matches the catalogue's Instrumental sample program total of 50 credits."
+      ],
+      "allows_transfer_credit": true,
+      "notes": "The catalogue heading above this table states '53 credits' in italics, which conflicts with the table sum (19) plus the common group (31) = 50 credits; the 50-credit figure matches the sample program."
+    },
+    {
+      "name": "General/Vocal Specialization - add to the above",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "PY.510.213", "title": "Basic Instrumental Pedagogy", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "PY.510.314", "title": "Progressive Methods: Secondary General/Vocal Music", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Required only for students choosing the General/Vocal specialization; students specialize in either Instrumental or General/Vocal education (choose one specialization).",
+        "Group table total is 4 credits; combined with the 31-credit common group this totals 35 credits, which matches the catalogue's Vocal sample program total of 35 credits."
+      ],
+      "allows_transfer_credit": true,
+      "notes": "The catalogue heading above this table states '38 credits' in italics, which conflicts with the table sum (4) plus the common group (31) = 35 credits; the 35-credit figure matches the sample program."
+    },
+    {
+      "name": "Common Requirements (Bachelor of Music Degree)",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue states: 'For common requirements, please see the Bachelor of Music Degree page' (https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/). The Music Education extension major requirements above must be added to the requirements for whatever the applied music major is (Performance, Composition, Computer Music, Hip Hop, Jazz Performance, or New Media). Those applied-major and BM common-curriculum requirements are not transcribed on this page."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": null,
+  "double_count_policy": "Introduction to Psychology (PY.260.261) and US History double count as Liberal Arts electives in the applied music major. Music Education courses may also satisfy general electives in the applied music major.",
+  "source_url": "https://e-catalogue.jhu.edu/peabody/bachelor-music-degree/bachelor-music-education/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Total credits for the extension major depend on specialization: 50 credits (Instrumental: 31 common + 19) or 35 credits (General/Vocal: 31 common + 4) per the course-list tables and sample programs; total_credits_required left null because there is no single program-wide number and these totals exclude the applied music major and BM common curriculum.",
+    "The italic credit headings above the specialization tables ('53 credits' for Instrumental, '38 credits' for General/Vocal) conflict with the table sums (50 and 35 including the common group); the table sums match the sample program totals, so the headings appear to be errors or to include unstated credits.",
+    "PY.510.237 & PY.510.238 appear as one combined ampersand row worth 4 credits in the requirements table; split into two 2-credit slots based on the per-course credits shown in the sample program.",
+    "PY.510.425 (Capstone and Licensure Seminar), PY.510.120 (Basic Vocal Pedagogy), and the PY.260.xxx US History elective appear as unlinked comment text rather than linked course codes in the catalogue, so PY.510.425 and PY.510.120 may be new or pending course numbers.",
+    "The requirements tab is internally labeled 'requirements2025text' in the page HTML, suggesting the requirements version may be dated 2025; catalog_year recorded as 2026-27 per task instruction.",
+    "Transfer credit: Advanced Placement and transfer credits are subject to standard procedures (Transfer Credits section of Academic Regulations) and are accepted at the discretion of the Music Education Department; allows_transfer_credit set true with this discretion caveat.",
+    "The sample program tabs place courses in specific semesters, but this is a suggested plan, not a statement of term offerings, so offered_terms_known left empty.",
+    "No GPA rules are stated on this page.",
+    "No 'or' alternative courses appear anywhere in the requirements tables, so all alternatives arrays are empty."
+  ]
+}

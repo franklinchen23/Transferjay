@@ -1,0 +1,57 @@
+{
+  "program": "Computer Science, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": 23,
+  "requirement_groups": [
+    {
+      "name": "Core Courses",
+      "rule": "all",
+      "n": 3,
+      "courses": [
+        { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 },
+        { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": null },
+        { "code": "EN.601.220", "title": "Intermediate Programming", "credits": 4 },
+        { "code": "EN.601.226", "title": "Data Structures", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 11. EN.500.112 Gateway Computing: JAVA or EN.500.113 Gateway Computing: Python (or-pair; credit value of 3 shown only on the EN.500.112 row). Footnote 1: A grade of C+ or higher is required for Gateway Computing. Footnote 2: Students who are approved to skip Gateway Computing without equivalent AP exam credit may substitute another CS course (3 credits) or one Bootcamp course (1 credit) plus 2 additional CS elective credits for this requirement to ensure the 23 credit minimum is met. Students with Gateway Computing (or AP equivalent) credit may not count Bootcamp computing courses towards their CS credits."
+    },
+    {
+      "name": "Upper-Level Courses",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 9. At least 3 CS courses numbered EN.601.3xx - EN.601.7xx, TR.601.3xx - TR.601.4xx, or courses with one of the POS tags: Applications (CSCI-APPL), Reasoning (CSCI-RSNG), Software (CSCI-SOFT), Systems (CSCI-SYST), Theory (CSCI-THRY). Each course must be 300-level and above and at least 3 credits. Students may consider choosing at least two courses from the same classification area for cohesiveness. Footnote 1: At most one Customized Academic Learning (CAL) course (EN.601.5xx) may be applied toward either the upper-level course requirement or an elective course requirement, but not both. Footnote 2: Some upper-level courses may have Calculus III, Probability/Statistics, or Linear Algebra as prerequisites, so plan accordingly."
+    },
+    {
+      "name": "Elective Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "EN.601.229", "title": "Computer System Fundamentals", "credits": null },
+        { "code": "EN.601.230", "title": "Mathematical Foundations for Computer Science", "credits": null },
+        { "code": "EN.601.257", "title": "Computer Graphics and 3D Game Programming", "credits": null },
+        { "code": "EN.601.280", "title": "Full-Stack JavaScript", "credits": null },
+        { "code": "EN.601.290", "title": "User Interfaces and Mobile Applications", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 3-4. One CS course numbered EN.601.2xx - EN.601.7xx, TR.601.2xx - TR.601.4xx, or courses with the POS tags CSCI-APPL, CSCI-RSNG, CSCI-SOFT, CSCI-SYST, CSCI-THRY (200-level and above, at least 3 credits). The five courses listed are the catalogue's 'Recommended courses' (individual credit values not shown in the catalogue table). Footnote 1: At most one Customized Academic Learning (CAL) course (EN.601.5xx) may be applied toward either the elective course requirement or an upper-level course requirement, but not both."
+    }
+  ],
+  "gpa_rules": "The minor in CS requires 7 courses and 23 credits. A grade of C- or higher is required for all courses except Gateway Computing where students must earn at least a C+ grade. No Satisfactory/Unsatisfactory (S/U) grade is accepted.",
+  "double_count_policy": "Students whose primary major is in the Whiting School may use the same courses to satisfy the requirements of the primary major and also those of a computer science minor where applicable. At most one Customized Academic Learning (CAL) course (EN.601.5xx) may be used towards the CS minor requirements as either the elective course or an upper-level course, not both.",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/computer-science/computer-science-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Requirements tab is labeled for 'students entering JHU as degree-seeking students in Fall 2026' (2026-27 catalogue edition); students who entered prior to Fall 2026 are directed to the archived catalogue.",
+    "EN.500.113 Gateway Computing: Python appears as an 'or' alternative row with no credit value printed; the 3-credit value is printed only on the EN.500.112 row, so its credits field is left null rather than inferred.",
+    "The Upper-Level Courses group lists no specific courses in the catalogue, only number ranges (EN.601.3xx-7xx, TR.601.3xx-4xx) and POS tag classification areas, so its courses array is empty.",
+    "The Elective Course group's 'Recommended courses' rows show no individual credit values in the catalogue table; group total is shown as 3-4 credits.",
+    "Transfer credit policy is not stated on this page; the only related statement is the footnote about AP exam credit for Gateway Computing.",
+    "Declaration procedure from the Overview tab (online declaration request before senior year via SIS, completion plan approved by a departmental representative) is procedural and not encoded as a requirement group."
+  ]
+}

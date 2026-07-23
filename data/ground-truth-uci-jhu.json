@@ -1,0 +1,185 @@
+{
+  "dataset": "UCI -> JHU transfer credit ground truth (single student, KSAS, Molecular & Cellular Biology major, transferred Fall 2025)",
+  "deidentified": true,
+  "conversion_rule_observed": "quarter units x 2/3 = semester credits; 3-quarter sequences map to 2-semester sequences; some direct equivalents granted at the JHU course's own credit value instead of strict conversion",
+  "jhu_award_types": {
+    "direct": "Real JHU course number (AS.xxx.xxx) — counts toward degree AND satisfies that course's requirement slots",
+    "generic_TR": "TR-prefixed number — credit counts toward the 120-credit total but matches no JHU course, so it may not satisfy specific major/distribution requirements",
+    "none": "No credit granted"
+  },
+  "outcome_buckets": ["auto_accepted", "accepted_after_petition", "petition_pending", "rejected"],
+  "rows": [
+    {
+      "uci_courses": ["MATH 5B Calc Life Sci II (4.0 q, A)"],
+      "jhu_award": { "type": "direct", "course": "AS.110.107 Calc Life Sci 2", "credits": 2.7, "area": "Q" },
+      "outcome": "auto_accepted",
+      "notes": "Strict 2/3 conversion applied even though AS.110.107 is a 4-credit JHU course"
+    },
+    {
+      "uci_courses": ["PUBHLTH 1 Principles of Public Health (4.0 q, A)"],
+      "jhu_award": { "type": "direct", "course": "AS.280.101 Principles of Public Health", "credits": 4.0, "area": "S" },
+      "outcome": "auto_accepted",
+      "notes": "Granted at JHU course's credit value (4.0), not strict conversion (2.7) — conversion is not always mechanical"
+    },
+    {
+      "uci_courses": ["CHEM 1A (4.0 q, A)", "CHEM 1B (4.0 q, A)", "CHEM 1C (4.0 q, A)"],
+      "jhu_award": { "type": "direct", "course": "AS.030.101 + AS.030.102 General Chemistry I & II", "credits": 8.0, "area": "N" },
+      "outcome": "auto_accepted",
+      "notes": "3-quarter sequence -> 2-semester sequence, 12 q x 2/3 = 8 sem"
+    },
+    {
+      "uci_courses": ["CHEM 51A Organic Chemistry (4.0 q, B+)", "CHEM 51B (4.0 q, B-)", "CHEM 51C (4.0 q, C)"],
+      "jhu_award": { "type": "direct", "course": "AS.030.205 + AS.030.206 Organic Chemistry I & II", "credits": 8.0, "area": "N" },
+      "outcome": "auto_accepted",
+      "notes": "C grade in 51C still transferred — evidence the minimum-grade bar is C"
+    },
+    {
+      "uci_courses": ["WRITING 50 Crit Reading & Rhetoric (4.0 q, A-)"],
+      "jhu_award": { "type": "generic_TR", "course": "TR.004.100", "credits": 2.7, "area": "H" },
+      "outcome": "auto_accepted",
+      "notes": "Writing courses got generic humanities credit, no JHU writing-course equivalency"
+    },
+    {
+      "uci_courses": ["WRITING 60 Argument & Research Writing (4.0 q, A)"],
+      "jhu_award": { "type": "generic_TR", "course": "TR.004.100", "credits": 2.7, "area": "H" },
+      "outcome": "auto_accepted"
+    },
+    {
+      "uci_courses": ["UPPP 8 Environ Analysis & Design (4.0 q, A+)"],
+      "jhu_award": { "type": "generic_TR", "course": "TR.270.121", "credits": 4.0, "area": "N" },
+      "outcome": "auto_accepted",
+      "notes": "No JHU department match (urban planning) -> generic credit near EPS department numbering"
+    },
+    {
+      "uci_courses": ["I&C SCI 3 Internet Tech & Society (4.0 q, A+)"],
+      "jhu_award": { "type": "generic_TR", "course": "TR.360.196", "credits": 2.7, "area": null },
+      "outcome": "auto_accepted",
+      "notes": "No area designator granted"
+    },
+    {
+      "uci_courses": ["CHEM 1LC Gen Chemistry Lab (3.0 q, A)", "CHEM 1LD Gen Chem Lab (3.0 q, A)"],
+      "jhu_award": { "type": "generic_TR", "course": "TR.399.116", "credits": 4.0, "area": null },
+      "outcome": "auto_accepted",
+      "notes": "Generic credit only — no equivalency to JHU's chem lab courses; lab courses are a known friction point (see pending petitions)"
+    },
+    {
+      "uci_courses": ["BIO SCI 93 DNA to Organisms (3.0 q, A)"],
+      "jhu_award": { "type": "direct", "course": "AS.020.151 DNA to Organisms (Gen Bio I slot)", "credits": 2.0, "area": "N" },
+      "outcome": "accepted_after_petition",
+      "petition_department": "Biology (KSAS)"
+    },
+    {
+      "uci_courses": ["BIO SCI 93L Intro to Bio Research (2.0 q, A)", "BIO SCI 94L Intro Bio Research Analysis (2.0 q, A)"],
+      "jhu_award": { "type": "generic_TR", "course": "TR.020.216", "credits": 2.7, "area": "N" },
+      "outcome": "accepted_after_petition",
+      "petition_department": "Biology (KSAS)",
+      "notes": "Two UCI courses combined into one generic award; even a won petition can yield generic rather than direct credit"
+    },
+    {
+      "uci_courses": ["BIO SCI 94 Organisms to Ecosystems (3.0 q, A-)"],
+      "jhu_award": { "type": "generic_TR", "course": "TR.020.316", "credits": 2.0, "area": "N" },
+      "outcome": "accepted_after_petition",
+      "petition_department": "Biology (KSAS)"
+    },
+    {
+      "uci_courses": ["BIO SCI 97 Genetics (4.0 q, A-)"],
+      "jhu_award": { "type": "direct", "course": "AS.020.303 Genetics", "credits": 2.7, "area": "N" },
+      "outcome": "accepted_after_petition",
+      "petition_department": "Biology (KSAS)"
+    },
+    {
+      "uci_courses": ["BIO SCI 98 Biochemistry (4.0 q, A-)"],
+      "jhu_award": { "type": "direct", "course": "AS.020.305 Biochemistry", "credits": 2.7, "area": "N" },
+      "outcome": "accepted_after_petition",
+      "petition_department": "Biology (KSAS)"
+    },
+    {
+      "uci_courses": ["BIO SCI 99 Molecular Biology (4.0 q, B+)"],
+      "jhu_award": { "type": "direct", "course": "AS.020.304 Molecular Biology", "credits": 2.7, "area": "N" },
+      "outcome": "accepted_after_petition",
+      "petition_department": "Biology (KSAS)"
+    },
+    {
+      "uci_courses": ["PHYSICS 3A Basic Physics I (4.0 q, A-)"],
+      "jhu_award": { "type": "none", "course": null, "credits": 0, "area": null },
+      "outcome": "petition_pending",
+      "petition_department": "Physics (KSAS)",
+      "notes": "Student enrolled in AS.171.103 Gen Phys I-Bioscience Majors + AS.173.111 Lab for Fall 2026 as fallback while petition is pending"
+    },
+    {
+      "uci_courses": ["CHEM 51LB Org Chem Lab (3.0 q, A)", "CHEM 51LC Org Chem Lab (3.0 q, A)"],
+      "jhu_award": { "type": "none", "course": null, "credits": 0, "area": null },
+      "outcome": "petition_pending",
+      "petition_department": "Chemistry (KSAS)",
+      "notes": "Lab courses are the hardest category — departments protect lab requirements"
+    },
+    {
+      "uci_courses": ["BIO SCI 2A Freshman Seminar (2.0 q, P)"],
+      "jhu_award": { "type": "none", "course": null, "credits": 0, "area": null },
+      "outcome": "rejected",
+      "rejection_reason": "Pass/No-Pass grade + freshman-seminar type course"
+    },
+    {
+      "uci_courses": ["BIO SCI 2B Biosci Fundamentals (1.0 q, P)"],
+      "jhu_award": { "type": "none", "course": null, "credits": 0, "area": null },
+      "outcome": "rejected",
+      "rejection_reason": "Pass/No-Pass grade + orientation-type course"
+    },
+    {
+      "uci_courses": ["BIO SCI 199 Synthetic Biology (3.0 q, A) x3 quarters"],
+      "jhu_award": { "type": "none", "course": null, "credits": 0, "area": null },
+      "outcome": "rejected",
+      "rejection_reason": "Independent research / 199-type units do not transfer (9.0 q units lost — largest single loss)"
+    },
+    {
+      "uci_courses": ["BME 3 Treating Diabetes (4.0 q, A)"],
+      "jhu_award": { "type": "none", "course": null, "credits": 0, "area": null },
+      "outcome": "rejected",
+      "rejection_reason": "Topical/intro engineering course with no JHU match"
+    },
+    {
+      "uci_courses": ["INTL ST 1 Intro to Global Studies (4.0 q, A)"],
+      "jhu_award": { "type": "none", "course": null, "credits": 0, "area": null },
+      "outcome": "rejected",
+      "rejection_reason": "No match granted despite letter grade A — surprising rejection worth flagging in model"
+    },
+    {
+      "uci_courses": ["PHRMSCI 42 Life 101 (2.0 q, P)"],
+      "jhu_award": { "type": "none", "course": null, "credits": 0, "area": null },
+      "outcome": "rejected",
+      "rejection_reason": "Pass/No-Pass grade + life-skills course"
+    },
+    {
+      "uci_courses": ["AP credits: Environmental Sci, Biology, Calc AB, Calc BC, Statistics, Chemistry, World History (40.0 q units at UCI)"],
+      "jhu_award": { "type": "none", "course": null, "credits": 0, "area": null },
+      "outcome": "not_submitted_by_choice",
+      "rejection_reason": null,
+      "notes": "Student deliberately did NOT submit AP scores to JHU: the 60-credit non-residency cap would be partially consumed by AP credit, and UCI coursework is worth more toward the major. This is a strategic decision under the cap — the tool should include a credit-selection optimizer, not just per-course predictions"
+    }
+  ],
+  "totals": {
+    "uci_quarter_units_attempted": 108.0,
+    "uci_quarter_units_ap": 40.0,
+    "jhu_semester_credits_granted": 53.6,
+    "by_bucket_semester_credits": {
+      "auto_accepted_direct": 22.7,
+      "auto_accepted_generic_TR": 16.1,
+      "accepted_after_petition": 14.8,
+      "petition_pending_potential": 6.7,
+      "rejected_lost_equivalent": 14.7
+    },
+    "jhu_residency_note": "Only 60 of 120 credits can come from outside JHU; student shows 53.6 non-residency applied, near the cap"
+  },
+  "model_signals_learned": [
+    "P/NP grade -> near-certain rejection",
+    "Independent research / x99 units -> rejection",
+    "Freshman seminars, orientation, life-skills courses -> rejection",
+    "Standard STEM sequences (gen chem, orgo, calc) -> auto direct equivalent; 3-quarter sequence maps to 2-semester sequence",
+    "Courses in the student's major department -> require department review = the 'bargainable' bucket",
+    "Lab courses -> hardest category; expect generic credit at best, petition often required",
+    "No JHU catalog match but real academic content -> generic TR credit (counts toward 120 but not specific requirements)",
+    "Minimum transfer grade appears to be C (a C in Orgo 51C transferred)",
+    "Credit conversion is usually x2/3 but direct equivalents sometimes granted at JHU course value — do not hardcode",
+    "Generic TR credit vs direct equivalent distinction matters for MAJOR progress, not just total credits — a tool must model both"
+  ]
+}

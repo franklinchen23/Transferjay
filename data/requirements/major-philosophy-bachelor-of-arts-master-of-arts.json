@@ -1,0 +1,53 @@
+{
+  "schema_version": 2,
+  "program": "Philosophy, Bachelor of Arts/Master of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2025-26",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Program Requirements (admission to the BA/MA program)",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Student must already be a declared philosophy major before applying to the BA/MA program.",
+        "Application window: spring term of the junior year, or any time during the senior year.",
+        "Automatic admission if the student meets the BA honors thesis qualification (overall GPA of 3.0 and philosophy GPA of 3.5); others may be admitted on a case-by-case basis."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Apply through the Krieger online graduate application, selecting the 'Combined Graduate Student' option; unofficial transcripts must be uploaded. Interested students should contact the department chair, Professor Steven Gross. No departmental financial aid is available for BA/MA students, but those whose MA-level studies extend into a fifth year receive a 50% tuition discount in that fifth year."
+    },
+    {
+      "name": "MA course requirement (accelerated BA/MA)",
+      "rule": "choose_n_courses",
+      "n": 8,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "In the combined BA/MA program, the MA requires eight additional courses (rather than the ten required for PhD students earning an MA in the course of their studies), because two 400-level courses taken as part of the BA also count toward the MA.",
+        "The requirements for the BA and for the MA themselves remain unchanged from the standalone degrees."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "This catalogue page does not enumerate specific MA courses or the individual BA course requirements; the eight additional courses are graduate-level Philosophy courses defined in the Philosophy Graduate Student Handbook (https://philosophy.jhu.edu/graduate/graduate-requirements/). The standalone Philosophy BA requirements live on the separate Philosophy BA catalogue page."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Automatic admission to the BA/MA program requires an overall GPA of 3.0 and a philosophy GPA of 3.5 (the same threshold as the BA honors thesis qualification). Students who do not meet this threshold may be admitted on a case-by-case basis.",
+  "double_count_policy": "Two 400-level courses taken as part of the BA may also be counted toward the MA. As a result, the MA portion of the combined program requires only eight additional courses instead of ten.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/philosophy/philosophy-bachelor-arts-master/",
+  "retrieved": "2026-07-21",
+  "confidence": "medium",
+  "extraction_issues": [
+    "This combined BA/MA catalogue page contains NO course-by-course requirement tables and no total-credit count. Both the 'Overview' and 'Requirements' tabs describe the program in prose only, so no course codes/titles/credits could be transcribed (n_courses_listed = 0) and requirement-group 'slots' arrays are empty.",
+    "total_credits_required and total_credits_max are null because the page states the BA and MA requirements 'remain unchanged' but does not restate them numerically. The full BA curriculum is on the separate Philosophy (BA) catalogue page; the MA course list is in the Philosophy Graduate Student Handbook (external to the e-catalogue).",
+    "degree is recorded as 'BA' because the schema enum offers no combined BA/MA value; this is actually a combined Bachelor of Arts / Master of Arts program (the MA component is not representable in the degree enum).",
+    "catalog_year recorded as '2025-26' because the live page's Print/PDF options reference the '2025-2026 Johns Hopkins University Academic Catalogue'; the extraction template's placeholder value was '2026-27'. The 2026-2027 edition does not appear to be published on the e-catalogue as of the 2026-07-21 retrieval date.",
+    "The 'MA requires eight additional courses' fact was modeled as a requirement group with rule 'choose_n_courses' and n=8, but the eight courses are not individually specified on this page, so slots are empty and pool_tag is null.",
+    "offered_terms_known is empty because no course-level term offerings are listed on this page."
+  ]
+}

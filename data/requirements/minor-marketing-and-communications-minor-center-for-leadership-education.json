@@ -1,0 +1,63 @@
+{
+  "program": "Marketing and Communications, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": 21,
+  "requirement_groups": [
+    {
+      "name": "Core Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "EN.660.105", "title": "Foundations of American Enterprise", "credits": 3 },
+        { "code": "EN.660.203", "title": "Financial Accounting", "credits": 3 },
+        { "code": "EN.660.207", "title": "Reasoning with Data", "credits": null },
+        { "code": "EN.660.250", "title": "Identifying and Capturing Markets", "credits": 3 },
+        { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 },
+        { "code": "EN.661.250", "title": "Oral Presentations", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 12 credits. Two either/or pairs: EN.660.203 Financial Accounting OR EN.660.207 Reasoning with Data; EN.661.110 Professional Writing and Ethics OR EN.661.250 Oral Presentations. The catalogue lists credits only on the first course of each or-pair; the alternative rows show no credit value (recorded as null here)."
+    },
+    {
+      "name": "Upper-Level Electives",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [
+        { "code": "EN.660.322", "title": "Decision Analytics", "credits": 3 },
+        { "code": "EN.661.228", "title": "Improvisational Techniques for Communication", "credits": 3 },
+        { "code": "EN.661.306", "title": "Special Topics in Professional Writing: Freelance Travel Writing", "credits": 3 },
+        { "code": "EN.661.315", "title": "Culture of the Engineering Profession", "credits": 3 },
+        { "code": "EN.661.355", "title": "Special Topics in Professional Writing: Blogging about Food and Culture", "credits": 3 },
+        { "code": "EN.661.361", "title": "Crisis Communications", "credits": 3 },
+        { "code": "EN.661.370", "title": "Storytelling with Data", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete two courses from the list (total 6 credits). Footnote: additional capstone courses may be taken in lieu of Upper-Level Elective. Newly approved courses for Upper-Level Electives may be applied retroactively to satisfy requirements in prior catalogue years."
+    },
+    {
+      "name": "Capstone Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "EN.660.420", "title": "Strategic Case Analysis", "credits": 3 },
+        { "code": "EN.660.450", "title": "Advertising & Integrated Marketing Communication", "credits": 3 },
+        { "code": "EN.660.453", "title": "Digital/Social Media & Analytics", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete one course from the list (total 3 credits). Footnote: additional capstone courses may be taken in lieu of Upper-Level Elective. Newly approved courses for Capstone Courses may be applied retroactively to satisfy requirements in prior catalogue years."
+    }
+  ],
+  "gpa_rules": "Grades of C- or higher are required. A maximum of one Satisfactory/Unsatisfactory (S/U) grade may be applied to the Core Courses, Upper-Level Electives, or Capstone Course requirements.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/leadership-education/marketing-communications/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue's or-alternative rows (EN.660.207 Reasoning with Data, EN.661.250 Oral Presentations) display no credit value of their own; credits transcribed as null for those rows rather than assumed.",
+    "Requirements shown apply to students entering JHU as degree-seeking students in Fall 2026; earlier cohorts are directed to archived catalogues.",
+    "No transfer-credit or double-counting policy is stated on the program page; those fields are null.",
+    "Output directory 'undefined' was created literally as specified by the task instructions."
+  ]
+}

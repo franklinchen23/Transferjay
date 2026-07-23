@@ -1,0 +1,103 @@
+{
+  "program": "Environmental Sciences, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": 14,
+  "requirement_groups": [
+    {
+      "name": "Minor Prerequisites: Mathematics",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+        { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of Minor Prerequisites. Grades of C- or higher are required; no Satisfactory/Unsatisfactory (S/U) grade will be accepted. Mathematics prerequisite total is 12 credits including the additional math course group below."
+    },
+    {
+      "name": "Minor Prerequisites: Mathematics - One additional math course from the following",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.110.201", "title": "Linear Algebra", "credits": null },
+        { "code": "AS.110.212", "title": "Honors Linear Algebra", "credits": null },
+        { "code": "AS.110.202", "title": "Calculus III", "credits": null },
+        { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null },
+        { "code": "AS.110.302", "title": "Differential Equations and Applications", "credits": null },
+        { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue lists this requirement line as 4 credits; individual option rows show no per-course credit. Options are paired as alternatives: AS.110.201 or AS.110.212; AS.110.202 or AS.110.211."
+    },
+    {
+      "name": "Minor Prerequisites: Basic Sciences",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.020.151", "title": "General Biology I", "credits": 3 },
+        { "code": "EN.570.201", "title": "Environmental Biology and Ecology", "credits": null },
+        { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+        { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 },
+        { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 },
+        { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": 1 },
+        { "code": "AS.030.205", "title": "Introductory Organic Chemistry I", "credits": 4 },
+        { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+        { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null },
+        { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total 20 credits. Alternatives: AS.020.151 or EN.570.201 (footnote 1: an additional Biology course may be accepted with approval from the department); AS.171.101 or AS.171.107. Footnote 2: students who have exam credits for Chemistry I and the lab must take AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab rather than AS.030.102 Introductory Chemistry II and AS.030.106 Introductory Chemistry Laboratory II. Grades of C- or higher required; no S/U grades accepted."
+    },
+    {
+      "name": "Introductory Courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [
+        { "code": "AS.270.220", "title": "The Dynamic Earth: An Introduction to Geology", "credits": 3 },
+        { "code": "AS.270.221", "title": "The Dynamic Earth Laboratory", "credits": 2 },
+        { "code": "EN.570.239", "title": "Environmental Engineering Chemistry - Current and Emerging Topics", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete two courses from the following. Total Credits 5-6. Part of Minor Requirements: the minor requires 5 courses and at least 14 credits; grades of C- or higher required; no S/U grades accepted."
+    },
+    {
+      "name": "Upper-Level Courses",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [
+        { "code": "AS.270.311", "title": "Geobiology", "credits": 3 },
+        { "code": "AS.270.350", "title": "Sedimentary Geology", "credits": 4 },
+        { "code": "EN.570.303", "title": "Environmental Engineering Principles and Applications", "credits": 3 },
+        { "code": "EN.570.350", "title": "Environmental Hazards and Health Risks", "credits": 3 },
+        { "code": "EN.570.353", "title": "Hydrology", "credits": 3 },
+        { "code": "EN.570.411", "title": "Engineering Microbiology", "credits": 3 },
+        { "code": "EN.570.415", "title": "Current Trends in Environmental Microbiology", "credits": 3 },
+        { "code": "EN.570.441", "title": "Environmental Inorganic Chemistry", "credits": 3 },
+        { "code": "EN.570.442", "title": "Environmental and Analytical Organic Chemistry", "credits": 3 },
+        { "code": "EN.570.443", "title": "Aquatic and Biofluid Chemistry", "credits": 3 },
+        { "code": "EN.570.445", "title": "Physical and Chemical Processes I", "credits": 3 },
+        { "code": "EN.570.491", "title": "Hazardous Waste Engineering and Management", "credits": 3 },
+        { "code": "EN.575.706", "title": "Biological Processes for Water & Wastewater Treatment", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete three courses from the following. Total Credits 9-10. A 600-level version of a 400-level course may be substituted to satisfy the requirement without the need for an exception."
+    }
+  ],
+  "gpa_rules": "Grades of C- or higher are required. No Satisfactory/Unsatisfactory (S/U) grade will be accepted. (Stated for both the minor prerequisites and the minor requirements.)",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/environmental-health-engineering/environmental-sciences-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "total_credits_required is set to 14 per the catalogue statement 'The minor in Environmental Studies requires 5 courses and at least 14 credits' — this covers only the Introductory + Upper-Level minor courses (5-6 + 9-10 credits), not the Mathematics (12 credits) and Basic Sciences (20 credits) minor prerequisites.",
+    "The Minor Requirements sentence says 'The minor in Environmental Studies' although the program is titled Environmental Sciences, Minor — transcribed as an apparent catalogue typo, noted here rather than altered in interpretation.",
+    "Credits for alternative ('or') course rows (EN.570.201, AS.171.107) and for the individual additional-math options are blank in the catalogue tables; the additional-math requirement line itself is listed as 4 credits.",
+    "AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab appears only in footnote 2 as a substitution for students with Chemistry I exam credit and is recorded in the Basic Sciences group notes, not as a course row.",
+    "Introductory Courses group: the catalogue says 'Complete two courses from the following' with only three options listed (AS.270.220, AS.270.221, EN.570.239); total credits shown as 5-6.",
+    "The requirements text states it applies to students entering JHU as degree-seeking students in Fall 2026; the page footer identifies the 2025-2026 JHU Academic Catalogue.",
+    "No transfer credit policy and no double-counting policy are stated on the page; those fields are null.",
+    "File written to the literal 'undefined/' directory as instructed by the task (the orchestrator-supplied output directory resolved to the string 'undefined')."
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "schema_version": 2,
+  "program": "Neuroscience, Bachelor of Science",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BS",
+  "catalog_year": "2025-26",
+  "total_credits_required": 66.5,
+  "total_credits_max": 81.5,
+  "requirement_groups": [
+    {
+      "name": "Neuroscience Sequence",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.050.203", "title": "Neuroscience: Cognitive", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.080.250", "title": "Neuroscience Laboratory", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.080.305", "title": "Neuroscience: Cellular and Systems I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.080.306", "title": "Neuroscience: Cellular and Systems II", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "AS.080.250 Neuroscience Laboratory can be taken any time after completing AS.200.141 Foundations of Brain, Behavior and Cognition or AS.080.305 & AS.080.306",
+        "AS.080.305 and AS.080.306 can be taken in the second or third year"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Either AS.200.141 or AS.050.105 satisfies the prerequisite for AS.080.305; AS.200.141 also satisfies the prerequisite for AS.080.250."
+    },
+    {
+      "name": "First-Year Foundation Course (from General Information)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.200.141", "title": "Foundations of Brain, Behavior and Cognition", "credits": null },
+          "alternatives": [
+            { "code": "AS.050.105", "title": "Introduction to Cognitive Neuropsychology", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Taken in the freshman year",
+        "Either course satisfies the prerequisite for AS.080.305 Neuroscience: Cellular and Systems I",
+        "AS.200.141 Foundations of Brain, Behavior and Cognition also satisfies the prerequisite for AS.080.250 Neuroscience Laboratory"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Stated in the 'General Information' section of the catalogue page rather than in the main course-list table; credits not stated on this page."
+    },
+    {
+      "name": "Writing and Communication Requirement in the Major (for students entering JHU fall 2024 and later)",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": "FA#1",
+      "sub_constraints": [
+        "The required two semesters of AS.080.499 Scientific Communication and Mentoring satisfy 3 of the 6 credits",
+        "The remaining 3 credits can be satisfied by taking one of the advanced courses designated with the FA#1 tag; see specific course offerings on the neuroscience website"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "6 credits of Writing and Communication foundational ability (FA#1) courses must be taken within the major."
+    },
+    {
+      "name": "Mathematics, Statistics, and Science Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.310", "title": "Probability & Statistics for the Physical Sciences & Engineering", "credits": null },
+            { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": null },
+            { "code": "AS.280.345", "title": "Public Health Biostatistics", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.110.107", "title": "Calculus II (For Biological and Social Science)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": null },
+            { "code": "AS.110.113", "title": "Honors Single Variable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.101 & AS.030.105", "title": "Introductory Chemistry I and Introductory Chemistry Laboratory I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.102 & AS.030.106", "title": "Introductory Chemistry II and Introductory Chemistry Laboratory II", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.205", "title": "Introductory Organic Chemistry I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.103", "title": "General Physics I for Biological Science Majors", "credits": null },
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.104", "title": "General Physics/Biology Majors II", "credits": null },
+            { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Students interested in attending medical school will need a second semester of organic chemistry with its corresponding laboratory and biochemistry to meet medical school admission requirements; these are NOT major requirements."
+    },
+    {
+      "name": "Biology Sequence",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.020.151 & AS.020.153", "title": "General Biology I and General Biology Laboratory I", "credits": null },
+          "alternatives": [
+            { "code": "AS.020.152 & AS.020.154", "title": "General Biology II and General Biology Lab II", "credits": null },
+            { "code": "AS.020.303 & AS.250.253", "title": "Genetics and Protein Engineering and Biochemistry Lab", "credits": null },
+            { "code": "AS.020.303 & AS.020.315", "title": "Genetics and Biochemistry Project lab", "credits": null },
+            { "code": "AS.020.303 & AS.020.340", "title": "Genetics and Developmental Genetics Lab", "credits": null },
+            { "code": "AS.020.305 & AS.250.253", "title": "Biochemistry and Protein Engineering and Biochemistry Lab", "credits": null },
+            { "code": "AS.020.305 & AS.020.315", "title": "Biochemistry and Biochemistry Project lab", "credits": null },
+            { "code": "AS.250.315 & AS.250.253", "title": "Biochemistry I and Protein Engineering and Biochemistry Lab", "credits": null },
+            { "code": "AS.250.315 & AS.020.315", "title": "Biochemistry I and Biochemistry Project lab", "credits": null },
+            { "code": "AS.020.306 & AS.020.316", "title": "Cell Biology and Cell Biology Lab", "credits": null },
+            { "code": "AS.020.374 & AS.020.377", "title": "Comparative Physiology and Comparative Physiology Lab", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Catalogue lists this requirement ('Select one biology course with lab from the following') as 6-8 credits",
+        "For students with Biology credit from an exam (e.g., AP, IB, GCE), exam credit may not be used towards this requirement; students must take at least one biology course and its lab at JHU",
+        "Students who elect to take General Biology I or II with its lab will lose the corresponding exam credits",
+        "If pursuing the Cellular and Molecular Neuroscience focus area, AS.020.306 and AS.020.316 must be selected as the required biology course with lab"
+      ],
+      "allows_transfer_credit": false,
+      "notes": "Footnote 3: AS.020.340 Developmental Genetics Lab may also be used for the Genetics lab requirement and may have seats during the fall semester only for Neuroscience majors; AS.250.253 or AS.020.315 can be taken in either fall or spring. Footnote 2: students planning to take the MCAT who are unsure of their biology background should consult the Office of Pre-Professional Advising and consider taking General Biology I and II with the associated labs."
+    },
+    {
+      "name": "Advanced Neuroscience Elective Courses and Focus Area",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "slots": [],
+      "pool_tag": "NEUR-CM / NEUR-CG / NEUR-CP / NEUR-ST",
+      "sub_constraints": [
+        "Nine credits of 300-level or higher approved courses from one of four focus areas: systems neuroscience (NEUR-ST), cognitive neuroscience (NEUR-CG), computational neuroscience (NEUR-CP), or cellular and molecular neuroscience (NEUR-CM)",
+        "Three credits of 300-level or higher approved course outside of the focus area selected above",
+        "Approved courses fulfilling this requirement are found on the neuroscience website or in the schedule of classes where they can be identified by their POS-Tag",
+        "If pursuing the Cellular and Molecular Neuroscience focus area, AS.020.306 and AS.020.316 must be selected as the required biology course with lab (see Biology Sequence)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "If pursuing the Computational Neuroscience focus area, additional required courses apply — see the 'Computational Neuroscience Focus Area Additional Requirements (conditional)' group."
+    },
+    {
+      "name": "Computational Neuroscience Focus Area Additional Requirements (conditional)",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.291", "title": null, "credits": null },
+          "alternatives": [
+            { "code": "AS.110.201/212 & AS.110.302", "title": null, "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.250.205", "title": null, "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Applies ONLY if pursuing the Computational Neuroscience focus area",
+        "EN.553.291 may be replaced by the combination of AS.110.201 (or AS.110.212) and AS.110.302",
+        "These courses are required in addition to the 12 credits in advanced courses required for the focus area",
+        "Catalogue lists this conditional row as 0-11 credits"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'If pursuing the Computational Neuroscience focus area, EN.553.291 (or the combo of AS.110.201/212 and AS.110.302) and AS.250.205 are required in addition to the 12 credits in advanced courses required for the focus area.' Course titles for these codes are not given on the page."
+    },
+    {
+      "name": "Neuroscience Research and Scientific Communication & Mentoring",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.080.541", "title": "Research Neuroscience – Neuroscience Majors", "credits": 1 },
+          "alternatives": [
+            { "code": "AS.080.544", "title": "Research Neuroscience – Neuroscience Majors", "credits": null },
+            { "code": "AS.080.531", "title": "Research Neuroscience-Freshmen", "credits": null },
+            { "code": "AS.080.534", "title": "Neuroscience Research- Freshmen", "credits": null },
+            { "code": "AS.080.555", "title": "Neuroscience DUS Approved Research", "credits": null },
+            { "code": "AS.080.592", "title": "Research Neuroscience – Freshmen", "credits": null },
+            { "code": "AS.080.594", "title": "Research Neuroscience – Neuroscience Majors", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.080.499", "title": "Scientific Communication and Mentoring", "credits": 1.5 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "6 credits of neuroscience research required in total; research can be completed in 1 to 3 credits per term (catalogue row lists 1-3 credits)",
+        "Research must be conducted in one of the neuroscience laboratories participating in the program",
+        "Students must register for two semesters of AS.080.499 Scientific Communication and Mentoring (1.5 credits each)",
+        "Students are strongly encouraged to only take Scientific Communication and Mentoring when they are either actively involved in research or have completed at least three credits of research"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The main course list shows 'AS.080.541 or AS.080.544'; footnote 4 expands the acceptable research courses to AS.080.531, AS.080.534, AS.080.541, AS.080.544, AS.080.555, AS.080.592, and AS.080.594. The two semesters of AS.080.499 also satisfy 3 of the 6 credits of the Writing and Communication (FA#1) requirement."
+    }
+  ],
+  "offered_terms_known": {
+    "AS.050.203": "Spring",
+    "AS.080.250": "Fall and Spring",
+    "AS.080.305": "Fall",
+    "AS.080.306": "Spring",
+    "AS.250.253": "Fall and Spring",
+    "AS.020.315": "Fall and Spring",
+    "AS.020.340": "Fall"
+  },
+  "gpa_rules": "To apply towards the major, all courses must be taken for a letter grade and a grade of C- or better is required. Honors in the Major (students entering JHU Fall 2022 and beyond): earn a GPA of 3.8 or better in major requirements, earn 6 credits of required research (overlaps with major requirements), present research findings at the REAL Showcase, and receive a recommendation from the research mentor. Neuroscience Undergraduate Honors Thesis: maintain a minimum 3.5 GPA in all required courses for the Neuroscience major, earn 9 credits of Independent Research by graduation, write and orally defend a thesis by mid-April of the graduation year, present at the REAL Showcase, and attend the weekly Honors Thesis Seminar (AS.080.599) in the spring of the graduation year.",
+  "double_count_policy": "No cross-major/minor double-counting policy is stated on this page. Within the major: the required two semesters of AS.080.499 double-count toward the 6-credit Writing and Communication (FA#1) requirement, and the 6 credits of research required for Honors in the Major overlap with the major's research requirement.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/neuroscience/neuroscience-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The live catalogue page identifies itself as the '2025-2026 JHU Academic Catalogue' (page footer/print block), not 2026-27; catalog_year is recorded as 2025-26 to match what was actually fetched.",
+    "The Biology Sequence 'Select one biology course with lab' row lists 6-8 credits even though some listed pairings (e.g., General Biology I + lab) appear to total about 4 credits; the catalogue value is transcribed as-is in sub_constraints and per-combination credits are left null since the page does not state them.",
+    "Lecture-and-lab pairs printed as a single catalogue row (e.g., 'AS.030.101 & AS.030.105') are represented as one slot with both codes joined by ' & '.",
+    "The 'AS.020.303 & AS.020.340' biology combination is derived from footnote 3, which allows AS.020.340 Developmental Genetics Lab to be used for the Genetics lab requirement; likewise the 'or AS.020.315' lab substitution printed under the Genetics, Biochemistry, and Biochemistry I rows is expanded into explicit combination alternatives.",
+    "Titles and credits for EN.553.291, AS.110.201, AS.110.212, AS.110.302, and AS.250.205 (Computational Neuroscience conditional requirements) are not given on the page; titles left null. The catalogue prints the alternative combo as 'AS.110.201/212 and AS.110.302'.",
+    "Credits for AS.200.141 and AS.050.105 (first-year foundation course) are not stated on the requirements page; left null.",
+    "AS.080.541/AS.080.544 research is listed at 1-3 credits per term with 6 credits required in total; slot credits recorded as 1 (lower bound) with the range captured in sub_constraints.",
+    "The Computational Neuroscience conditional row is listed as 0-11 credits in the catalogue; it is represented as a separate conditional requirement group, which is why total_credits ranges 66.5-81.5.",
+    "The Advanced Neuroscience Elective courses are defined by POS-Tags (NEUR-CM, NEUR-CG, NEUR-CP, NEUR-ST) rather than an enumerated course list on this page, so that group has no slots."
+  ]
+}

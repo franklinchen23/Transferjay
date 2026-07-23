@@ -1,0 +1,50 @@
+{
+  "program": "Visual Arts, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 18,
+  "requirement_groups": [
+    {
+      "name": "Core Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.371.131", "title": "Foundation Drawing", "credits": 3 },
+        { "code": "AS.371.152", "title": "Digital Photography I", "credits": 3 },
+        { "code": "AS.371.133", "title": "Oil Painting I", "credits": 3 },
+        { "code": "AS.371.126", "title": "Fiber Art and the String Revolution", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "One core course required in addition to five 3-credit or equivalent visual arts courses. The core course can be waived under special circumstances with the approval of a student's art faculty mentor; however, the student must then take an additional elective to ensure the completion of at least six 3-credit visual arts courses (unless one independent study of at least 2 credits is allowed)."
+    },
+    {
+      "name": "Art History Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "One 3-credit art history course is required. Catalogue course list wording: 'One course in history of art or cross-listed with history of art' (3-4 credits)."
+    },
+    {
+      "name": "Visual Arts Electives",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "Four additional visual arts courses (AS.371.xxx), 12 credits. At least three of the required courses for the minor must be taken through the Program of Visual Arts at JHU. Students may take courses for the minor at JHU-affiliated institutions, such as MICA, or through an approved study-abroad program. Under special circumstances, with the director's approval, one 2-credit independent study course in the visual arts may be counted toward the minor, provided it is taken after the completion of one core course and a Visual Arts Elective course. Students may focus on studio art, fiber art, digital and analog photography courses, or any combination of offerings. Each student's complete program of study must be approved by their assigned Art Faculty Mentor."
+    }
+  ],
+  "gpa_rules": "All courses must be taken for a letter grade (cannot be graded as S/U), and students must receive a grade of C- or better to apply the course towards the minor.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/art-workships/visual-arts-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Total credits stated as a range of 18-19 in the catalogue course list (the art history course may be 3-4 credits); total_credits_required recorded as the minimum, 18.",
+    "Credits for the alternative core courses (AS.371.152, AS.371.133, AS.371.126) are not printed on their 'or' rows in the course-list table; 3 credits assigned per the table's first-row value and the catalogue text calling them 3-credit core courses.",
+    "The bullet text says 'Minors are required to complete five 3-credit or equivalent visual arts courses in addition to one core course', while the course-list table shows core (3) + art history (3-4) + four electives (12) = 18-19 credits (i.e., five visual arts courses plus one art history course). The table structure was used; the footnote's phrase 'at least six 3-credit visual arts courses' when the core is waived suggests the six-course total includes the core slot.",
+    "The Art History and Visual Arts Electives groups list no specific course codes in the catalogue; courses arrays left empty per source.",
+    "Program-wide residency rule (at least three required courses through the Program of Visual Arts at JHU) and affiliate/study-abroad allowance apply to the whole minor, not just electives; recorded in the Electives group notes."
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "schema_version": 2,
+  "program": "Italian, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 28,
+  "total_credits_max": 32,
+  "requirement_groups": [
+    {
+      "name": "Option 1: Foundational Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.151", "title": "Italian Elements I", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.152", "title": "Italian Elements II", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.251", "title": "Intermediate Italian I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.252", "title": "Intermediate Italian II", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Italian Elements I and II and Intermediate I and II may be waived through appropriate proctored placement exam scores; the Italian placement exam does not grant credits"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Option 1 is the regular linguistic track (32 total credits). A student completes exactly one of Option 1, Option 2, or Option 3."
+    },
+    {
+      "name": "Option 1: Upper-level Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.351", "title": "Advanced Italian I", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "Equivalent credits at the 300 or 400 level (211.3xx-4xx with POS-Tag MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.3xx-4xx) — only for students placing out of Advanced Italian I", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.210.352", "title": "Advanced Italian II", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "Equivalent credits at the 300 or 400 level (211.3xx-4xx with POS-Tag MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.3xx-4xx) — only for students placing out of Advanced Italian II", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": null, "title": "One premodern Italian literature course at 300-level or above (POS Tag: MLL-PITAL)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One modern Italian literature or cinema course at 300-level or above (POS Tag: MLL-MITAL)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One course at 300-level or above (211.3xx-4xx with POS TAG MLL-ITAL, or 214.3xx-4xx)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One course (211.2xx-4xx with POS Tag MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.2xx-4xx) in the Italian program", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "A course in other departments with prior DUS/Section Head approval", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 15 credits counting toward the major must be taken at the 300 or 400 level",
+        "At least two upper-level courses with the POS-Tag MLL-PITAL or MLL-MITAL at the 300 or 400 level must be taken in the Department of Modern Languages and Literatures"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Option 1 total: 32 credits."
+    },
+    {
+      "name": "Option 2: Foundational Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.175", "title": "Accelerated Italian for Advanced Speakers of other Romance Languages", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.176", "title": "Accelerated Italian for Advanced Speakers of other Romance Languages II", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One course (211.2xx-4xx with POS-Tag MLL-ITAL or 214.2xx-4xx) in the Italian program", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "A course in other departments with prior DUS/Section Head approval", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Option 2 is the accelerated linguistic track (29 total credits). A student completes exactly one of Option 1, Option 2, or Option 3."
+    },
+    {
+      "name": "Option 2: Upper-level Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.351", "title": "Advanced Italian I", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "Equivalent credits at the 300 or 400 level (211.3xx-4xx with POS-Tag MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.3xx-4xx) — only for students placing out of Advanced Italian I", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.210.352", "title": "Advanced Italian II", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "Equivalent credits at the 300 or 400 level (211.3xx-4xx with POS-Tag MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.3xx-4xx) — only for students placing out of Advanced Italian II", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": null, "title": "One premodern Italian literature course at 300-level or above (POS Tag: MLL-PITAL)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One modern Italian literature or cinema course at 300-level or above (POS Tag: MLL-MITAL)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One course at 300-level or above (211.3xx-4xx with POS Tag MLL-ITAL, or 214.3xx-4xx)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One course at 300-level or above (211.3xx-4xx with POS Tag MLL-ITAL, or 214.3xx-4xx)", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 15 credits counting toward the major must be taken at the 300 or 400 level",
+        "At least two upper-level courses with the POS-Tag MLL-PITAL or MLL-MITAL at the 300 or 400 level must be taken in the Department of Modern Languages and Literatures"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Option 2 total: 29 credits. The two '211.3xx-4xx with POS Tag MLL-ITAL, or 214.3xx-4xx' slots are distinct courses."
+    },
+    {
+      "name": "Option 3: Foundational Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.175", "title": "Accelerated Italian for Advanced Speakers of other Romance Languages", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.251", "title": "Intermediate Italian I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.210.252", "title": "Intermediate Italian II", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Option 3 is a mixed accelerated/regular track (28 total credits). A student completes exactly one of Option 1, Option 2, or Option 3."
+    },
+    {
+      "name": "Option 3: Upper-level Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.351", "title": "Advanced Italian I", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "Equivalent credits at the 300 or 400 level (211.3xx-4xx with POS-Tag MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.3xx-4xx) — only for students placing out of Advanced Italian I", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.210.352", "title": "Advanced Italian II", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "Equivalent credits at the 300 or 400 level (211.3xx-4xx with POS-Tag MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.3xx-4xx) — only for students placing out of Advanced Italian II", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": null, "title": "One premodern Italian literature course at 300-level or above (POS Tag: MLL-PITAL)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One modern Italian literature or cinema course at 300-level or above (POS Tag: MLL-MITAL)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One course at 300-level or above (211.3xx-4xx with POS-Tag MLL-ITAL, or 214.3xx-4xx)", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": null, "title": "One course (211.2xx-4xx with POS-Tag MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.2xx-4xx) in the Italian program", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "A course in other departments with prior DUS/Section Head approval", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 15 credits counting toward the major must be taken at the 300 or 400 level",
+        "At least two upper-level courses with the POS-Tag MLL-PITAL or MLL-MITAL at the 300 or 400 level must be taken in the Department of Modern Languages and Literatures"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Option 3 total: 28 credits."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [
+        {
+          "primary": { "code": "AS.210.351", "title": "Advanced Italian I", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "Other elective courses for the major carrying the Writing and Communication Foundational Ability, if needed", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.210.352", "title": "Advanced Italian II", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "Other elective courses for the major carrying the Writing and Communication Foundational Ability, if needed", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must complete at least 6 credits of Writing and Communication Foundational Ability coursework in one major"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Overlay requirement, not additional credits: fulfilled by completing Advanced Italian I and Advanced Italian II or, if needed, other elective courses for the major."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All major requirements must be completed with a grade of C- or better and may not be taken satisfactory/unsatisfactory. Honors in Italian requires an overall 3.5 GPA and a 3.7 GPA or above in Italian courses.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/modern-languages-literatures/italian-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The major offers three mutually exclusive track options (Option 1: regular, 32 credits; Option 2: accelerated, 29 credits; Option 3: mixed, 28 credits); the schema has no option-choice construct, so each option is modeled as two requirement groups ('Option N: Foundational Courses' and 'Option N: Upper-level Courses') and a student satisfies exactly one option, not all seven groups. total_credits_required=28 is the minimum across options and total_credits_max=32 the maximum.",
+    "Several requirement slots are defined by POS-Tags and course-number ranges (e.g. MLL-PITAL, MLL-MITAL, 211.3xx-4xx with MLL-ITAL, 214.3xx-4xx) rather than specific course codes; these are represented as slots with code=null and the catalogue wording in the title. Group-level pool_tag was left null because groups mix specific courses and multiple tag pools.",
+    "Footnote 1 (Option 1): Italian Elements I/II and Intermediate I/II may be waived through proctored placement exam scores; the placement exam grants no credits, so students who place out presumably need fewer credits than the listed option total — the catalogue does not state a reduced total explicitly.",
+    "Footnote 2 (all options): students placing out of Advanced Italian I and/or II must take an equivalent number of 300/400-level credits (211.3xx-4xx with POS-Tag MLL-ITAL, MLL-MITAL or MLL-PITAL, or 214.3xx-4xx); modeled as a code=null alternative on the AS.210.351/AS.210.352 slots.",
+    "In the Option 2 table, AS.210.175 appears with a superscript '1' footnote marker, but the footnote text only mentions Italian Elements and Intermediate courses; the marker appears to be a catalogue typo and was ignored.",
+    "The sample program of study implies a Fall/Spring sequencing (e.g. AS.210.151 in fall, AS.210.152 in spring) but is explicitly a guideline, so offered_terms_known was left empty rather than inferred.",
+    "Transfer credit rules are not stated on the program page (allows_transfer_credit=null); the page links to the general Requirements for a Bachelor's Degree policy.",
+    "The intro text says the major requires language courses through Advanced Italian I-II 'and four to five additional courses'; the option tables are the authoritative enumeration and were used."
+  ]
+}

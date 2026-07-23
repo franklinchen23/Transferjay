@@ -1,0 +1,46 @@
+{
+  "program": "Classics, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": 36,
+  "requirement_groups": [
+    {
+      "name": "Greek or Latin Language Courses",
+      "rule": "choose_n_courses",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Six Greek or Latin language courses (with at least two courses in each language), 18 credits total. The catalogue does not enumerate specific course codes for this group. A student with prior Latin or Greek proficiency may enroll directly in an intermediate or advanced level course, and the prerequisite lower-level courses may be waived, provided this enrollment is first approved by the Director of Undergraduate Studies, Department Chair, or the faculty member overseeing the course; the student must still take six Greek and/or Latin language courses in the department, but a maximum of two waived courses may be counted toward the six 'Classics electives' required by the major."
+    },
+    {
+      "name": "Classics Electives",
+      "rule": "choose_n_courses",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Six courses offered through the Classics Department or cross-listed in Classics, 18 credits total. Certain courses taken in other departments may count toward the major, if cross-listed, or with the approval of the Director of Undergraduate Studies (DUS). Students are strongly encouraged to complete a course in ancient Greek civilization (usually AS.040.111 Ancient Greek Civilization) and a course in Roman civilization (usually AS.040.103 The Roman Empire or AS.040.104 The Roman Republic: History, Culture, and Afterlife); the sample program lists these at 3 credits each and counts them among the electives. Advanced undergraduates may participate in graduate seminars with approval of the DUS and the professor."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major. For this major, students would be able to fulfill this requirement by selecting 6 credits of elective courses in the major that are designated as Writing and Communications courses (overlaps with the Classics Electives group rather than adding credits)."
+    }
+  ],
+  "gpa_rules": "Students must take all courses for a letter grade and earn a C or better in major requirements.",
+  "double_count_policy": "Not explicitly stated for double-counting across majors/minors. Related rules: certain courses taken in other departments may count toward the major if cross-listed or with DUS approval; the 3 credits of honors thesis research (AS.040.520 Thesis Research) may not be used to fulfill the basic requirements for the Classics BA, which must be met independently of any honors thesis work.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/classics/classics-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue defines both requirement groups by rule ('Six Greek or Latin language courses', 'Six courses offered through the Classics Department or cross-listed in Classics') without enumerating eligible course codes, so the 'courses' arrays are empty; referenced courses (AS.040.111, AS.040.103, AS.040.104, AS.040.520) appear only in notes because they are recommended or honors-related, not individually required.",
+    "Additional major-level constraint not tied to a single group: students must complete at least 15 credits in the major at the 300-level or higher.",
+    "The Writing and Communication requirement is a university foundational-abilities requirement satisfied within the major's electives; it is listed as a separate group here but does not add to the 36-credit total.",
+    "Transfer credit applicability is not addressed on the page, so allows_transfer_credit is null for all groups.",
+    "Honors in Classics (thesis of 15,000-20,000 words plus 3 credits of AS.040.520 Thesis Research in spring of senior year) is optional and excluded from requirement_groups.",
+    "Page footer identifies the 2025-2026 JHU Academic Catalogue edition."
+  ]
+}

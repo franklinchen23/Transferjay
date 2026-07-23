@@ -1,0 +1,720 @@
+{
+  "schema_version": 2,
+  "program": "Chemical and Biomolecular Engineering, Bachelor of Science",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 128,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "University Requirements",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must meet the University requirements and the Whiting School of Engineering requirements (see Requirements for a Bachelor's Degree in the catalogue), as well as the departmental major requirements. University requirements are described elsewhere in the catalogue; no course list is given on this program page."
+    },
+    {
+      "name": "First-Year Seminar or Design Cornerstone Requirement",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.501.124", "title": "FYS: Design Cornerstone", "credits": 2 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Any First-Year Seminar (FYS) or Design Cornerstone course satisfies this; EN.501.124 is the recommended course",
+        "Must be completed with a grade of Satisfactory (S)",
+        "Total Credits: 2-3"
+      ],
+      "allows_transfer_credit": false,
+      "notes": "The first-year seminar requirement is waived for students who transfer into the university after the first year; these students must still complete the minimum number of required credits to graduate."
+    },
+    {
+      "name": "FA1 Writing and Communication: Foundational Course in Writing",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grades of C- or higher required for Foundational Abilities courses; no S/U grades accepted except courses offered S/U-only"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "FA1 Writing and Communication: Writing ePortfolio Assignment",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "FA1.1eP",
+      "sub_constraints": [
+        "Must be assessed as at least Proficient in one or more writing ePortfolio assignments",
+        "Eligible courses are identified in SIS by the EN Foundational Ability tag FA1.1eP"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "This is an ePortfolio assignment assessment requirement, not a distinct course; within the major it is satisfied by courses such as EN.540.301, EN.540.490, EN.540.309/310, and EN.540.315/317."
+    },
+    {
+      "name": "FA1 Writing and Communication: Foundational Course in Oral Communication",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.661.250", "title": "Oral Presentations", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grades of C- or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue lists EN.661.250 as the (single) course that satisfies the oral communication course requirement."
+    },
+    {
+      "name": "FA1 Writing and Communication: Oral Communication ePortfolio Assignment",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "FA1.2eP",
+      "sub_constraints": [
+        "Must be assessed as at least Proficient in one or more oral communication ePortfolio assignments",
+        "Eligible courses are identified in SIS by the EN Foundational Ability tag FA1.2eP"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "ePortfolio assignment assessment requirement; within the major it is satisfied by courses such as EN.540.306, EN.540.309/310, and EN.540.315/317."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning: Calculus I",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required",
+        "Applies to both the FA2 requirement and the ChemBE Mathematics requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning: Calculus II",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C- or higher required",
+        "Applies to both the FA2 requirement and the ChemBE Mathematics requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning: Probability and Statistics",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.540.382", "title": "Statistical Modeling and Analysis with Python", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+            { "code": "EN.560.240", "title": "Uncertainty, Reliability and Decision-making", "credits": 3 },
+            { "code": "EN.553.420", "title": "Probability", "credits": 4 },
+            { "code": "EN.553.430", "title": "Mathematical Statistics", "credits": 4 },
+            { "code": "EN.553.421", "title": "Honors Probability", "credits": null },
+            { "code": "EN.553.431", "title": "Honors Mathematical Statistics", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students may choose either one combined course (EN.540.382, EN.553.311, or EN.560.240) or two separate courses",
+        "Two-separate-courses options are the sequences EN.553.420 & EN.553.430 (8 credits combined) or EN.553.421 & EN.553.431 (8 credits combined); both courses of the chosen sequence must be completed",
+        "Grade of C- or higher required",
+        "The course used here may also count toward the Mathematics credit requirement, if needed"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning: Computing and Data Science",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python (preferred)", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": null },
+            { "code": "EN.500.133", "title": "Bootcamp: Python", "credits": 1 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Alternative option is the pair EN.500.112 & EN.500.133 (4 credits combined); both must be completed if this option is chosen",
+        "The computing course applies to both the FA2 requirement and the ChemBE Core Requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning: Natural Science and Laboratory",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 },
+            { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 },
+            { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": 1 },
+            { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": null },
+            { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": null },
+            { "code": "AS.171.105", "title": "Classical Mechanics I", "credits": null },
+            { "code": "AS.173.115", "title": "Classical Mechanics Laboratory", "credits": null },
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Choose one lecture-and-laboratory pair: AS.030.101 & AS.030.105 (4 credits); AS.030.102 & AS.030.106 (4 credits); AS.171.101 & AS.173.111 (5 credits); AS.171.105 & AS.173.115; or AS.171.107 & AS.173.111",
+        "One natural science lecture and its associated laboratory apply to both the FA2 requirement and the ChemBE Basic Sciences requirement",
+        "Grade of C- or higher required for the pair applied to FA2"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Additional natural science lectures and labs are required for the major; see the Basic Sciences group."
+    },
+    {
+      "name": "FA3 Creative Expression",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA3",
+      "sub_constraints": [
+        "At least three credits must be earned through a course tagged FA3 (EN Foundational Ability tag FA3 in SIS)",
+        "Grades of C- or higher required"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of a combined minimum of 12 credits across FA3 and FA4; see the FA3/FA4 Additional Credits group."
+    },
+    {
+      "name": "FA4 Engagement with Society",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA4",
+      "sub_constraints": [
+        "At least three credits must be earned through a course tagged FA4 (EN Foundational Ability tag FA4 in SIS)",
+        "Grades of C- or higher required"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of a combined minimum of 12 credits across FA3 and FA4; see the FA3/FA4 Additional Credits group."
+    },
+    {
+      "name": "FA3/FA4 Additional Credits",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Six additional credits from any combination of FA3 or FA4 tagged courses, beyond the required 3 credits of FA3 and 3 credits of FA4, for a total of 12 credits in FA3 and FA4"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "FA5 Ethical Reflection: Foundational Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "FA5",
+      "sub_constraints": [
+        "Complete one foundational course in ethical reflection; qualifying courses are identified in SIS by the EN Foundational Ability tag FA5",
+        "Grade of C- or higher required"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "FA5 Ethical Reflection: ePortfolio Assignment",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "FA5eP",
+      "sub_constraints": [
+        "Must be assessed as at least Proficient in one or more ethical reflection ePortfolio assignments",
+        "Eligible courses are identified in SIS by the EN Foundational Ability tag FA5eP"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Within the major, satisfied by courses such as EN.540.490 and EN.540.315/317."
+    },
+    {
+      "name": "FA6 Conceiving of and Realizing Projects",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": "FA6eP",
+      "sub_constraints": [
+        "Must be assessed as at least Proficient in two or more conceiving-of-and-realizing-projects ePortfolio assignments",
+        "Eligible courses are identified in SIS by the EN Foundational Ability tag FA6eP"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Within the major, the Product Design sequence (EN.540.309 & EN.540.310, together = FA6eP Project 2) and Process Design (EN.540.315 or EN.540.317 = FA6eP Project 1) fulfill the two project requirements."
+    },
+    {
+      "name": "Mathematics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.540.205", "title": "Mathematical Methods in ChemBE 1", "credits": 1 },
+          "alternatives": [
+            { "code": "AS.110.201", "title": "Linear Algebra", "credits": null },
+            { "code": "AS.110.212", "title": "Honors Linear Algebra", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.540.206", "title": "Mathematical Methods in ChemBE 2", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.110.302", "title": "Differential Equations and Applications", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 16 mathematics credits is required; catalogue total credits shown as 16-20",
+        "EN.540.205 slot credits shown as a 1-4 range in the catalogue; EN.540.206 slot credits shown as a 3-4 range",
+        "If a student receives a waiver for Calculus I and/or II, or transfers courses with fewer credits than the corresponding JHU courses, they must make up the difference with additional mathematics coursework",
+        "A course used to satisfy the FA2 Probability and Statistics requirement may also count toward the mathematics credit requirement, if needed",
+        "Grades of C- or higher required for courses applied to the FA2 requirement; grades of D or higher required for all other mathematics courses"
+      ],
+      "allows_transfer_credit": true,
+      "notes": null
+    },
+    {
+      "name": "Basic Sciences",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.102", "title": "Introductory Chemistry II", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.030.103", "title": "Applied Chemical Equilibrium and Reactivity w/lab", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.105", "title": "Introductory Chemistry Laboratory I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.106", "title": "Introductory Chemistry Laboratory II", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.101", "title": "General Physics: Physical Science Major I", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.105", "title": "Classical Mechanics I", "credits": null },
+            { "code": "AS.171.107", "title": "General Physics for Physical Sciences Majors (AL)", "credits": null },
+            { "code": "EN.530.123", "title": "Introduction to Mechanics I", "credits": null },
+            { "code": "EN.530.124", "title": "Introduction to Mechanics II", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.106", "title": "Electricity and Magnetism I", "credits": null },
+            { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.111", "title": "General Physics Laboratory I", "credits": 1 },
+          "alternatives": [
+            { "code": "AS.173.115", "title": "Classical Mechanics Laboratory", "credits": null },
+            { "code": "EN.530.115", "title": "MechE Freshman Lab I", "credits": null },
+            { "code": "EN.530.116", "title": "MechE Freshman Lab II", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Total Credits: 17",
+        "Physics I slot credits shown as a 4-5 range; Physics Lab I slot credits shown as a 1-2 range",
+        "The EN.530.123 & EN.530.124 option and the EN.530.115 & EN.530.116 option are two-course pairs; both courses of the pair must be completed",
+        "Students who have exam credits for Chemistry I and the lab must take AS.030.103 Applied Chemical Equilibrium and Reactivity w/lab rather than AS.030.102 Introductory Chemistry II and AS.030.106 Introductory Chemistry Laboratory II",
+        "One natural science lecture and its associated laboratory apply to both the FA2 requirement and the Basic Sciences requirement",
+        "Grades of C- or higher required when applied to FA2 requirements; otherwise grades of D or higher required; no S/U grades accepted",
+        "A minimum of 30 combined credits in Basic Sciences and Advanced Sciences is required, including for students with exam credit for Physics I (lab waived) or transferred chemistry/physics courses with fewer credits than the JHU equivalents"
+      ],
+      "allows_transfer_credit": true,
+      "notes": null
+    },
+    {
+      "name": "Advanced Chemistry and Biology Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.020.305", "title": "Biochemistry", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.250.315", "title": "Biochemistry I", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.030.205", "title": "Introductory Organic Chemistry I", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Total Credits: 7",
+        "Part of the minimum 13-credit Advanced Sciences requirement",
+        "Grades of D or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Advanced Chemistry or Biology Lab",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.020.315", "title": "Biochemistry Project lab", "credits": 2 },
+          "alternatives": [
+            { "code": "AS.030.225", "title": "Introductory Organic Chemistry Laboratory", "credits": 3 },
+            { "code": "AS.030.307", "title": "Physical Chemistry and Instrumentation Lab", "credits": 3 },
+            { "code": "AS.250.253", "title": "Protein Engineering and Biochemistry Lab", "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Total Credits: 2-3",
+        "IN track students must take AS.030.307; MCB track students must take AS.020.315 or AS.250.253",
+        "Grades of D or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Advanced Chemistry or Biology Electives",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [
+        {
+          "primary": { "code": "AS.080.305", "title": "Neuroscience: Cellular and Systems I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.310", "title": "Biological Physics", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.253", "title": "Protein Engineering and Biochemistry Lab", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.302", "title": "Modeling the Living Cell", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.250.351", "title": "Reproductive Physiology", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.317", "title": "Conservation Biology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.360.339", "title": "Planets, Life and the Universe", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.510.453", "title": "Materials Characterization", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.540.307", "title": "Cell Biology for Engineers", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Complete an additional 3 to 5 credits in chemistry or biology beyond the required courses to satisfy the 13-credit Advanced Sciences requirement",
+        "Courses must be offered by the Biology (AS.020.xxx) or Chemistry (AS.030.xxx) departments at the 200-level or higher and carry a Natural Science (N) area designation, OR be one of the approved exception courses listed in slots",
+        "Catalogue pool rows: 'AS.020.2xx or higher' (3-4 credits) and 'AS.030.2xx or higher' (3-4 credits)",
+        "EN.510.453 and EN.540.307 may be applied toward either Advanced Chemistry or Biology Electives OR Engineering Electives, but not both",
+        "AS.020.312 Introduction to the Human Brain and AS.250.372 Biophysical Chemistry may NOT be applied toward this requirement",
+        "IN track students must take AS.030.452 Materials & Surface (3 credits) as their Advanced Chemistry or Biology Elective; MCB track students must take AS.020.306 Cell Biology or EN.540.307 Cell Biology for Engineers",
+        "Grades of D or higher required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Slots list the approved exception courses; the pool is otherwise any qualifying AS.020.2xx+/AS.030.2xx+ course with an N designation. Credit range 3-5 (n = 3 is the minimum)."
+    },
+    {
+      "name": "ChemBE Core Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python (preferred FA2 Requirement)", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": null },
+            { "code": "EN.500.133", "title": "Bootcamp: Python", "credits": 1 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.540.101", "title": "Chemical Engineering Today", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.540.202", "title": "Introduction to Chemical & Biological Process Analysis", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.540.203", "title": "Engineering Thermodynamics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.540.301", "title": "Kinetic Processes (FA1.1eP)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.540.303", "title": "Transport Phenomena I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.540.304", "title": "Transport Phenomena II", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.540.306", "title": "Chemical & Biomolecular Separations (FA1.2eP)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.540.409", "title": "Dynamic Modeling and Control", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.540.490", "title": "Introduction to Chemical Process Safety (FA1.1eP, FA5eP)", "credits": 1 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Total Credits: 31-32 (computing slot shown as a 3-4 range: EN.500.113 alone is 3 credits; the EN.500.112 & EN.500.133 pair is 4 credits combined)",
+        "A grade point average of 2.00 is required across the Core Requirements (ChemBE Core Courses, Product Design, Process Design, Senior Lab, and Engineering Electives)",
+        "No S/U grades accepted except for EN.500.133 Bootcamp: Python and EN.540.101 Chemical Engineering Today",
+        "If a student joins the major after their first semester and missed EN.540.101, they must make up the 1-credit difference with additional engineering coursework",
+        "EN.540.301, EN.540.304, and EN.540.306 will change from 4 credits to 3 credits beginning Fall 2027; as a result, students must complete 6-9 Engineering Elective credits to satisfy the 50-credit engineering requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Product Design",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.540.309", "title": "Product Design Part 1", "credits": null },
+          "alternatives": [
+            { "code": "EN.660.345", "title": "Multidisciplinary Engineering Design 1", "credits": 4 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.540.310", "title": "Product Design Part 2 (FA1.1eP, FA1.2eP, FA6eP - Project 2)", "credits": null },
+          "alternatives": [
+            { "code": "EN.660.346", "title": "Multidisciplinary Engineering Design 2", "credits": 4 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Choose one two-course sequence: EN.540.309 & EN.540.310 (6 credits combined) OR EN.660.345 & EN.660.346 (8 credits combined); both semesters of the chosen sequence must be completed",
+        "Total Credits: 6-8",
+        "Both EN.540.309 and EN.540.310 must be completed to fulfill one of the FA6eP project requirements (Project 2)",
+        "If the Multidisciplinary design courses are taken, students will complete 7 credits of Engineering Electives",
+        "Core Requirements GPA of 2.00 applies; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "n = 1 means one sequence; the two slots are the two semesters of the chosen sequence. The catalogue lists only combined sequence credits (6 for ChemBE Product Design, 8 for Multidisciplinary); EN.660.345 and EN.660.346 are 4 credits each per the Acceptable Engineering Electives table, and the sample program shows EN.540.309 and EN.540.310 as 3 credits each."
+    },
+    {
+      "name": "Process Design",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.540.315", "title": "Industrial Process Design (1 FA1.1eP, FA1.2eP, FA5eP, FA6eP - Project 1)", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.540.317", "title": null, "credits": 3 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Total Credits: 3",
+        "EN.540.315 or EN.540.317 must be completed to fulfill one of the FA6eP project requirements (Project 1)",
+        "DSML track students must take EN.540.317",
+        "EN.540.317 may be applied to satisfy this requirement in prior catalogue years",
+        "Core Requirements GPA of 2.00 applies; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue's course table leaves the title cell for EN.540.317 blank; it carries the tags (1 FA1.1eP, FA1.2eP, FA5eP, FA6eP - Project 1)."
+    },
+    {
+      "name": "Senior Lab",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.540.311", "title": "Projects in ChemE Unit Operations with Experiments", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.540.313", "title": "Projects in ChemBE Unit Operations with Experiments", "credits": 4 }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Total Credits: 4",
+        "MCB track students must take EN.540.313",
+        "Core Requirements GPA of 2.00 applies; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Engineering Electives",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Catalogue table: 'One ChemBE Elective 540.xxx' (3 credits) plus '1-2 Engineering Elective Courses' (3-6 credits); Total Credits: 6-9",
+        "A total of 50 engineering credits is required for the ChemBE major; students complete 6-9 credits of Engineering Electives depending on whether ChemBE or multidisciplinary product design courses are taken (7 credits if the Multidisciplinary Engineering Design sequence is used for Product Design)",
+        "A minimum of three credits must be completed in ChemBE (EN.540.xxx) courses",
+        "Other engineering elective courses must be offered by a department within the Whiting School of Engineering and carry an E area designation, except as listed in the Acceptable/Not Acceptable lists",
+        "Acceptable Engineering Electives (exceptions to the E-designation/WSE rule): AS.250.302 Modeling the Living Cell (4), EN.500.132 Bootcamp: Java (1), EN.500.133 Bootcamp: Python (1), EN.660.122 Clark Scholars Engineering Design I (1), EN.660.230 Clark Scholars Engineering Design II (1), EN.660.345 Multidisciplinary Engineering Design 1 (4), EN.660.346 Multidisciplinary Engineering Design 2 (4), EN.660.347 Action Lab (3), EN.660.382 Clark Scholar Engineering Design IV (1), EN.660.383 Clark Scholar Engineering Design V (1), EN.660.385 Clark Scholar Engineering Design VI (1), EN.660.393 Advanced Multidisciplinary Design Projects (3), EN.663.458 Brewing Science (1.5)",
+        "If EN.660.345 and EN.660.346 are used to satisfy the Product Design requirement, they cannot also count toward Engineering Electives; in that case students must complete an additional 7 credits of Engineering Electives",
+        "Not Acceptable Engineering Electives: EN.510.312 Thermodynamics/Materials (3), EN.530.231 Mechanical Engineering Thermodynamics (3), EN.530.327 Introduction to Fluid Mechanics (3), EN.553.111 Statistical Analysis I (4), EN.553.112 Statistical Analysis II (4), EN.553.211 Probability and Statistics for the Life Sciences (4), EN.553.291 Linear Algebra and Differential Equations (4), EN.553.311 Intermediate Probability and Statistics (4), EN.553.420 Probability (4) or EN.553.421 Honors Probability, EN.553.430 Mathematical Statistics (4) or EN.553.431 Honors Mathematical Statistics, EN.560.362 Engineering Mechanics and Materials (3), EN.570.351 Introduction to Fluid Mechanics (3), EN.580.241 Statistical Physics (2)",
+        "A maximum of four credits of Customized Academic Learning conducted within a WSE department may be applied; for students pursuing a track, a maximum of three credits of Customized Academic Learning in the chosen track (IN, MCB, or DSML) may be applied",
+        "A 600-level version of a 400-level course may be substituted without the need for an exception",
+        "EN.510.453 Materials Characterization and EN.540.307 Cell Biology for Engineers may be applied toward either Engineering Electives OR Advanced Chemistry or Biology Electives, but not both",
+        "Courses offered by the Whiting School of Engineering for Professionals (EP) are not allowed",
+        "Track students: at least 6 credits of courses with the SIS POS Tag CHBE-IN (IN track), CHBE-BIOE (MCB track), or CHBE-DSML (DSML track)",
+        "If students transfer in courses with fewer credits than the corresponding JHU courses, additional engineering coursework must be completed to make up the difference",
+        "Core Requirements GPA of 2.00 applies; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "n = 6 is the minimum; range is 6-9 credits (see ChemBE Core note about the Fall 2027 credit reduction of EN.540.301/304/306)."
+    },
+    {
+      "name": "Tracks",
+      "rule": "choose_n_courses",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.030.452", "title": "Materials & Surface", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.020.306", "title": "Cell Biology", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.540.307", "title": "Cell Biology for Engineers", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.500.215", "title": "Principles of Data Science", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "OPTIONAL: Students may (but are not required to) pursue one of three tracks: Interfaces and Nanotechnology (IN), Molecular and Cellular Bioengineering (MCB), or Data Science and Machine Learning (DSML)",
+        "IN track: Advanced Chemistry or Biology Lab must be AS.030.307 Physical Chemistry and Instrumentation Lab (3); Advanced Chemistry or Biology Elective must be AS.030.452 Materials & Surface (3); at least 6 credits of Engineering Electives with SIS POS Tag CHBE-IN",
+        "MCB track: Advanced Chemistry or Biology Lab must be AS.020.315 Biochemistry Project lab or AS.250.253 Protein Engineering and Biochemistry Lab; Advanced Chemistry or Biology Elective must be AS.020.306 Cell Biology or EN.540.307 Cell Biology for Engineers; Senior Lab must be EN.540.313; at least 6 credits of Engineering Electives with SIS POS Tag CHBE-BIOE",
+        "DSML track: required course EN.500.215 Principles of Data Science (3); Process Design must be EN.540.317; at least 6 credits of Engineering Electives with SIS POS Tag CHBE-DSML",
+        "A maximum of three credits of Customized Academic Learning in the chosen track may be applied toward the Required Engineering Elective requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Tracks are optional in-depth specialties; the slots here are the track-specific required courses not already listed in other groups. Track selection modifies which options must be chosen within the Advanced Chemistry or Biology Lab, Advanced Chemistry or Biology Electives, Senior Lab, Process Design, and Engineering Electives groups."
+    },
+    {
+      "name": "Undesignated Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Elective courses to reach 128 total credits",
+        "Grades of D or higher required; Satisfactory (S) grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "A grade point average of 2.00 is required for the Core Requirements (ChemBE Core Courses, Product Design, Process Design, Senior Lab, and Engineering Electives). Foundational Abilities (FA) courses require grades of C- or higher; no S/U grades accepted except where a course is offered S/U-only (e.g., Bootcamp Computing courses); FA ePortfolio assignments require a minimum assessment of 'Proficient'. Mathematics: C- or higher for courses applied to FA2, D or higher otherwise. Basic Sciences: C- or higher when applied to FA2, otherwise D or higher; no S/U. Advanced Sciences: D or higher; no S/U. Undesignated Electives: D or higher; S accepted. FYS/Design Cornerstone requires a grade of Satisfactory (S). Department Honors: awarded for a GPA of 3.60 or higher in 12 designated courses (ChemBE Core Courses except EN.500.113, EN.500.112, EN.500.133, and EN.540.101, plus Product Design, Process Design, and Senior Lab); students with ChemBE as primary or additional major are evaluated.",
+  "double_count_policy": "One natural science lecture and its associated laboratory apply to both the FA2 requirement and the ChemBE Basic Sciences requirement. Calculus I and II apply to both the FA2 requirement and the ChemBE Mathematics requirement. The computing course applies to both the FA2 requirement and the ChemBE Core Requirement. A course used to satisfy the FA2 Probability and Statistics requirement may also count toward the mathematics credit requirement, if needed. EN.510.453 Materials Characterization and EN.540.307 Cell Biology for Engineers may be applied toward either Advanced Chemistry or Biology Electives OR Engineering Electives, but not both. Students in a WSE combined bachelor's/master's program should refer to the Graduate Academic Policies and Procedures website and the 'B.S./M.S.E. Program Specific Policies' section on the master's degree catalogue page for double-counting guidance.",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/chemical-biomolecular-engineering/chemical-biomolecular-engineering-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "EN.540.317's title cell is blank in the catalogue's Process Design table (only tags are shown); title recorded as null.",
+    "The catalogue page does not state term offerings for any course; offered_terms_known left empty. Sample four-year plans show typical semester placement but are not statements of when courses are offered.",
+    "ePortfolio-based requirements (FA1.1eP, FA1.2eP, FA5eP, FA6eP) and tag-based requirements (FA3, FA4, FA5 foundational course) are defined by SIS tags rather than fixed course lists; represented via pool_tag with empty slots.",
+    "Two-course pair options (lecture+lab pairs in FA2 Natural Science; EN.530.123/124; EN.530.115/116; EN.500.112 & EN.500.133; EN.553.420/430 and EN.553.421/431 sequences; Product Design sequences) were flattened into single-course slot entries because the schema's slots hold one course each; pairing rules are recorded in sub_constraints.",
+    "Credit ranges from the catalogue recorded as the lower bound with the range noted in sub_constraints: EN.540.205 (1-4), EN.540.206 (3-4), AS.171.101 slot (4-5), AS.173.111 slot (1-2), FYS/Design Cornerstone (2-3), computing slot in ChemBE Core (3-4).",
+    "Individual course credits for some 'or' alternatives (e.g., AS.110.211, AS.110.201, AS.110.302, AS.171.105, AS.030.103, honors probability/statistics) are not stated on this page; recorded as null rather than guessed.",
+    "The 'Engineering Electives' pool is defined by rules (WSE department + E designation, plus acceptable/not-acceptable exception lists) rather than an exhaustive course list; the exception lists are transcribed in sub_constraints.",
+    "Tracks (IN, MCB, DSML) are optional; represented as one group whose sub_constraints describe how each track constrains other groups.",
+    "The catalogue notes EN.540.301, EN.540.304, and EN.540.306 will drop from 4 to 3 credits beginning Fall 2027, changing the Engineering Electives range to 6-9 credits against the 50-credit engineering requirement.",
+    "University-wide requirements are referenced but not enumerated on this program page; captured as an empty group pointing to the catalogue section."
+  ]
+}

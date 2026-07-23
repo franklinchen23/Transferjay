@@ -1,0 +1,146 @@
+{
+  "schema_version": 2,
+  "program": "Economics, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 40,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Economics Core",
+      "rule": "all",
+      "n": 5,
+      "slots": [
+        {
+          "primary": { "code": "AS.180.101", "title": "Elements of Macroeconomics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.180.102", "title": "Elements of Microeconomics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.180.301", "title": "Microeconomic Theory", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.180.302", "title": "Macroeconomic Theory", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.180.334", "title": "Econometrics", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C or better required in AS.180.101 and AS.180.102 to be an economics major",
+        "Minimum grade of C- required in all other economics major courses; courses may not be taken satisfactory/unsatisfactory",
+        "EN.553.111 Statistical Analysis I or an equivalent listed statistics course is a prerequisite for AS.180.334 Econometrics",
+        "AS.180.301 and AS.180.302 require AS.180.101, AS.180.102, and Calculus I (AS.110.106 or equivalent) as prerequisites"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "At least 5 of the 10 required economics courses of the major must be taken at JHU. Courses directly equivalent to JHU courses from study abroad or other universities may count; non-direct equivalents must be approved by the department's Director of Undergraduate Studies. Internships, independent studies, and intersession courses do not apply towards major requirements."
+    },
+    {
+      "name": "Economics Electives (AS.180.2xx-3xx): Three 200- or 300-level economics courses",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "9 credits total; courses drawn from economics offerings at the 200- or 300-level (AS.180.2xx-3xx)",
+        "Effective Fall 2024, AS.197.327 People, Power, and Pay: The Economics of the Workplace, AS.192.225 Economic Growth and Development in East Asia, and AS.192.404 Autocracy, Democracy and Development: Korea, Indonesia and Myanmar count as 200-level electives for students completing them Fall 2024 or later",
+        "AS.180.203 Faculty Research in Economics (S/U, 1 credit) does not count as one of these three 200-level electives",
+        "AS.190.420 From Polycrisis to Polytunity counts as a 100-level elective and does not fulfill the elective requirement"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "At least 5 of the 10 required economics courses of the major must be taken at JHU. The Senior Honors Thesis sequence (AS.180.521, AS.180.522) cannot be used to satisfy any major requirement. The department does not necessarily offer all 200- to 500-level courses every year, except AS.180.301, AS.180.302, AS.180.334, AS.180.521, and AS.180.522."
+    },
+    {
+      "name": "Economics Electives (AS.180.2xx-3xx): Two 300-level economics courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "6 credits total; both courses must be 300-level economics courses (AS.180.3xx)"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "At least 5 of the 10 required economics courses of the major must be taken at JHU. The Senior Honors Thesis sequence (AS.180.521, AS.180.522) cannot be used to satisfy any major requirement."
+    },
+    {
+      "name": "Mathematics",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Other equivalent courses may be approved by the Director of Undergraduate Studies (catalogue footnote 2)"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Calculus I is a prerequisite for AS.180.301 and AS.180.302; the catalogue advises taking it in the first year to avoid schedule conflicts."
+    },
+    {
+      "name": "Statistics",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.553.111", "title": "Statistical Analysis I", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": null },
+            { "code": "EN.553.310", "title": "Probability & Statistics for the Physical Sciences & Engineering", "credits": null },
+            { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": null },
+            { "code": "EN.553.420", "title": "Probability", "credits": null },
+            { "code": "EN.553.421", "title": "Honors Probability", "credits": null },
+            { "code": "EN.553.430", "title": "Mathematical Statistics", "credits": null },
+            { "code": "AS.280.345", "title": "Public Health Biostatistics", "credits": null },
+            { "code": "AS.230.205", "title": "Introduction to Social Statistics", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "The chosen statistics course (or equivalent) is a prerequisite for AS.180.334 Econometrics"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue advises completing statistics in the first year; the 40-credit total for the major includes AS.110.106 and EN.553.111."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 6 credits of Writing and Communication foundational ability coursework must be completed in one major",
+        "Fulfilled by selecting 6 credits of elective courses in the major that are designated as Writing and Communications courses"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "These credits double count with the economics elective requirements; they are not additional credits beyond the 40-credit total."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Students must earn a grade of C or better in both AS.180.101 Elements of Macroeconomics and AS.180.102 Elements of Microeconomics to be an economics major. For all other courses in the economics major, a minimum grade of C- or better is required and courses may not be taken satisfactory/unsatisfactory. Departmental honors require: all economics courses applied to the major taken in the department; completion of AS.180.521 Research in Economics: Honors Thesis and AS.180.522 Senior Honors Thesis (the thesis may not be counted as one of the five economics electives); a GPA of at least 3.5 for all economics courses; and a GPA of at least 3.5 for AS.180.301, AS.180.302, AS.180.521, and AS.180.522.",
+  "double_count_policy": "No explicit cross-major double-counting policy is stated on the page. Within the major, the 6-credit Writing and Communication requirement is fulfilled by major elective courses designated as Writing and Communications courses (i.e., those credits double count with the electives). The Senior Honors Thesis sequence (AS.180.521, AS.180.522) cannot be used to satisfy any major requirement.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/economics/economics-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Page banner states '2026-27 Edition' while the page footer's PDF download link is labeled '2025-2026 JHU Academic Catalogue'; catalog_year recorded as 2026-27 per the banner.",
+    "The catalogue table does not list credits for 'or' alternative courses (AS.110.108 and the statistics alternatives); their credits are recorded as null.",
+    "The two economics electives rows appear under a single 'Economics Electives (AS.180.2xx-3xx)' heading in the catalogue; they are split here into two groups to preserve the distinct level rules (three at 200/300-level, two at 300-level).",
+    "Economics electives are defined by a course-number pool (AS.180.2xx-3xx) rather than an enumerated list, so those groups have empty slots; footnote courses from other departments that count (AS.197.327, AS.192.225, AS.192.404) are recorded in sub_constraints.",
+    "No term-offering information (Fall/Spring) is stated on the page, so offered_terms_known is empty; the page notes only that non-core 200-500 level courses are not necessarily offered every year."
+  ]
+}

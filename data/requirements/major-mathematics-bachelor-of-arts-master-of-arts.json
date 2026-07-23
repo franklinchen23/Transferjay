@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "program": "Mathematics, Bachelor of Arts/Master of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "MA Degree Requirements: graduate courses",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "The four courses must be graduate courses offered by the Department of Mathematics",
+        "Courses must be above and beyond the core requirements of the undergraduate Mathematics major",
+        "A graduate course that already serves to satisfy an undergraduate major requirement does not also qualify as one of these four",
+        "All courses used to satisfy the requirements must be completed with a grade of B- or better"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The catalogue does not list specific course codes for the four graduate courses; any graduate courses offered by the Department of Mathematics qualify, subject to the sub-constraints."
+    },
+    {
+      "name": "Topology/Geometry category course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Either one of the four required graduate courses or an additional course must be completed from the Topology/Geometry category of courses",
+        "All courses used to satisfy the requirements must be completed with a grade of B- or better"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "This requirement may be satisfied by one of the four graduate courses in the previous group (overlap allowed) or by an additional course from the Topology/Geometry category. The catalogue does not enumerate which courses belong to the Topology/Geometry category."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All courses used to satisfy the BA/MA requirements must be completed with a grade of B- or better. Admission to the program is contingent on a current GPA of at least 3.0/4.0 in the 400-level mathematics courses taken while resident at the university, and on the student being a candidate for the honors designation in the undergraduate degree at the time of application.",
+  "double_count_policy": "By applying some courses simultaneously toward the requirements for the Bachelor of Arts degree and the Master of Arts degree, an advanced student can qualify for both degrees during the four years of undergraduate study. However, a graduate course that already serves to satisfy an undergraduate major requirement does not also qualify as one of the four required graduate courses for the MA.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/mathematics/mathematics-bachelor-arts-master/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue page lists no specific course codes, titles, or credit counts for this program; the MA requirements are stated only in prose (four graduate courses plus the Topology/Geometry condition), so all slots arrays are empty.",
+    "The underlying undergraduate Mathematics BA ('core requirements of the undergraduate major') requirements are not restated on this page; they live on the separate Mathematics, Bachelor of Arts catalogue page and must be satisfied in addition to the MA overlay requirements captured here.",
+    "The 'Topology/Geometry category of courses' is referenced but not enumerated in the catalogue; the department presumably maintains the category list.",
+    "Total credits required for the combined BA/MA is not stated on the page.",
+    "Additional program conditions from the page, not modeled as requirement groups: admission is by the standard graduate application submitted no later than April 30 of junior year (with transcript, statement of purpose, and one letter of recommendation from a Mathematics faculty member; GRE not required, application fee waived); the BA/MA must be completed within the student's four undergraduate years; graduate student financial support is not available for BA/MA candidates; interested students must contact the academic program coordinator prior to applying.",
+    "The page footer link says '2025-2026 JHU Academic Catalogue' but the page header identifies the content as the 2026-27 Edition; catalog_year recorded as 2026-27."
+  ]
+}

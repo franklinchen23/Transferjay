@@ -1,0 +1,37 @@
+{
+  "program": "Liberal Arts, Minor",
+  "type": "minor",
+  "school": "Peabody",
+  "degree": null,
+  "total_credits_required": 18,
+  "requirement_groups": [
+    {
+      "name": "Three Courses at KSAS — Excluding Introductory Language",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "9 credits. Courses must be taken at the Krieger School of Arts and Sciences (KSAS) on the Homewood campus. Introductory language courses and KSAS music courses may not be used for the minor. No specific course list is published; students choose KSAS courses subject to these constraints."
+    },
+    {
+      "name": "Three Courses at KSAS — Courses above .200 (Including one that satisfies FA1: Writing and Communication)",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "9 credits. These three courses must be at the 200-level or higher (course number above .200) at KSAS on the Homewood campus. At least one of the six total courses must be a writing-focused course carrying the 'FA 1: Writing and Communication' designation in the KSAS course listing. Introductory language courses and KSAS music courses are excluded."
+    }
+  ],
+  "gpa_rules": null,
+  "double_count_policy": "Given the requirements of this minor and the nature of the coursework, the Liberal Arts minor essentially subsumes the Liberal Arts elective requirement of the BM or BFA degree.",
+  "source_url": "https://e-catalogue.jhu.edu/peabody/degree-diploma-programs/liberal-arts-minor/#requirementstext",
+  "retrieved": "undefined",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue does not list any specific course codes for this minor; the Course List table contains only two generic rows ('Three Courses at KSAS / Excluding Introductory Language, 9 credits' and 'Three Courses at KSAS / Courses above .200 (Including one that satisfies FA1: Writing and Communication), 9 credits'), so courses arrays are empty by design, not omission.",
+    "The minor is available to Peabody students pursuing a Bachelor of Music (BM) or Bachelor of Fine Arts (BFA); 'degree' is set to null because the minor itself confers no degree.",
+    "Transfer credit policy is not stated on the page; requirements say courses must be completed at KSAS on the Homewood campus, but no explicit transfer-credit rule is given, so allows_transfer_credit is null.",
+    "Additional program note: all students applying for this minor must have their proposed program of study approved by the Director of Undergraduate and Graduate Studies in consultation with the Chair of Liberal Arts.",
+    "The Overview tab (textcontainer) on the catalogue page is empty; all content comes from the Program Requirements tab (requirementstextcontainer). Catalogue edition: 2026-27."
+  ]
+}

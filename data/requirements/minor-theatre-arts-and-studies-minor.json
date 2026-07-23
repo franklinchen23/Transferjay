@@ -1,0 +1,80 @@
+{
+  "program": "Theatre Arts and Studies, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 18,
+  "requirement_groups": [
+    {
+      "name": "Required Courses:",
+      "rule": "all",
+      "n": 2,
+      "courses": [
+        { "code": "AS.225.100", "title": "Theatre Histories", "credits": 3 },
+        { "code": "AS.225.101", "title": "Acting Foundations", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Both courses required."
+    },
+    {
+      "name": "One Text and Interpretation Course. Options may include:",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.225.220", "title": "Script and Stage", "credits": null },
+        { "code": "AS.225.240", "title": "Living Playwrights: Contemporary Plays by Contemporary Writers", "credits": null },
+        { "code": "AS.225.305", "title": "A History of Black Performance and Drama", "credits": null },
+        { "code": "AS.225.318", "title": "21st Century Female Playwrights", "credits": null },
+        { "code": "AS.225.324", "title": "Adaptation for the Stage", "credits": null },
+        { "code": "AS.225.325", "title": "Shakespeare: Page, Stage, Screen", "credits": null },
+        { "code": "AS.225.327", "title": "The Art of the Dramaturg", "credits": null },
+        { "code": "AS.225.328", "title": "The Existential Drama: Philosophy and Theatre of the Absurd", "credits": null },
+        { "code": "AS.225.330", "title": "Playwriting Strategies", "credits": null },
+        { "code": "AS.225.345", "title": "History of Modern Theatre & Drama", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Group carries 3 credits. Footnote 1: Students may take drama courses in other departments with permission. The option list is non-exhaustive ('Options may include')."
+    },
+    {
+      "name": "One Practical Theatre Course. Options may include:",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "AS.225.212", "title": "Voice and Speech for the Actor", "credits": null },
+        { "code": "AS.225.215", "title": "Performing Musical Theatre", "credits": null },
+        { "code": "AS.225.250", "title": "Elements of Theatrical Design", "credits": null },
+        { "code": "AS.225.308", "title": "Shakespeare in Performance", "credits": null },
+        { "code": "AS.225.310", "title": "Stagecraft", "credits": null },
+        { "code": "AS.225.311", "title": "Scene Study", "credits": null },
+        { "code": "AS.225.314", "title": "Theatre: Tech Direction", "credits": null },
+        { "code": "AS.225.320", "title": "Performance", "credits": null },
+        { "code": "AS.225.321", "title": "The Lab - The Actor/Director/Playwright Lab", "credits": null },
+        { "code": "AS.225.323", "title": "Design for the Stage", "credits": null },
+        { "code": "AS.225.335", "title": "Comedy Tonight", "credits": null },
+        { "code": "AS.225.340", "title": "Moment Work", "credits": null },
+        { "code": "AS.225.346", "title": "Creative Improvisation: For Theatre and for Life", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Group carries 3 credits. The option list is non-exhaustive ('Options may include')."
+    },
+    {
+      "name": "Two Additional Elective Theatre Courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Group carries 6 credits. Footnote 2: These electives may be any theatre courses (AS.225.2xx-4xx). Students may speak to the Director of Undergraduate Studies for additional guidance in selecting their coursework."
+    }
+  ],
+  "gpa_rules": "All courses for the minor must be taken for letter grades and receive a grade of C- or higher.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/theatre-arts-studies/theatre-arts-studies-minor/#requirementstext",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Program-wide transfer policy (no dedicated schema field): 'Courses taken at another institution that are not directly equivalent to a JHU course may not apply towards the minor without permission of the Director of Undergraduate Studies.' Per-group allows_transfer_credit set to null because the policy is conditional and program-wide.",
+    "The catalogue course-list table shows credits only at the group level (3 credits for each choose-one group, 6 for the elective group); individual option courses have no credit values printed, so their credits are null rather than assumed.",
+    "The 'Options may include' wording means the Text and Interpretation and Practical Theatre option lists are explicitly non-exhaustive.",
+    "The elective group lists no specific courses; footnote 2 defines eligibility as any AS.225.2xx-4xx theatre course."
+  ]
+}

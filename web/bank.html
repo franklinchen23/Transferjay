@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TransferJay — Research Bank</title>
+<link rel="icon" href="/web/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/web/styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand-row">
+      <span class="brand-mark"><svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M4 21V9l8-6 8 6v12M4 21h16M9 21v-6h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+      <h1>Research Bank</h1>
+      <span class="proto-badge">admin</span>
+    </div>
+    <p class="tagline">Consented, de-identified, deduplicated transfer-credit evaluations.
+    This is the dataset for the JHU admissions conversation.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card" id="auth-card" hidden>
+    <h2>Admin key required</h2>
+    <p>Open this page as <code>/bank?key=&lt;your admin key&gt;</code>. The key is printed when the
+    server starts, and stored in <code>data/admin-key.txt</code> on the server machine.</p>
+  </section>
+
+  <section class="card" id="stats-card" hidden>
+    <h2>Overview</h2>
+    <div class="tiles" id="bank-tiles"></div>
+    <div class="bucket-bar" id="bank-buckets"></div>
+    <button class="btn btn-primary" id="download-btn">Download full export (JSON)</button>
+  </section>
+
+  <section class="card" id="schools-card" hidden>
+    <h2>Schools</h2>
+    <div class="table-scroll"><table id="schools-table"></table></div>
+  </section>
+
+  <section class="card" id="subs-card" hidden>
+    <h2>Submissions</h2>
+    <div class="table-scroll"><table id="subs-table"></table></div>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="wrap">
+  <p>Student names are never stored in this database. Raw PDFs are retained under consent for
+  parser improvement and stay on this server.</p>
+</div></footer>
+
+<script>
+const key = new URLSearchParams(location.search).get('key') || '';
+const H = { 'X-Admin-Key': key };
+const $ = id => document.getElementById(id);
+
+async function load() {
+  const r = await fetch('/api/bank/stats', { headers: H });
+  if (r.status === 403) { $('auth-card').hidden = false; return; }
+  const s = await r.json();
+
+  $('stats-card').hidden = false;
+  $('bank-tiles').innerHTML = [
+    { v: s.submissions, l: 'transcripts submitted' },
+    { v: s.evaluations, l: 'model evaluations' },
+    { v: s.schools.length, l: 'distinct schools' },
+  ].map(t => `<div class="tile"><div class="v">${t.v}</div><div class="l">${t.l}</div></div>`).join('');
+
+  const agg = s.credits_by_bucket_total;
+  $('bank-buckets').innerHTML = [
+    ['Direct', agg.direct, 'transfer'], ['Generic', agg.generic, 'generic'],
+    ['Petition-worthy', agg.petition, 'petition'], ['No credit', agg.no_credit, 'no'],
+  ].map(([l, v, c]) => `<span class="bucket"><span class="chip ${c}">${l}</span> <b>${v}</b> cr total</span>`).join('');
+
+  if (s.schools.length) {
+    $('schools-card').hidden = false;
+    $('schools-table').innerHTML = '<tr><th>School</th><th>Submissions</th></tr>' +
+      s.schools.map(x => `<tr><td>${x.school}</td><td class="num">${x.count}</td></tr>`).join('');
+  }
+
+  const ex = await (await fetch('/api/bank/export', { headers: H })).json();
+  if (ex.submissions.length) {
+    $('subs-card').hidden = false;
+    const evalsBySub = {};
+    for (const e of ex.evaluations) (evalsBySub[e.submission_id] ??= []).push(e);
+    $('subs-table').innerHTML =
+      '<tr><th>Date</th><th>Source</th><th>School</th><th>System</th><th>Courses</th><th>Evaluations (major → buckets)</th></tr>' +
+      ex.submissions.map(su => {
+        const evs = (evalsBySub[su.id] || []).map(e => {
+          const t = e.totals || {};
+          return `${e.major_name || '—'} → ${t.direct ?? 0}d / ${t.generic ?? 0}g / ${t.petition ?? 0}p / ${t.no_credit ?? 0}✗`;
+        }).join('<br>');
+        return `<tr><td>${(su.created_at || '').slice(0, 10)}</td><td>${su.source}</td>` +
+          `<td>${su.school || '—'}</td><td>${su.system || '—'}</td>` +
+          `<td class="num">${(su.courses || []).length}</td><td>${evs || '—'}</td></tr>`;
+      }).join('');
+  }
+
+  $('download-btn').onclick = () => {
+    const blob = new Blob([JSON.stringify(ex, null, 1)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'transferjay-bank-export.json';
+    a.click();
+  };
+}
+load();
+</script>
+</body>
+</html>

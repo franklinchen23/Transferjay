@@ -1,0 +1,64 @@
+{
+  "program": "Portuguese, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 18,
+  "requirement_groups": [
+    {
+      "name": "Prerequisites to Minor Requirements (or appropriate placement):",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.210.171", "title": "Portuguese Elements I", "credits": 4 },
+        { "code": "AS.210.172", "title": "Portuguese Elements II", "credits": 4 },
+        { "code": "AS.210.173", "title": "Fast Portuguese for Spanish Speakers and speakers of other Romance Languages I", "credits": null },
+        { "code": "AS.210.271", "title": "Intermediate Portuguese I", "credits": 3 }
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits 11. AS.210.173 is listed as an 'or' alternative to AS.210.172 (no separate credit value printed for it in the table). Group may be satisfied by appropriate placement instead of coursework. Students wishing to transfer credit from language courses taken elsewhere must contact the Portuguese Language Program Director for approval and take the proctored departmental placement test upon returning to Hopkins."
+    },
+    {
+      "name": "Minor Requirements",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.210.272", "title": "Intermediate Portuguese II", "credits": 3 },
+        { "code": "AS.210.371", "title": "Advanced Portuguese I", "credits": 3 },
+        { "code": "AS.217.211", "title": "Introduction to Luso-Afro-Brazilian Literature", "credits": 3 }
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Footnote 1 applies to AS.210.272 and AS.210.371: 'If AS.210.272 or AS.210.371 are waived, courses numbered AS.210.37x or AS.217.xxx with POS-Tag apply here.' To waive a course, contact the Portuguese Language Program Director. Minor Requirements table Total Credits: 18 (this core group plus the two elective groups below)."
+    },
+    {
+      "name": "Two (2) courses numbered AS.217.1xx – AS.217.4xx or AS.210.37x – AS.210.47x",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "6 credits. Courses are not enumerated in the catalogue; any courses in the stated number ranges qualify. A maximum of 6 credits can be transferred from the Spanish and Portuguese Section approved Study Abroad programs. One course taught in English (MLL-ENGL POS-Tag) may be counted towards the minor requirements with the authorization of the Director of the Spanish and Portuguese Undergraduate Studies."
+    },
+    {
+      "name": "One (1) course numbered AS.217.4xx",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "3 credits. Courses are not enumerated in the catalogue; any AS.217.4xx course qualifies."
+    }
+  ],
+  "gpa_rules": "All minor requirements must be completed with a grade of C or better and may not be taken satisfactory/unsatisfactory.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/modern-languages-literatures/portuguese-minor/portuguese-minor.pdf",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Requirements content was not reachable via the HTML page fetch (content truncated); extracted instead from the catalogue's official CourseLeaf PDF export of the same page (2026-27 edition).",
+    "total_credits_required is set to 18, the 'Minor Requirements' table total; the 'Prerequisites to Minor Requirements' table lists an additional Total Credits of 11, which may be satisfied by appropriate placement rather than coursework.",
+    "AS.210.173 appears only as an 'or' alternative to AS.210.172 and has no credit value printed in the table; credits left null.",
+    "The two elective groups reference course-number ranges (AS.217.1xx-AS.217.4xx, AS.210.37x-AS.210.47x, AS.217.4xx) rather than enumerated courses, so their courses arrays are empty.",
+    "No double-counting policy is stated on the page.",
+    "Additional catalogue notes not fitting the schema: courses taken at another institution that are not directly equivalent to a JHU course may not apply to the minor without permission of the Director of Undergraduate Studies; native speakers should consult with the minor adviser for the Spanish and Portuguese Section.",
+    "Output directory was given literally as 'undefined' by the caller; file written to D:\\Transfer tool\\undefined\\minor-portuguese-minor.json."
+  ]
+}

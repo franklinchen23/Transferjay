@@ -1,0 +1,92 @@
+{
+  "program": "W.P. Carey Entrepreneurship and Management, Minor",
+  "type": "minor",
+  "school": "WSE",
+  "degree": null,
+  "total_credits_required": 21,
+  "requirement_groups": [
+    {
+      "name": "Core Courses",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "EN.660.105", "title": "Foundations of American Enterprise", "credits": 3 },
+        { "code": "EN.660.250", "title": "Identifying and Capturing Markets", "credits": null },
+        { "code": "EN.660.203", "title": "Financial Accounting", "credits": 3 },
+        { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 },
+        { "code": "EN.661.250", "title": "Oral Presentations", "credits": null }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 9. Three requirements with alternatives: (1) EN.660.105 Foundations of American Enterprise OR EN.660.250 Identifying and Capturing Markets; (2) EN.660.203 Financial Accounting; (3) EN.661.110 Professional Writing and Ethics OR EN.661.250 Oral Presentations. The catalogue table lists 3 credits on the primary course of each pair and leaves the credit cell blank on the 'or' alternatives (EN.660.250, EN.661.250)."
+    },
+    {
+      "name": "Statistics Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "EN.660.207", "title": "Reasoning with Data", "credits": 3 },
+        { "code": "AS.230.205", "title": "Introduction to Social Statistics", "credits": 4 },
+        { "code": "AS.280.345", "title": "Public Health Biostatistics", "credits": 4 },
+        { "code": "EN.553.211", "title": "Probability and Statistics for the Life Sciences", "credits": 4 },
+        { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+        { "code": "EN.553.430", "title": "Mathematical Statistics", "credits": 4 },
+        { "code": "EN.553.431", "title": "Honors Mathematical Statistics", "credits": 4 }
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Complete one course from the list. Total Credits: 3-4. The list also allows 'Other approved 200-level or higher Statistics course' (3-4 credits, no course code). Footnote: 'A transferred 200-level or higher statistics course without a direct equivalency to a JHU course may be used to fulfill the Statistics Course requirement and does not require an exception.'"
+    },
+    {
+      "name": "Upper-Level Electives",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [
+        { "code": "EN.520.498", "title": "Capstone Design Project l", "credits": 3 },
+        { "code": "EN.540.309", "title": "Product Design Part 1", "credits": 3 },
+        { "code": "EN.580.405", "title": "Radical Innovation in BME", "credits": 3 },
+        { "code": "EN.660.322", "title": "Decision Analytics", "credits": 3 },
+        { "code": "EN.660.332", "title": "Leadership Theory", "credits": 3 },
+        { "code": "EN.660.340", "title": "Management Theory and Practice", "credits": 3 },
+        { "code": "EN.660.352", "title": "New Product Development", "credits": 3 },
+        { "code": "EN.660.407", "title": "Negotiation and Conflict Resolution", "credits": 3 },
+        { "code": "EN.660.408", "title": "Innovation and Entrepreneurship for Energy", "credits": 3 },
+        { "code": "EN.660.459", "title": "Entrepreneurial Spirits", "credits": 3 },
+        { "code": "EN.660.463", "title": "Engineering Management & Leadership", "credits": 3 },
+        { "code": "EN.663.453", "title": "Innovation and Design I", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete two courses from the list. Total Credits: 6. 'Newly-created and newly-approved courses for the Upper-Level Electives may be applied to satisfy this requirement in prior catalogue years.' Footnotes: (1) Clark Scholars may satisfy three credits of the upper-level electives using the three one-credit course sequence EN.660.122 Clark Scholars Engineering Design I, EN.660.230 Clark Scholars Engineering Design II, and EN.660.260 Clark Scholars Engineering Design III. (2) Clark Scholars may satisfy three credits of the upper-level electives with EN.660.329 Social Entrepreneurship Theory and Practice. Community Based Learning. (3) Additional capstone courses may be taken in lieu of Upper-Level Elective."
+    },
+    {
+      "name": "Capstone Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [
+        { "code": "EN.520.499", "title": "Capstone Design Project ll", "credits": 3 },
+        { "code": "EN.540.310", "title": "Product Design Part 2", "credits": 3 },
+        { "code": "EN.601.411", "title": "Computer Science Innovation & Entrepreneurship II", "credits": 3 },
+        { "code": "EN.660.410", "title": "Computer Science Innovation and Entrepreneurship", "credits": 3 },
+        { "code": "EN.660.419", "title": "Strategy Consulting", "credits": 3 },
+        { "code": "EN.660.455", "title": "Reimagining The City to Resist Climate Change", "credits": 3 },
+        { "code": "EN.660.460", "title": "Entrepreneurship", "credits": 3 },
+        { "code": "EN.660.461", "title": "Fundamentals of Product Management", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Complete one course from the list. Total Credits: 3. 'Newly approved courses for the Capstone Course may be applied retroactively to satisfy requirements in prior catalogue years.' Footnotes: (1) Clark Scholars may apply EN.660.415 Clark Scholars Capstone: Service and Leadership towards E&M Capstone requirement. (2) Additional capstone courses may be taken in lieu of an Upper-Level Elective."
+    }
+  ],
+  "gpa_rules": "Grades of C- or higher are required. A maximum of one Satisfactory/Unsatisfactory (S/U) grade may be applied to the Core Courses, Upper-Level Electives, or Capstone Course requirements.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/leadership-education/entrepreneurship-management-minor/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue leaves the credit cell blank for the 'or' alternative courses EN.660.250 (Identifying and Capturing Markets) and EN.661.250 (Oral Presentations); credits recorded as null rather than assumed.",
+    "The Statistics Course group includes a non-coded option 'Other approved 200-level or higher Statistics course' (3-4 credits) that cannot be represented as a course entry; recorded in the group's notes.",
+    "Statistics Course requirement totals 3-4 credits depending on course chosen; the page states the minor requires 21 credits overall (9 core + 3-4 statistics + 6 upper-level + 3 capstone).",
+    "Catalogue note: 'The information below describes the academic requirements for students entering JHU as degree-seeking students in Fall 2026. Students who entered JHU as degree-seeking students prior to Fall 2026 should view the appropriate archived catalogue.' (Page is part of the 2025-2026 JHU Academic Catalogue.)",
+    "Course titles transcribed exactly as printed, including 'Capstone Design Project l' / 'Capstone Design Project ll' (lowercase L used as roman numeral in the catalogue) and the ampersand in EN.601.411's title.",
+    "No double-counting policy is stated on this page.",
+    "Output path prefix 'undefined/' was taken literally as specified by the task; file written under the working directory D:\\Transfer tool\\undefined\\.",
+    "The 'retrieved' field was specified as the literal string 'undefined' in the task template; the actual retrieval date 2026-07-21 was recorded instead."
+  ]
+}

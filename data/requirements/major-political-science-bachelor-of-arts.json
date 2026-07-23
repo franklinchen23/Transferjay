@@ -1,0 +1,133 @@
+{
+  "schema_version": 2,
+  "program": "Political Science, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2025-26",
+  "total_credits_required": 48,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Two courses (6 credits total) in Political Science designated as Writing and Communications courses",
+        "These courses may overlap with the 12 required Political Science courses"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major; for this major, fulfilled by selecting two Political Science courses so designated."
+    },
+    {
+      "name": "Subfield Courses: One 100-level 3-credit course in American Politics (POLI-AP)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "POLI-AP",
+      "sub_constraints": [
+        "Course must be 100-level and 3 credits",
+        "100-level courses beginning with 191 do not count toward introductory political science subfield courses"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Program-wide: a maximum of six courses may come from transfer credit."
+    },
+    {
+      "name": "Subfield Courses: One 100-level 3-credit course in Comparative Politics (POLI-CP)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "POLI-CP",
+      "sub_constraints": [
+        "Course must be 100-level and 3 credits",
+        "100-level courses beginning with 191 do not count toward introductory political science subfield courses",
+        "AS.192.150 States, Regimes & Contentious Politics can count toward the POLI-CP requirement"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "AS.192.150 is an explicitly named exception course that may satisfy this pool-tag requirement. Program-wide: a maximum of six courses may come from transfer credit."
+    },
+    {
+      "name": "Subfield Courses: One 100-level 3-credit course in International Relations (POLI-IR)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "POLI-IR",
+      "sub_constraints": [
+        "Course must be 100-level and 3 credits",
+        "100-level courses beginning with 191 do not count toward introductory political science subfield courses"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Program-wide: a maximum of six courses may come from transfer credit."
+    },
+    {
+      "name": "Subfield Courses: One 100-level 3-credit course in Political Theory (POLI-PT)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": "POLI-PT",
+      "sub_constraints": [
+        "Course must be 100-level and 3 credits",
+        "100-level courses beginning with 191 do not count toward introductory political science subfield courses"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Program-wide: a maximum of six courses may come from transfer credit."
+    },
+    {
+      "name": "Political Science Elective Courses: Three Political Science courses (9 credits) at any level",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "9 credits total",
+        "At least four courses beyond the introductory classes (100-level) must be denoted with a '190' designation (AS.190.xxx), though occasionally there are exceptions; check with the Director of Undergraduate Studies or Political Science Coordinator for exceptions (footnote applies to Political Science elective courses collectively)"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Program-wide: a maximum of six courses may come from transfer credit; only one letter-graded independent study of 3 credits may apply toward the major (unless the coursework is honors thesis-related)."
+    },
+    {
+      "name": "Political Science Elective Courses: Five Political Science courses (15 credits) at the 300- to 400-level",
+      "rule": "choose_n_courses",
+      "n": 5,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "15 credits total, all courses at the 300- to 400-level",
+        "Students are allowed to use one 3-credit, letter-graded independent study toward this requirement; current course numbers include AS.190.535 through AS.190.541 and AS.190.598",
+        "At least four courses beyond the introductory classes (100-level) must be denoted with a '190' designation (AS.190.xxx), though occasionally there are exceptions; check with the Director of Undergraduate Studies or Political Science Coordinator for exceptions (footnote applies to Political Science elective courses collectively)"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Honors Thesis Program: seniors may write a senior research thesis (3-credit thesis colloquium in fall of senior year, then a 3-credit Independent Study in spring if adequate progress is made); all thesis-related courses apply to the total of 12 political science courses required for graduation in the major. Program-wide: a maximum of six courses may come from transfer credit."
+    },
+    {
+      "name": "Cognate Courses",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Courses at any level for a total of 12 credits selected from the following areas: Anthropology, Classics, Comparative Thought & Literature, Economics, English, Geography, History, History of Art, History of Science & Technology, Modern Languages and Literatures, Philosophy, Psychology, Sociology, and interdisciplinary programs",
+        "Courses must be at least 3 credits each"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "All courses applied toward the major must be taken for a letter grade, and students must receive a grade of C or higher. Departmental honors: students who complete a distinguished senior thesis and have a final major GPA (including final semester grades) of 3.7 will be awarded departmental honors.",
+  "double_count_policy": "Writing and Communication courses (6 credits) may overlap with the 12 required Political Science courses. The catalogue does not state a policy on double counting with other majors or minors.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/political-science/political-science-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "The live catalogue page is the 2025-2026 edition (page footer: '2025-2026 JHU Academic Catalogue'), not 2026-27 as requested; catalog_year recorded as stated on the page.",
+    "The catalogue defines requirement groups by pool/tag descriptions (POLI-AP, POLI-CP, POLI-IR, POLI-PT) and level ranges rather than enumerating specific courses, so slots arrays are empty; only AS.192.150 and the independent-study numbers AS.190.535-541 and AS.190.598 are named explicitly, in footnotes.",
+    "The catalogue's single 'Subfield Courses' table row group was split into four groups (one per subfield tag) and 'Political Science Elective Courses' into two groups (any-level vs 300-400 level) because each has a distinct rule; original catalogue group names are preserved as prefixes.",
+    "Footnote 2 ('at least four courses beyond the introductory classes must be AS.190.xxx') applies across the Political Science elective courses collectively and is duplicated in both elective groups' sub_constraints.",
+    "Transfer credit: catalogue states a program-wide maximum of six courses from transfer credit; per-group applicability is not specified, so allows_transfer_credit is true for course groups with the cap recorded in notes, and null where unstated.",
+    "The Department of Political Science does not award credit for the Advanced Placement Exam in government.",
+    "The major requires 12 Political Science courses total (4 subfield + 3 any-level + 5 upper-level) plus 12 cognate credits = 48 credits; Writing and Communication credits overlap and do not add to the total."
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "schema_version": 2,
+  "program": "Public Health Studies, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 63,
+  "total_credits_max": 67,
+  "requirement_groups": [
+    {
+      "name": "Writing in the Major",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.280.101", "title": "Introduction to Public Health", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.280.240", "title": "Research Methods in Public Health", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "For this major the Writing and Communication foundational ability requirement is fulfilled by AS.280.101 and AS.280.240, which also count toward the Public Health Studies Core Courses group (they are the same courses, not additional coursework)."
+    },
+    {
+      "name": "Foundation Courses: Quantitative",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.106", "title": "Calculus I (Biology and Social Sciences)", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Foundation Courses: Natural Science - Biology Lecture Courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        { "primary": { "code": "AS.020.151", "title": "General Biology I", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.020.152", "title": "General Biology II", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.020.303", "title": "Genetics", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.020.305", "title": "Biochemistry", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.020.306", "title": "Cell Biology", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.020.374", "title": "Comparative Physiology", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.280.161", "title": "Biodiversity and Public Health", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Group carries a credit range of 6-8 credits total for the two lecture courses selected."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'Select two Biology Lecture Courses of the following' (6-8 credits). Per-course credits are not listed in the requirements table; AS.020.151 and AS.020.152 credits (3 each) are taken from the Sample Program of Study on the same page."
+    },
+    {
+      "name": "Foundation Courses: Natural Science - Biology Lab Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        { "primary": { "code": "AS.020.153", "title": "General Biology Laboratory I", "credits": 1 }, "alternatives": [] },
+        { "primary": { "code": "AS.020.154", "title": "General Biology Lab II", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.020.315", "title": "Biochemistry Project lab", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.020.316", "title": "Cell Biology Lab", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.020.340", "title": "Developmental Genetics Lab", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.020.377", "title": "Comparative Physiology Lab", "credits": null }, "alternatives": [] },
+        { "primary": { "code": "AS.250.253", "title": "Protein Engineering and Biochemistry Lab", "credits": null }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Group carries a credit range of 1-3 credits for the one lab course selected."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'Select one Biology Lab Course of the following' (1-3 credits). Per-course credits are not listed in the requirements table; AS.020.153 credit (1) is taken from the Sample Program of Study on the same page."
+    },
+    {
+      "name": "Foundation Courses: Social Science",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        { "primary": { "code": "AS.070.132", "title": "Invitation to Anthropology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.140.105", "title": "History of Medicine", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.140.106", "title": "History of Modern Medicine", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.150.219", "title": "Introduction to Bioethics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.180.101", "title": "Elements of Macroeconomics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.180.102", "title": "Elements of Microeconomics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.190.220", "title": "Global Security Politics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.200.101", "title": "Introduction To Psychology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.200.110", "title": "Introduction to Cognitive Psychology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.200.132", "title": "Introduction to Developmental Psychology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.200.133", "title": "Introduction to Social Psychology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.200.209", "title": "Personality", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.200.212", "title": "Psychopathology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.200.222", "title": "Positive Psychology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.230.101", "title": "Introduction to Sociology", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.230.150", "title": "Issues in International Development", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.271.107", "title": "Introduction to Sustainability", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "EN.570.108", "title": "Introduction to Environmental Engineering and Design", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "The two courses must be from two different departments as distinguished by department course number, not name (applies to students matriculating in 2017 or later).",
+        "Other courses may apply with advisor approval.",
+        "Group total: 6 credits."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'Select two introductory social science courses from Table 1.' Slots list Table 1 ('Approved Introductory Level Social Science Courses')."
+    },
+    {
+      "name": "Public Health Studies Core Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        { "primary": { "code": "AS.280.101", "title": "Introduction to Public Health", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.240", "title": "Research Methods in Public Health", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.335", "title": "The Environment and Your Health", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.340", "title": "Fundamentals of Health Policy & Management", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.345", "title": "Public Health Biostatistics", "credits": 4 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.350", "title": "Fundamentals of Epidemiology", "credits": 4 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "For AS.280.345 Public Health Biostatistics: other statistics courses may apply; review the Policy on Statistics Courses Sequencing for details."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Term offerings noted in the catalogue: AS.280.101 (Fall & Spring), AS.280.240 (Fall & Spring), AS.280.335 (Fall & Spring), AS.280.340 (Spring), AS.280.345 (Fall & Spring), AS.280.350 (Fall & Spring)."
+    },
+    {
+      "name": "Social and Behavioral Aspects of Public Health",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "AS.280.355", "title": "Introduction to Social and Behavioral Determinants of Health", "credits": 3 },
+          "alternatives": [
+            { "code": "AS.230.341", "title": "Sociology of Health and Illness", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'Select one of the following: AS.280.355 ... or AS.230.341 ...'."
+    },
+    {
+      "name": "Intermediate Public Health Courses at Homewood",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [
+        { "primary": { "code": "AS.180.289", "title": "Economics Of Health", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.190.405", "title": "Food Politics", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.196.302", "title": "Science and Democracy", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.230.335", "title": "Medical Humanitarianism", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.230.370", "title": "Housing and Homelessness in the United States", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.225", "title": "Population, Health and Development", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.314", "title": "Truth, Evidence, and Influence: Case Studies in Public Health", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.320", "title": "Seminar on Public Health and Well-being in Baltimore", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.330", "title": "Mind-Body Practices and Public Health", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.347", "title": "Health Data Analysis Practicum", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.365", "title": "Public Policy, Politics and Public Health", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.366", "title": "Politics and Public Health", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.390", "title": "Power, Positionality, and Social Change: Theories and Methods of Community Partnerships", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.380", "title": "Global Health Principles and Practices", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.389", "title": "Medicine for the Greater Good: Community Engagement's Role in Health Systems", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.399", "title": "Service-Learning in Baltimore for Community Health, Justice and Well-Being", "credits": 3 }, "alternatives": [] },
+        { "primary": { "code": "AS.280.4xx", "title": "Gordis Teaching Fellowship (rotating topics)", "credits": 3 }, "alternatives": [] }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Courses must be at the 200-400 level.",
+        "All courses must be at least 3 credits.",
+        "Up to two Gordis Teaching Fellowship (GTF) courses may apply (AS.280.4xx courses).",
+        "Other courses may apply with PHS advisor approval.",
+        "Group total: 9 credits."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue wording: 'Select three additional Public Health courses at the 200-400 level from Table 2.' AS.280.4xx is a placeholder code for rotating-topics Gordis Teaching Fellowship courses, not a single fixed course."
+    },
+    {
+      "name": "Applied Experience",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.280.500", "title": "Applied Experience-Public Health", "credits": 2 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "The Applied Experience must be at least 80 hours and 4 weeks long under the supervision of a public health professional.",
+        "Students are eligible to start their AE second semester of sophomore year and must complete the requirement prior to graduation."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Required experiential learning component: students actively engage in and directly contribute to a public health project or program."
+    },
+    {
+      "name": "Courses at Johns Hopkins Bloomberg School of Public Health (BSPH)",
+      "rule": "choose_n_credits",
+      "n": 10,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Students take 15 BSPH credits, which is the equivalent of 10 Homewood credits (the requirements table lists this group as 10 credits).",
+        "Students must have completed all 6 PHS Core courses and be in their final academic year of study before registering for BSPH courses.",
+        "Undergraduates are not permitted to take BSPH courses during the Summer or Winter terms.",
+        "On-site, online, and blended courses can count for this requirement; Independent Research and Special Studies will not.",
+        "The courses PH.120.600 and PH.120.601 may not apply here.",
+        "All BSPH credits must be taken for a letter grade unless a course is only offered as Pass/Fail.",
+        "8 BSPH credits must create a 'focus area' related to a particular topic or taken within a single department; students declare a focus area with their PHS advisor in senior year."
+      ],
+      "allows_transfer_credit": null,
+      "notes": "No enumerated course list; any qualifying BSPH coursework meeting the sub-constraints applies."
+    }
+  ],
+  "offered_terms_known": {
+    "AS.280.101": "Fall and Spring",
+    "AS.280.240": "Fall and Spring",
+    "AS.280.335": "Fall and Spring",
+    "AS.280.340": "Spring",
+    "AS.280.345": "Fall and Spring",
+    "AS.280.350": "Fall and Spring"
+  },
+  "gpa_rules": "All courses must be taken for a letter grade and not S/U, unless the course is not offered as a graded course. Students must earn a C- or higher to count courses toward their Public Health Studies degree. Optional Honors in Public Health Studies requires a major GPA of 3.5 in the final year.",
+  "double_count_policy": "The Writing in the Major requirement (at least 6 credits of Writing and Communication foundational ability coursework in one major) is fulfilled by AS.280.101 and AS.280.240, which simultaneously count as PHS Core courses. Honors courses (AS.280.495 Honors In Public Health - Seminar, fall; AS.280.499 Honors in Public Health, spring) may not count toward any other requirement of the major; they are in addition to major requirements.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/public-health-studies/public-health-studies-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Per-course credits are blank in the catalogue table for most Biology Lecture and Biology Lab options (group ranges 6-8 and 1-3 credits given instead); credits for AS.020.151 (3), AS.020.152 (3), and AS.020.153 (1) were filled from the Sample Program of Study on the same page, all others left null.",
+    "Credits for 'or' alternatives AS.110.108 and AS.230.341 are not stated in the catalogue table; left null.",
+    "Total credits: the requirements table states 'Total Credits 63-67' but the Sample Program of Study on the same page sums to 'Total Credits 61-65' - an internal inconsistency in the catalogue; the requirements-table figure (63-67) was used for total_credits_required/max.",
+    "The BSPH requirement is modeled as choose_n_credits with n=10 (Homewood-equivalent credits per the requirements table); the actual BSPH-side load is 15 BSPH credits.",
+    "AS.280.4xx (Gordis Teaching Fellowship) is a rotating-topics placeholder, not a single transcribable course code.",
+    "The optional Honors in Public Health Studies track (AS.280.495 fall + AS.280.499 spring, major GPA 3.5, final year) is not modeled as a requirement group because it is optional and additive to major requirements.",
+    "catalog_year set to 2026-27 per task instruction; the extracted page section does not itself display an edition year.",
+    "Transfer credit applicability is not addressed anywhere in the major requirements text; allows_transfer_credit left null for all groups."
+  ]
+}

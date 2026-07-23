@@ -1,0 +1,675 @@
+{
+  "schema_version": 2,
+  "program": "Mechanical Engineering, Bachelor of Science",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BS",
+  "catalog_year": "2026-27",
+  "total_credits_required": 125,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "University Requirements",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must meet the University requirements and the Whiting School of Engineering requirements (see Requirements for a Bachelor's Degree in the Catalogue), as well as the departmental major requirements. These are described elsewhere in the Catalogue and not enumerated on this page."
+    },
+    {
+      "name": "First-Year Seminar or Design Cornerstone Requirement",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": null, "title": "One FYS or Design Cornerstone course", "credits": 2 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Course is 2-3 credits; must be completed with a grade of Satisfactory (S)",
+        "Requirement waived for students who transfer into the university after the first year; they must still complete the minimum number of required credits to graduate"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Footnote: Mechanical Engineering majors are required to take mechanical engineering design courses in their first year and may therefore benefit more from enrolling in a 3-credit, discussion-based FYS course rather than the Design Cornerstone course. Total credits 2-3."
+    },
+    {
+      "name": "FA1 Writing and Communication",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.661.110", "title": "Professional Writing and Ethics", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "EN.661.250", "title": "Oral Presentations", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Writing ePortfolio Assignment: must be assessed at least proficient in one writing ePortfolio assignment (courses identified in SIS by EN Foundational Ability tag FA1.1eP)",
+        "Oral Communication ePortfolio Assignment: must be assessed at least proficient in one oral communication ePortfolio assignment (courses identified in SIS by EN Foundational Ability tag FA1.2eP)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Four-part requirement: (1) one foundational writing course, (2) writing ePortfolio assignment, (3) one foundational oral communication course, (4) oral communication ePortfolio assignment. Within the major, EN.530.329 carries FA1.1eP and EN.530.352 carries FA1.2eP. Foundational Abilities require grades of C- or higher; no S/U grades accepted except where a course is offered on an S/U basis only."
+    },
+    {
+      "name": "FA2 Scientific and Quantitative Reasoning",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 }
+          ]
+        },
+        {
+          "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Natural Science and Laboratory options in the FA2 table are lecture+lab pairs: AS.171.102 & AS.173.112, or AS.171.108 & AS.173.112, each pair totaling 5 credits",
+        "Per Basic Sciences footnote, AS.171.106 Electricity and Magnetism I with AS.173.116 Electricity and Magnetism Laboratory also meets the FA2 natural science requirement",
+        "If EN.500.112 Gateway Computing: JAVA is taken, majors are still expected to be proficient in Python; EN.500.133 Bootcamp: Python is recommended to build this proficiency"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "All five parts double-count with major requirements: Calculus I, Calculus II, and Probability and Statistics apply to the Mathematics requirement; the computing course applies to the ME Core Courses requirement; one natural science lecture and its lab apply to the Basic Sciences requirement."
+    },
+    {
+      "name": "FA3 Creative Expression",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA3",
+      "sub_constraints": [
+        "At least three credits must be earned through a course tagged FA3 (EN Foundational Ability tag FA3 in SIS)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of a combined minimum of 12 credits across FA3 and FA4 coursework."
+    },
+    {
+      "name": "FA4 Engagement with Society",
+      "rule": "choose_n_credits",
+      "n": 3,
+      "slots": [],
+      "pool_tag": "FA4",
+      "sub_constraints": [
+        "At least three credits must be earned through a course tagged FA4 (EN Foundational Ability tag FA4 in SIS)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Part of a combined minimum of 12 credits across FA3 and FA4 coursework."
+    },
+    {
+      "name": "Additional FA3/FA4 Credits",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": "FA3 or FA4",
+      "sub_constraints": [
+        "In addition to the required FA3 and FA4 courses, students must complete six additional credits from any combination of FA3 or FA4 courses, for a total of 12 credits in FA3 and FA4"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue states this rule inside both the FA3 and FA4 sections; modeled here as a separate group to capture the 12-credit combined total."
+    },
+    {
+      "name": "FA5 Ethical Reflection",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.660.463", "title": "Engineering Management & Leadership", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Ethical Reflection ePortfolio Assignment: must be assessed at least proficient in one ethical reflection ePortfolio assignment (courses identified in SIS by EN Foundational Ability tag FA5eP)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The department specifies EN.660.463 to satisfy both the FA5 Foundational Course in Ethical Reflection requirement and the Mechanical Engineering Core Courses requirement. EN.530.403 carries FA5eP."
+    },
+    {
+      "name": "FA6 Conceiving of and Realizing Projects",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": "FA6eP",
+      "sub_constraints": [
+        "Must be assessed at least proficient in two conceiving of and realizing projects ePortfolio assignments (courses identified in SIS by EN Foundational Ability tag FA6eP)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Within the major, EN.530.116, EN.530.216, and EN.530.403 carry FA6eP assignments."
+    },
+    {
+      "name": "Mathematics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.202", "title": "Calculus III", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.211", "title": "Honors Multivariable Calculus", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.291", "title": "Linear Algebra and Differential Equations", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.110.201 + AS.110.302", "title": "Linear Algebra and Differential Equations and Applications", "credits": null },
+            { "code": "AS.110.212 + AS.110.302", "title": "Honors Linear Algebra and Differential Equations and Applications", "credits": null },
+            { "code": "EN.553.295 + AS.110.302", "title": "Linear Algebra for Data Science and Differential Equations and Applications", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.553.311", "title": "Intermediate Probability and Statistics", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 19 credits in mathematics is required",
+        "Students who receive a waiver for Calculus I and/or II, or who transfer in courses with fewer credits than the corresponding JHU courses, must complete additional mathematics coursework to meet the 19-credit requirement",
+        "Grades of C- or higher are required; no Satisfactory/Unsatisfactory (S/U) grades will be accepted",
+        "The linear algebra/differential equations slot is 4-8 credits depending on which option is chosen (catalogue lists 4-8)",
+        "Footnote 1: Majors are required to take one upper-level (300-level or higher) course in probability and statistics; a three-credit upper-level course would satisfy this, but as of this writing only four-credit upper-level probability and statistics courses are offered at the undergraduate level at JHU"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Catalogue table Total Credits: 20-24. AS.110.108, AS.110.109, and EN.553.311 also satisfy the FA2 requirement. Two-course alternatives are encoded with codes joined by ' + '."
+    },
+    {
+      "name": "Basic Sciences",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.530.123", "title": "Introduction to Mechanics I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.124", "title": "Introduction to Mechanics II", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.030.101", "title": "Introductory Chemistry I", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.171.102", "title": "General Physics: Physical Science Major II", "credits": 4 },
+          "alternatives": [
+            { "code": "AS.171.108", "title": "General Physics for Physical Science Majors (AL)", "credits": null },
+            { "code": "AS.171.106", "title": "Electricity and Magnetism I", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "AS.173.112", "title": "General Physics Laboratory II", "credits": 1 },
+          "alternatives": [
+            { "code": "AS.173.116", "title": "Electricity and Magnetism Laboratory", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "A minimum of 13 credits in basic sciences is required; students who transfer in courses with fewer credits than the corresponding JHU course credits must make up the difference with additional Basic Sciences coursework",
+        "Students who receive exam credit for AS.171.101 General Physics: Physical Science Major I are not required to take EN.530.123 Introduction to Mechanics I, but must complete EN.530.124 Introduction to Mechanics II",
+        "Students who receive exam credit for AS.171.102 do not receive credit for the associated lab and must still complete AS.173.112 General Physics Laboratory II",
+        "Students who transfer into the major after the first year may use AS.171.101 General Physics: Physical Science Major I, AS.171.105 Classical Mechanics I, or AS.171.107 General Physics for Physical Sciences Majors (AL) to satisfy the Introduction to Mechanics I and II requirements",
+        "Grades of C- or higher are required; no Satisfactory/Unsatisfactory (S/U) grades will be accepted",
+        "Footnote 2: to meet FA2, majors must take either AS.171.102 and AS.173.112, or AS.171.108 and AS.173.112, or AS.171.106 and AS.173.116"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 13. Footnote 1: a transfer chemistry course without a direct equivalency to AS.030.101 Introductory Chemistry I may be applied to satisfy the requirement without an exception."
+    },
+    {
+      "name": "Mechanical Engineering Core Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.107", "title": "MechE Undergraduate Seminar I", "credits": 0.5 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.108", "title": "MechE Undergraduate Seminar II", "credits": 0.5 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.111", "title": "Intro to MechE Design and CAD", "credits": 2 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.115", "title": "MechE Freshman Lab I", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.116", "title": "MechE Freshman Lab II (FA6eP)", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.202", "title": "MechE Dynamics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.212", "title": "MechE Dynamics Laboratory", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.215", "title": "Mechanics-Based Design", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.216", "title": "Mechanics-Based Design Laboratory (FA6eP)", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.231", "title": "Mechanical Engineering Thermodynamics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.232", "title": "Mechanical Engineering Thermodynamics Laboratory", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.241", "title": "Electronics and Instrumentation", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.520.230", "title": "Mastering Electronics", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.243", "title": "Electronics and Instrumentation Laboratory", "credits": 1 },
+          "alternatives": [
+            { "code": "EN.520.231", "title": "Mastering Electronics Laboratory", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.254", "title": "Manufacturing Engineering", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.327", "title": "Introduction to Fluid Mechanics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.329", "title": "Introduction to Fluid Mechanics Laboratory (FA1.1eP)", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.334", "title": "Heat Transfer", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.335", "title": "Heat Transfer Laboratory", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.343", "title": "Design and Analysis of Dynamical Systems", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.344", "title": "Design and Analysis of Dynamical Systems Laboratory", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.352", "title": "Materials Selection (FA1.2eP)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.560.201", "title": "Statics & Mechanics of Materials", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.560.211", "title": "Statics & Mechanics of Materials Laboratory", "credits": 1 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.660.463", "title": "Engineering Management & Leadership (FA5 Foundational Course in Ethical Reflection)", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grades of C- or higher are required for all Core Requirements; no Satisfactory/Unsatisfactory (S/U) grade will be accepted",
+        "Footnote 2: majors may substitute EN.520.230 Mastering Electronics and EN.520.231 Mastering Electronics Laboratory, together, for EN.530.241 Electronics and Instrumentation and EN.530.243 Electronics and Instrumentation Laboratory (paired substitution)",
+        "Students who earn AP credit for EN.500.112 Gateway Computing: JAVA must either complete an additional three-credit programming course or complete EN.500.112/113 on campus; EN.601.220 Intermediate Programming or EN.601.226 Data Structures may satisfy the additional programming requirement and will also count toward one Technical Elective requirement",
+        "Students who transfer into the major after the first year may substitute one of the following introductory engineering courses for EN.530.111 and EN.530.115: EN.500.101 What Is Engineering?, EN.510.106 Foundations of Materials Science & Engineering, EN.520.137 First Year ECE Design, EN.560.100 Civilization Engineered: Structures and Systems, or EN.570.108 Introduction to Environmental Engineering and Design"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total Credits: 50. EN.500.113 is preferred and satisfies FA2; footnote 1: if EN.500.112 is taken, majors are still expected to be proficient in Python (EN.500.133 Bootcamp: Python recommended)."
+    },
+    {
+      "name": "Capstone Design Courses",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.530.403", "title": "MechE Senior Design Project I (FA5eP, FA6eP)", "credits": null },
+          "alternatives": [
+            { "code": "EN.660.345", "title": "Multidisciplinary Engineering Design 1", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.404", "title": "MechE Senior Design Project II", "credits": null },
+          "alternatives": [
+            { "code": "EN.660.346", "title": "Multidisciplinary Engineering Design 2", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Complete one of two options; students must complete both courses in a single option to satisfy the Capstone Design requirement (Option 1: EN.530.403 + EN.530.404; Option 2: EN.660.345 + EN.660.346)",
+        "The EN.660.345/EN.660.346 option is available to students who have successfully completed at least 80 credits and five semesters, or with permission from the Mechanical Engineering Director of Undergraduate Studies",
+        "Students who wish to use MultiD courses to fulfill the Capstone Design requirement must obtain permission from their academic advisor before registering",
+        "Grades of C- or higher are required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 8. Per-course credits are not listed in the catalogue table; only the 8-credit total is given. Options are modeled as slot alternatives; mixing options is not permitted."
+    },
+    {
+      "name": "Mechanical Engineering Electives",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        {
+          "primary": { "code": "AS.270.366", "title": "Spacecraft Instrumentation Project", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.520.495", "title": "Microfabrication Laboratory", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.560.449", "title": "Energy Systems", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.660.345", "title": "Multidisciplinary Engineering Design 1", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.660.346", "title": "Multidisciplinary Engineering Design 2", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Two Mechanical Engineering (EN.530) courses at the 300-level or higher are required; alternatively, the Mechanical Engineering-related courses enumerated in the slots may be used to satisfy this requirement",
+        "A maximum of six credits of letter-graded Customized Academic Learning (CAL) may be applied towards the Mechanical Engineering Elective and Technical Elective requirements combined",
+        "A maximum of three credits of undergraduate research (EN.530.501 Undergraduate Research, EN.530.511 Group Undergraduate Research, EN.530.597 Research - Summer, or equivalent course numbers from other departments) may count toward electives",
+        "A maximum of three credits of independent study (EN.530.526, EN.530.527 Independent Study, EN.530.599 Independent Study, or equivalent course numbers from other departments) may count toward electives",
+        "Students may not count more than three credits of undergraduate research or more than three credits of independent study toward their electives",
+        "CAL work completed through other departments requires approval from the Mechanical Engineering Director of Undergraduate Studies",
+        "Grades of C- or higher are required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 6. The slots enumerate only the named ME-related alternates; any EN.530 course at the 300-level or higher also qualifies. Footnote 1: EN.660.345 and EN.660.346 may be used to satisfy either the Capstone Design requirement or Mechanical Engineering Electives, but not both."
+    },
+    {
+      "name": "Technical Electives",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [
+        {
+          "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.226", "title": "Data Structures", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least three courses and nine credits are required",
+        "Courses must be at the 300-level or higher and carry an area designation of Engineering (E), Quantitative (Q), or Natural Science (N)",
+        "As an exception, students may apply either EN.601.220 Intermediate Programming or EN.601.226 Data Structures toward this requirement, but not both",
+        "A maximum of six credits of letter-graded Customized Academic Learning (CAL) may be applied towards the Mechanical Engineering Elective and Technical Elective requirements combined",
+        "A maximum of three credits of undergraduate research (EN.530.501, EN.530.511, EN.530.597, or equivalent course numbers from other departments) may count toward electives",
+        "A maximum of three credits of independent study (EN.530.526, EN.530.527, EN.530.599, or equivalent course numbers from other departments) may count toward electives",
+        "Students may not count more than three credits of undergraduate research or more than three credits of independent study toward their electives",
+        "Grades of C- or higher are required; no S/U grades accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total Credits: 9. The two slots listed are the only explicitly named exception courses; the pool is otherwise any 300-level+ course with an E, Q, or N area designation."
+    },
+    {
+      "name": "Aerospace Track",
+      "rule": "choose_n_courses",
+      "n": 5,
+      "slots": [
+        {
+          "primary": { "code": "AS.171.321", "title": "Introduction to Space, Science, and Technology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.318", "title": "Remote Sensing of the Environment", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.270.366", "title": "Spacecraft Instrumentation Project", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.418", "title": "Aerospace Structures", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.530.619", "title": "Aerospace Structures", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.424", "title": "Dynamics of Robots and Spacecraft", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.530.624", "title": "Dynamics of Robots and Spacecraft (Graduate)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.425", "title": "Mechanics of Flight", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.427", "title": "Intermediate Fluid Mechanics", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.530.627", "title": "Intermediate Fluid Mechanics (graduate)", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.432", "title": "Jet & Rocket Propulsion", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.438", "title": "Aerospace Materials", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.530.638", "title": "Aerospace Materials", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.465", "title": "Spacecrafts, Submarines, and Glaciers: Solid Mechanics in Extreme Environments", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.470", "title": "Space Vehicle Dynamics & Control", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.483", "title": "Applied Computational Modeling in Aerodynamics and Heat Transfer", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.530.683", "title": "Applied Computational Modeling in Aerodynamics and Heat Transfer", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Five courses are required for the track; a sixth course is highly recommended, though not required",
+        "Track courses can be counted toward the Mechanical Engineering Elective and Technical Elective requirements",
+        "A grade of C- or higher is required; no Satisfactory/Unsatisfactory (S/U) grade will be accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "OPTIONAL: Declaring a track is not required; students may simply take courses that satisfy the track requirements. Newly-created and newly-approved courses for the tracks may be applied to satisfy this requirement in prior catalogue years."
+    },
+    {
+      "name": "Biomechanics Track",
+      "rule": "choose_n_courses",
+      "n": 5,
+      "slots": [
+        {
+          "primary": { "code": "EN.510.426", "title": "Misfolding diseases and the thermodynamics of protein folding", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.410", "title": "Biomechanics of the Cell", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.429", "title": "Musculoskeletal Biomechanics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.431", "title": "Biomechanics of Development", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.445", "title": "Introduction to Biomechanics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.448", "title": "Biosolid Mechanics", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.530.648", "title": "Biosolid Mechanics", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.468", "title": "Locomotion Mechanics: Fundamentals", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.530.668", "title": "Locomotion Mechanics: Fundamentals", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.469", "title": "Locomotion Mechanics: Recent Advances", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.530.669", "title": "Locomotion Mechanics: Recent Advances", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.493", "title": "Fabrication of Biomaterials, Engineered Tissues and Food", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.610", "title": "Quantitative Cell Mechanics", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.672", "title": "Biosensing & BioMEMS", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.520.495", "title": "Microfabrication Laboratory", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.409", "title": "Introduction to Mechanobiology", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.530.443", "title": "Fundamentals, Design Principles and Applications of Microfluidic Systems", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.530.643", "title": "Fundamentals, Design Principles and Applications of Microfluidic Systems", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.474", "title": "Effective and Economic Design for Biomedical Instrumentation", "credits": 4 },
+          "alternatives": [
+            { "code": "EN.530.674", "title": "Effective and Economic Design for Biomedical Instrumentation", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.530.480", "title": "Image Processing and Data Visualization", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.580.456", "title": "Neural and Rehabilitation Engineering", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Five courses are required in total",
+        "At least 2 courses must come from the first list: EN.510.426, EN.530.410, EN.530.429, EN.530.431, EN.530.445, EN.530.448 (or EN.530.648), EN.530.468 (or EN.530.668), EN.530.469 (or EN.530.669), EN.530.493, EN.530.610, EN.530.672",
+        "The additional 3 courses may come from the second list (EN.520.495, EN.530.409, EN.530.443 (or EN.530.643), EN.530.474 (or EN.530.674), EN.530.480, EN.580.456) or from the first list",
+        "Track courses can be counted toward the Mechanical Engineering Elective and Technical Elective requirements",
+        "A grade of C- or higher is required; no Satisfactory/Unsatisfactory (S/U) grade will be accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "OPTIONAL: Declaring a track is not required; students may simply take courses that satisfy the track requirements. Newly-created and newly-approved courses for the tracks may be applied to satisfy this requirement in prior catalogue years."
+    },
+    {
+      "name": "Free Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Elective courses to reach 125 credits",
+        "Grades of D or higher are required; Satisfactory (S) grades will be accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Grades of C- or higher are required (no S/U) for the Mathematics, Basic Sciences, and all Core Requirements (Mechanical Engineering Core Courses, Capstone Design Courses, Mechanical Engineering Electives, Technical Electives) and for track courses. Foundational Abilities require grades of C- or higher with no S/U grades accepted, except where a course is offered on an S/U basis only (e.g., Bootcamp Computing courses); FA ePortfolio assignments require a minimum assessment of 'Proficient'. The FYS/Design Cornerstone course requires a grade of Satisfactory (S). Free Electives require grades of D or higher and Satisfactory (S) grades are accepted. Departmental Honors are awarded to students with a cumulative GPA of 3.50 (evaluated for both primary and additional majors in mechanical engineering).",
+  "double_count_policy": "FA2 courses double-count with major requirements: AS.110.108, AS.110.109, and EN.553.311 also apply to the Mathematics requirement; the Gateway Computing course also applies to the ME Core Courses requirement; one natural science lecture and its lab also apply to the Basic Sciences requirement. EN.660.463 satisfies both the FA5 foundational course requirement and the ME Core Courses requirement. EN.660.345 and EN.660.346 may satisfy either the Capstone Design requirement or the Mechanical Engineering Electives requirement, but not both. Only one of EN.601.220 or EN.601.226 may be applied toward the Technical Electives; if used to satisfy the additional programming requirement (after AP credit for EN.500.112), it also counts toward one Technical Elective. Aerospace and Biomechanics track courses can be counted toward the Mechanical Engineering Elective and Technical Elective requirements. FA1/FA5/FA6 ePortfolio assignments are embedded in core courses (EN.530.329 FA1.1eP, EN.530.352 FA1.2eP, EN.530.403 FA5eP, EN.530.116/EN.530.216/EN.530.403 FA6eP).",
+  "source_url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/mechanical-engineering/mechanical-engineering-bachelor-science/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Page states these are requirements for students entering JHU as degree-seeking students in Fall 2026; recorded as catalog_year 2026-27.",
+    "Capstone Design table lists no per-course credits, only Total Credits 8; per-course credits set to null.",
+    "Two-course alternative sequences in the Mathematics group (e.g., AS.110.201 & AS.110.302) are encoded as a single alternative with codes joined by ' + '; the catalogue shows the linear algebra/differential equations slot as 4-8 credits depending on option.",
+    "Mathematics table total is 20-24 credits while the stated minimum is 19 credits; both figures are from the catalogue.",
+    "FA2 Natural Science and Laboratory is listed in the catalogue as lecture+lab pairs (AS.171.102 & AS.173.112 or AS.171.108 & AS.173.112, 5 credits each); modeled as separate lecture and lab slots consistent with the Basic Sciences table, with the pairing rule in sub_constraints.",
+    "Mechanical Engineering Electives: the primary pool is any EN.530 course at the 300-level or higher (not enumerable); only the five named ME-related alternates are listed as slots.",
+    "Technical Electives pool is defined by level (300+) and area designation (E/Q/N) rather than a course list; only the two named exception courses are listed as slots.",
+    "Aerospace and Biomechanics tracks are optional specializations, included as requirement groups marked OPTIONAL in notes; the Biomechanics track's two-tier rule (2 from first list + 3 from either list) is captured in sub_constraints.",
+    "The 12-credit FA3/FA4 combined requirement is modeled as three groups (FA3 minimum 3 credits, FA4 minimum 3 credits, plus 6 additional credits from any combination).",
+    "EN.530.526 is listed in the catalogue without a title in the independent study cap note.",
+    "Offered terms are not stated on this page; offered_terms_known left empty."
+  ]
+}

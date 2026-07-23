@@ -1,0 +1,45 @@
+{
+  "program": "Philosophy, Minor",
+  "type": "minor",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 21,
+  "requirement_groups": [
+    {
+      "name": "One course in history of philosophy (ancient or modern)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "At least one course in the history of philosophy, either ancient (PHIL-ANCIEN pos tag) or modern (PHIL-MODERN pos tag). Catalogue lists this row as 3 credits. No specific course codes are enumerated; any course carrying the relevant area tag qualifies."
+    },
+    {
+      "name": "Two courses, each from a different focal area",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "At least one course each in two of the following three areas: (1) Logic, philosophy of science, or philosophy of mathematics (PHIL-LOGSCI); (2) Ethics, aesthetics, or political philosophy (PHIL-ETHICS); (3) Philosophy of mind, theory of knowledge, philosophy of language, or metaphysics (PHIL-MIND). Catalogue lists this row as 6 credits total. No specific course codes are enumerated; courses qualify via area (pos) tags."
+    },
+    {
+      "name": "Four additional courses",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "Catalogue lists this row as 12 credits total. Courses that apply toward the additional electives must either be offered by the Philosophy Department or cross-listed with the department. All electives must be at least 3 credits each. Minor restriction: either AS.150.111 Philosophic Classics or AS.150.112 Philosophical Problems, but not both, may count as one of the seven courses; neither is a required course."
+    }
+  ],
+  "gpa_rules": "Students must earn a grade of C- or better in all minor requirements, and courses may not be taken satisfactory/unsatisfactory.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/philosophy/philosophy-minor/",
+  "retrieved": "undefined",
+  "confidence": "high",
+  "extraction_issues": [
+    "The catalogue (2026-27 edition) does not enumerate specific course codes for any requirement group; requirements are defined by seven departmental courses distributed across area tags (PHIL-ANCIEN, PHIL-MODERN, PHIL-LOGSCI, PHIL-ETHICS, PHIL-MIND), so all courses arrays are empty by design, not omission.",
+    "Transfer credit policy (applies to whole minor): 'Courses taken at another institution that are not directly equivalent to a JHU course may not apply toward the minor without permission of the Director of Undergraduate Studies.' allows_transfer_credit set true per group with this caveat.",
+    "AS.150.111 Philosophic Classics and AS.150.112 Philosophical Problems are mentioned only in Minor Restrictions (at most one of the two may count toward the seven courses); their credit values are not stated on this page, so they are not listed in a courses array.",
+    "No double-counting policy with majors/other minors is stated on this page.",
+    "The total of 21 credits comes from the catalogue's Course List table (3 + 6 + 12); the prose expresses the requirement as seven departmental courses."
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "program": "Critical Diaspora Studies, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "total_credits_required": null,
+  "requirement_groups": [
+    {
+      "name": "Introductory Course",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.305.101", "title": "Introduction to Critical Diaspora Studies", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    },
+    {
+      "name": "Methods Course",
+      "rule": "all",
+      "n": null,
+      "courses": [
+        { "code": "AS.305.111", "title": "Methods in Critical Diaspora Studies (or equivalent)", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue lists the course as 'AS.305.111 Methods in Critical Diaspora Studies (or equivalent)'."
+    },
+    {
+      "name": "Critical Diaspora Studies Primary Focus Area Requirement",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "12 credits. Choose four courses in one of the following focus areas: Migration and Borders (CDS-MB), Global Indigeneities (CDS-GI), Empires, Wars, and Carceralities (CDS-EWC), Solidarities, Social Movements, and Citizenship (CDS-SSMC). Two of four courses must be at the 300-level or higher; the other two may be at any level. Footnote: First-Year Seminar can count toward primary focus area requirement at the 100-level with permission of the Director of Undergraduate Studies. No specific course list is published on the requirements page."
+    },
+    {
+      "name": "Secondary Focus Area Courses",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "9 credits. Three courses from a CDS focus area other than the student's primary focus area. At least one of these courses must be at the 300-level or higher; the two others may be at any level. Footnote: First-Year Seminar can count toward secondary focus area requirement at the 100-level if not counted toward primary focus area requirement."
+    },
+    {
+      "name": "Tertiary Focus Area Course",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "3 credits. One course at any level from a third CDS focus area."
+    },
+    {
+      "name": "Community-Engaged Learning Courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "6 credits. Two consecutive community-engaged learning courses, or nonconsecutive at other points in consultation with the Director of Undergraduate Studies. Footnote: Consult with Director of Undergraduate Studies to understand which courses are approved as Community-Engaged Learning Courses. Usually, they will carry the CSC-CE POS tag."
+    },
+    {
+      "name": "Foreign Language Courses",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "12-18 credits. Complete the language requirement of four courses in a foreign language through the intermediate level. Footnote: Modern languages offered at JHU are automatically accepted towards this requirement. Other relevant languages can meet the requirement with approval of the Director of Undergraduate Studies. Students may waive some or all of the language requirement by taking a placement exam and in consultation with the Director of Undergraduate Studies."
+    },
+    {
+      "name": "Writing and Communication in the Major",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "Students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major. For this major, students would be able to fulfill this requirement by completing the required course AS.305.111 Methods in Critical Diaspora Studies and selecting 3 credits of elective coursework in the major that is designated as Writing and Communications. (Overlaps with the Methods Course requirement; not an additional 6 credits on top of the table total.)"
+    }
+  ],
+  "gpa_rules": "CDS Majors must receive a grade of C- or better in all major requirements and no major requirements may be taken satisfactory/unsatisfactory.",
+  "double_count_policy": "Not stated for double-counting across majors/minors. Within the major: a First-Year Seminar can count toward the primary focus area requirement at the 100-level with permission of the Director of Undergraduate Studies, or toward the secondary focus area requirement at the 100-level if not counted toward the primary focus area requirement.",
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/chloe-center/critical-diaspora-studies-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Total credits is stated inconsistently in the source: the prose says 'a total of 48-56 credits' while the requirements table's Total Credits row says '48-54' (the range comes from the 12-18 credit foreign language requirement); the sample program of study totals 53 credits. total_credits_required set to null because a single number cannot be given; the table range is 48-54.",
+    "Overall constraint from prose: the total must include 36 credits of courses in CDS (AS Critical Study of Racism, Immigration, & Colonialism) or cross-listed with CDS.",
+    "Focus area, community-engaged learning, and foreign language groups do not publish explicit course lists on this catalogue page, so their courses arrays are empty; courses are identified by focus-area POS tags (CDS-MB, CDS-GI, CDS-EWC, CDS-SSMC) and the CSC-CE tag.",
+    "Transfer credit policy is not stated on the page (allows_transfer_credit left null); the foreign language requirement can be partially or fully waived by placement exam in consultation with the Director of Undergraduate Studies.",
+    "The 'Writing and Communication in the Major' group (6 credits) is satisfied partly by AS.305.111, which is also the Methods Course requirement, so it overlaps rather than adds credits.",
+    "The catalogue is the 2026-27 edition; the page has no separate Requirements tab — all content is in a single section."
+  ]
+}

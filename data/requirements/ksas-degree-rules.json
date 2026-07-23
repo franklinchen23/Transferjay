@@ -1,0 +1,146 @@
+{
+  "program": "Requirements for a Bachelor's Degree — Zanvyl Krieger School of Arts and Sciences (KSAS), Johns Hopkins University (2026-27 e-catalogue; applies to students entering JHU as degree-seeking students in Fall 2026)",
+  "type": "degree-rules",
+  "school": "KSAS",
+  "degree": null,
+  "total_credits_required": 120,
+  "requirement_groups": [
+    {
+      "name": "Total Degree Credit Requirement",
+      "rule": "choose_n_credits",
+      "n": 120,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "The Bachelor of Arts degree requires 120 credits. The Bachelor of Science degree, whether in Arts and Sciences or Engineering, requires from 120 to 130 credits, depending on the major; no program may require more than 130 credits. For a degree requiring 120 total credits, a maximum of 20 approved credits from other sources (transfer + exam) may be counted towards the total degree credit requirement, even if more than 20 external credits were used to satisfy other requirements (total = degree credits minus 100-credit freshman residency; e.g., a 126-credit program allows 26 external credits toward the total). The total is a distinct requirement, not merely a tally of courses used for other requirement areas."
+    },
+    {
+      "name": "Residency Requirement for Freshmen",
+      "rule": "choose_n_credits",
+      "n": 100,
+      "courses": [],
+      "allows_transfer_credit": false,
+      "notes": "Students who enter the university from high school must complete at least 100 credits at JHU. Counts toward residency: courses taken after matriculation in fall/intersession/spring/summer at JHU; credits from an approved Hopkins Semester experience; courses in other divisions of the university; Baltimore Student Exchange Program (BSEP) courses during fall and spring semesters only; approved study abroad programs (up to 30 credits considered in-residence); plus JHU courses taken prior to matriculation as a degree-seeking student. All students must complete a minimum of four semesters in residence as a full-time student, and must be in residence for at least two of the final four semesters, including the final semester prior to graduation (if not in their ninth semester or beyond)."
+    },
+    {
+      "name": "Residency Requirement for Transfer Students",
+      "rule": "choose_n_credits",
+      "n": 60,
+      "courses": [],
+      "allows_transfer_credit": false,
+      "notes": "Students who enter the university as transfer students must complete at least 60 credits at JHU. Counts toward residency: courses taken after matriculation in fall/intersession/spring/summer at JHU; approved Hopkins Semester experience; courses in other divisions of the university; BSEP during fall and spring semesters only; summer and intersession study abroad programs sponsored by Hopkins departments. Transfer students must also complete at least four full-time semesters in residence at JHU (fall/spring study abroad does not count toward the four-semester requirement) and must be in residence for at least two of their final four semesters, including the final semester prior to graduation (if not in their fifth semester or beyond for entrants as juniors, or seventh semester or beyond for entrants as sophomores). Peabody double-degree students must complete at least 48 credits in either KSAS or WSE."
+    },
+    {
+      "name": "Cumulative Grade Point Average Requirement",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": false,
+      "notes": "A 2.00 cumulative GPA is required for degree completion. Grades earned in transfer courses do not appear on the Hopkins record and do not contribute to the grade point average."
+    },
+    {
+      "name": "First-Year Foundation Requirement (KSAS students)",
+      "rule": "all",
+      "n": 2,
+      "courses": [
+        { "code": "AS.001.xxx", "title": "First-Year Seminar (FYS)", "credits": null },
+        { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": 3 }
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Two-course requirement. (1) First-Year Seminar (AS.001.xxx): required in the fall of the first year, graded S/U; after enrolling, students may not drop their FYS without adding a different one. (2) AS.004.101 Reintroduction to Writing: must be taken for a letter grade and passed with C- or higher; if not completed with C- or higher in the first year, must be reattempted in the fall of sophomore year. Reintroduction to Writing does NOT fulfill the FA1 Writing and Communication requirement but does fulfill other Foundational Abilities (varies by section). First-year students cannot be exempted from Reintroduction to Writing based on transfer of another writing course. KSAS transfer students instead take a 19-person-or-smaller KSAS seminar in lieu of FYS (letter grade or S/U; may also fulfill an FA and/or major/minor requirement; AS.004.101 may not count as the seminar), must complete AS.004.101 in their first fall semester in KSAS (letter grade, C- or higher), and may request review of a prior writing course to substitute for Reintroduction to Writing (via the University Writing Program)."
+    },
+    {
+      "name": "Foundational Ability FA1: Writing and Communication",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "15 credits with the FA1 tag, including 6 credits of 'Writing and Communication in the Major': at least 6 FA1 credits must be in coursework that also counts toward a requirement of one Arts and Sciences major (primary or additional; the course need not be offered by the major's home department; these credits double count with the 15 FA1 credits and with the major itself). FA1 courses must be taken for a letter grade and a grade of C- or better is required. Transfer limits: KSAS students may transfer up to 6 credits for Writing and Communication; the FA1 tag will NOT automatically apply to transfer courses even if articulated as directly equivalent — students must request review by the University Writing Program. Exam credits (AP/IB/GCE/foreign) may not fulfill any Foundational Ability for Arts and Sciences students. Composition courses not taught in English may transfer but may not be used for FA1."
+    },
+    {
+      "name": "Foundational Ability FA2: Science and Data",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "15 credits with the FA2 tag. May be taken for a letter grade or Satisfactory/Unsatisfactory; a letter grade of D or better, or a Satisfactory (S) grade, fulfills the requirement. Transfer courses can be assigned this FA by departmental faculty evaluators (based on course description and similar JHU offerings). Exam credits (AP/IB/GCE) may not fulfill Foundational Abilities for KSAS students. WSE courses are generally not assigned KSAS FAs, with the exception of the many designated FA2 Science and Data and select Center for Leadership Education courses."
+    },
+    {
+      "name": "Foundational Ability FA3: Culture and Aesthetics",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "15 credits with the FA3 tag. Letter grade of D or better, or Satisfactory (S), fulfills the requirement; may be taken S/U. Transfer courses can be assigned this FA by departmental faculty evaluators. Exam credit may not be used (KSAS). Students in the Peabody double degree program complete FA3 by default."
+    },
+    {
+      "name": "Foundational Ability FA4: Citizens and Society",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "15 credits with the FA4 tag, including 3 credits of coursework in FA4.1: Democracy. Letter grade of D or better, or Satisfactory (S), fulfills the requirement; may be taken S/U. Transfer courses can be assigned FA4, but the FA4.1 Democracy tag will NOT automatically apply to transfer courses — students should speak with their academic advisor. Exam credit may not be used (KSAS)."
+    },
+    {
+      "name": "Foundational Ability FA5: Ethics and Foundations",
+      "rule": "choose_n_credits",
+      "n": 15,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "15 credits with the FA5 tag. Letter grade of D or better, or Satisfactory (S), fulfills the requirement; may be taken S/U. Transfer courses can be assigned this FA by departmental faculty evaluators. Exam credit may not be used (KSAS)."
+    },
+    {
+      "name": "Foundational Ability FA6: Projects and Methods",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "6 credits with the FA6 tag. Letter grade of D or better, or Satisfactory (S), fulfills the requirement; may be taken S/U. The FA6 tag will NOT automatically apply to transfer courses even if articulated as directly equivalent — students should speak with their academic advisor. Exam credit may not be used (KSAS)."
+    },
+    {
+      "name": "Foundational Abilities — general restrictions",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "FA credits may overlap (double count) with major or minor requirements. When a course carries more than one FA identifier, a student may use only one designation, UNLESS the additional tag is FA1 Writing and Communication or FA6 Projects and Methods (a course tagged FA1 + FA6 + a third FA may apply to all three; a course tagged FA1 + FA3 + FA4 may apply only to FA1+FA3 or FA1+FA4, not both FA3 and FA4). Only credit-bearing courses may fulfill FAs. Not assigned a Foundational Ability: credits earned by exam (AP, IB, GCE), medical tutorials, First-Year Seminars, Military Science, and WSE-offered courses (except many FA2-designated and select Center for Leadership Education courses). Courses may carry at most two FAs, or three if the third is FA1 or FA6."
+    },
+    {
+      "name": "Departmental Major Requirement",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "Every student must satisfy the requirements for each declared major and minor. Courses used to satisfy major requirements must be taken for a letter grade; in some programs, courses only offered S/U (no letter-grade option) may apply toward specific requirements. Majors must be declared by April 15 of sophomore year (KSAS entrants are pre-majors in freshman year). Transfer courses awarded a direct equivalency to a JHU course apply toward any major/minor requirement fulfilled by that equivalent course; courses without direct equivalency may apply at the discretion of the program's Director of Undergraduate Studies."
+    },
+    {
+      "name": "External credit limits (transfer and exam credit)",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": true,
+      "notes": "Students entering from high school may transfer up to 12 credits from approved courses at other institutions (before or after matriculation); this 12-credit limit excludes JHU summer courses, AP, GCE, IB, and foreign certificate credits. Students admitted as transfer students may transfer any number of credits taken prior to matriculation (subject to the 60-credit residency rule) plus up to an additional 12 credits after matriculation. Transfer courses must be taken for a grade at an accredited college and completed with a grade of C or better; ungraded/pass-fail courses taken before matriculation may receive credit only if the host school states in writing that the mark represents C or better. Transfer grades do not appear on the JHU record and do not count in GPA. Exam credit: exams must be taken no later than the year the student is admitted; if a student later earns credit for an equivalent JHU course, the exam credit is zeroed out. Arts and Sciences students may NOT use exam credits (AP/IB/GCE/foreign) to fulfill Foundational Abilities (Engineering students may). Study abroad: up to 30 credits from study abroad are considered in-residence; students earning more than 30 credits in Hopkins Departmental Programs may apply the excess to the 12-credit transfer limit, with a 42-credit maximum from all study abroad and domestic transfer combined. Duplicate content will not transfer. A course-by-course list of non-transferable subjects (PE, study skills, math below pre-calculus, theology, ESL, independent study/internships, trade skills, software-only courses, etc.) applies."
+    },
+    {
+      "name": "Ten-Year Degree Completion Limit",
+      "rule": "all",
+      "n": null,
+      "courses": [],
+      "allows_transfer_credit": null,
+      "notes": "A student must fulfill all degree requirements for graduation within 10 academic years from the date of matriculation at the University."
+    }
+  ],
+  "gpa_rules": "A 2.00 cumulative GPA is required for degree completion. Minimum course grades: FA1 Writing and Communication courses and AS.004.101 Reintroduction to Writing must be taken for a letter grade with C- or better; other Foundational Ability courses may be taken for a letter grade (D or better) or Satisfactory/Unsatisfactory (S fulfills). Courses used for major requirements must be taken for a letter grade (except programs where a course is offered only S/U). Transfer courses require a grade of C or better and do not affect the JHU GPA.",
+  "double_count_policy": "Foundational Ability credits may overlap with major or minor requirements. A course with multiple FA tags may be used for only one FA, unless the additional tag is FA1 or FA6 (a course tagged FA1 + FA6 + one other FA may count toward all three). The 6 credits of Writing and Communication in the Major double count with the 15-credit FA1 requirement and with the major's own requirements. Across programs: departments may not prohibit coursework presented for their major/minor from also satisfying requirements of other majors or minors — students may double count coursework that independently meets the requirements of more than one major/minor. A student with more than one major receives only the degree (B.A./B.S.) of the primary major and need only satisfy the school-specific degree requirements of the primary major's school. Additional majors must be declared by April 15 of junior year; minors are recorded on the transcript but not the diploma. Prohibited combinations: a minor with an identical name to the major; Molecular and Cellular Biology + Biology double major; Natural Sciences Area majors may only add majors/minors outside the natural sciences; Medicine, Science and the Humanities majors may not add a Natural Sciences Area major; Romance Languages majors may not major or minor in an individual Romance Language (except Spanish for the Professions minor); Spanish majors may not take the Spanish for the Professions minor. Explicitly allowed: Economics + Financial Economics minor; Romance Languages + Spanish for the Professions minor; Computer Science + Computer Integrated Surgery minor; Cognitive Science + Linguistics minor; Environmental Engineering + any Earth and Planetary Sciences major.",
+  "source_url": "https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/requirements-bachelors-degree/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "This is the 2026-27 e-catalogue edition, which explicitly applies to students entering JHU as degree-seeking students in Fall 2026; students who entered earlier are governed by archived catalogues (https://e-catalogue.jhu.edu/archive/), and FA credit values may differ for earlier cohorts (e.g., news coverage of the Fall 2024 rollout described different KSAS FA credit counts).",
+    "The catalogue states the KSAS FA credit minimums as FA1 15, FA2 15, FA3 15, FA4 15 (incl. 3 in FA4.1 Democracy), FA5 15, FA6 6 — transcribed verbatim from the official PDF of the catalogue page; these totals overlap heavily with major/minor coursework and multi-tag courses, so they are not additive on top of the 120 credits.",
+    "The catalogue page does not enumerate specific courses for each FA (courses are identified by FA tags in the course search), so the courses arrays for FA groups are empty by design.",
+    "The credit value of the KSAS First-Year Seminar (AS.001.xxx) is not stated on this page (WSE seminars are described as 3 credits), so it is left null.",
+    "degree field left null because these school-level rules cover both the B.A. (120 credits) and KSAS B.S. programs (120-130 credits depending on major).",
+    "The task brief described the residency rule as '60 credits at JHU' — 60 applies to students admitted as transfer students; students entering from high school must complete 100 credits at JHU under this edition.",
+    "Requirements page was fetched via its official print-PDF rendition (same catalogue content) because the HTML page truncated in the fetch tool; external credit details were taken from the External Credit Policies catalogue page PDF (https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/external-credit-policies/)."
+  ]
+}

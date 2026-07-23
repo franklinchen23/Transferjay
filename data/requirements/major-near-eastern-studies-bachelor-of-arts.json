@@ -1,0 +1,137 @@
+{
+  "schema_version": 2,
+  "program": "Near Eastern Studies, Bachelor of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 36,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Introductory Courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        {
+          "primary": { "code": "AS.130.101", "title": "Ancient Middle Eastern Civilizations", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.130.119", "title": "Medicine in Ancient Egypt", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.130.126", "title": "Gods and Monsters in Ancient Egypt", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.130.153", "title": "A (Virtual) Visit to the Louvre Museum: Introduction to the Material Culture of Ancient Egypt", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.130.154", "title": "Giving Birth and Coming to Life in Ancient Egypt: The Tree and the Fruit", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.130.156", "title": "It's Pharaonic Egypt, hon! Intro to Anc Egyptian Culture, Society & Art at the Walters Art Museum", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "Select two of the following (6 credits total for the group)" ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue table lists 6 credits for the two-course group; per-course credits are not shown in the table."
+    },
+    {
+      "name": "Upper-Level Core Courses",
+      "rule": "choose_n_courses",
+      "n": 2,
+      "slots": [
+        {
+          "primary": { "code": "AS.130.301", "title": "History of Ancient Syria-Palestine", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.130.302", "title": "History: Ancient Syria-Palestine II", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.130.300", "title": "History of Ancient Mesopotamia (when offered)", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.130.382", "title": "History of Mesopotamia II (when offered)", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [ "Select two of the following (6 credits total for the group)", "AS.130.300 and AS.130.382 count only 'when offered'" ],
+      "allows_transfer_credit": null,
+      "notes": "Catalogue table lists 6 credits for the two-course group; per-course credits are not shown in the table."
+    },
+    {
+      "name": "Research Methods: Arts of the Mesopotamian World: Crafters & Consumers",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.130.420", "title": "Research Methods: Arts of the Mesopotamian World: Crafters & Consumers", "credits": 3 },
+          "alternatives": [
+            { "code": null, "title": "Any Writing and Communication, research-based seminar at the 400-level in NES (substitution allowed only when AS.130.420 is not taught, with the consultation and approval of the DUS)", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Required of NES majors; recommended to take during sophomore or junior year",
+        "Writing seminar with topics varying each semester; also open to non-majors who have taken at least one 100-level and one 300-level Near Eastern Civilization course, or with consent of the instructor",
+        "When AS.130.420 is not taught, students may substitute a Writing and Communication, research-based seminar at the 400-level in NES with the consultation and approval of the DUS"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Writing and Communication in the Major: students must complete at least 6 credits of Writing and Communication foundational ability coursework in one major; for this major that is AS.130.420 plus 3 credits of an elective course in the major designated as a Writing and Communications course."
+    },
+    {
+      "name": "Four 300-level courses in a focus area of art and archaeology, history and culture, or language",
+      "rule": "choose_n_courses",
+      "n": 4,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "12 credits total",
+        "Art and Archaeology focus-area courses are identified by the POS-Tag NEAS-ARTARC",
+        "History and Culture focus-area courses are identified by the POS-Tag NEAS-HISCUL",
+        "Language focus area: select four courses from Akkadian, Arabic, Ancient Egyptian, Biblical Hebrew, Modern Hebrew or Sumerian; per the footnote, 'These may not be 300-level.'"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Pool defined by focus area rather than an enumerated course list. Two POS-Tags apply depending on focus area (NEAS-ARTARC or NEAS-HISCUL); the language focus area is defined by language rather than a tag."
+    },
+    {
+      "name": "Three Near Eastern Studies courses at any level",
+      "rule": "choose_n_courses",
+      "n": 3,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "9 credits total",
+        "Courses in Near Eastern Studies (AS.130.xxx) that are at least 3 credits each",
+        "To satisfy the Writing and Communication in the Major requirement, 3 credits of an elective course in the major must be designated as a Writing and Communications course"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Open pool: any AS.130.xxx courses of at least 3 credits each."
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Students must earn a C- or higher grade in all courses used to satisfy major requirements, and courses may not be taken satisfactory/unsatisfactory. Departmental honors (senior thesis): a student must maintain a 3.5 GPA in the major through the junior year to be eligible; the student registers for two semesters of independent study in the senior year and submits the thesis to the faculty advisor in the final semester.",
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/near-eastern-studies/near-eastern-studies-bachelor-arts/",
+  "retrieved": "2026-07-21",
+  "confidence": "high",
+  "extraction_issues": [
+    "Per-course credits are not printed for the individual options in the Introductory Courses and Upper-Level Core Courses tables; only the group totals (6 credits each for two courses) are given, so per-course credits are recorded as null rather than assumed to be 3.",
+    "Transfer credit policy (no dedicated schema field): 'Courses taken at another institution that are not directly equivalent to a JHU course may not apply towards the major without permission of the Director of Undergraduate Studies.' allows_transfer_credit left null on each group because the policy is program-wide and conditional.",
+    "Footnote 2's sentence about the language focus area, 'These may not be 300-level.', is ambiguous in the catalogue: it most likely means the four language courses are not required to be at the 300 level (language courses may sit at other levels), but it is transcribed verbatim rather than interpreted.",
+    "The focus-area group and the any-level elective group are defined by pools (POS-Tags NEAS-ARTARC / NEAS-HISCUL, listed languages, or any AS.130.xxx), not by enumerated course lists, so their slots arrays are empty; pool_tag left null because two different tags apply depending on the chosen focus area.",
+    "The AS.130.420 substitution alternative has code null because the catalogue describes it as a category (any 400-level NES Writing and Communication research-based seminar, with DUS approval) rather than a specific course."
+  ]
+}

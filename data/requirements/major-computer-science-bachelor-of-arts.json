@@ -1,0 +1,259 @@
+{
+  "schema_version": 2,
+  "program": "Computer Science, Bachelor of Arts",
+  "type": "major",
+  "school": "WSE",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": 120,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "First-Year Seminar (FYS)",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "One FYS course, 2-3 credits",
+        "Required of all students entering Hopkins from high school, completed in first year of study",
+        "Graded Satisfactory/Unsatisfactory only; must earn Satisfactory (S)"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "University/WSE school requirement. Total credits: 2-3."
+    },
+    {
+      "name": "Writing Intensive for BA in Computer Science",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "slots": [
+        {
+          "primary": { "code": "AS.004.101", "title": "Reintroduction to Writing", "credits": null },
+          "alternatives": [
+            { "code": "AS.180.248", "title": "Financial Writing and Analysis", "credits": null },
+            { "code": "AS.220.105", "title": "Introduction to Fiction & Poetry I", "credits": null },
+            { "code": "AS.220.106", "title": "Introduction to Fiction & Poetry II", "credits": null },
+            { "code": "AS.220.108", "title": "Introduction to Fiction & Nonfiction", "credits": null },
+            { "code": "AS.290.303", "title": "Animal Behavior and Communication Lab", "credits": null },
+            { "code": "AS.360.133", "title": "Freshman Seminar: Great Books at Hopkins", "credits": null },
+            { "code": "EN.661.110", "title": "Professional Writing and Communication", "credits": null },
+            { "code": "EN.661.250", "title": "Oral Presentations", "credits": null },
+            { "code": "EN.661.306", "title": "Special Topics in Professional Writing: Freelance Travel Writing", "credits": null },
+            { "code": "EN.661.315", "title": "Culture of the Engineering Profession", "credits": null },
+            { "code": "EN.661.355", "title": "Special Topics in Professional Writing: Blogging about Food and Culture", "credits": null }
+          ]
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Three Writing Intensive (W) courses (9 credits) chosen from any W offerings",
+        "One additional W course (3 credits) must come from the enumerated list (see slots; the slot's primary and alternatives are an equal choose-one list)",
+        "Grade of C- or higher required; no Satisfactory/Unsatisfactory grades accepted",
+        "Each course must be at least 3 credits"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 12. Courses applied here may also be used towards satisfying the Distribution requirement."
+    },
+    {
+      "name": "Distribution for BA in Computer Science",
+      "rule": "choose_n_courses",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Six Humanities (H) or Social Sciences (S) courses totaling 18 credits",
+        "Four H or S courses at any level",
+        "Two H or S courses at 300-level or higher",
+        "Grade of D or higher required; no Satisfactory/Unsatisfactory (S/U) grade accepted",
+        "Each course must be at least 3 credits",
+        "Elementary language courses (no area designator) can be used here but must be distinct from credits used for the Foreign Language requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 18. May overlap with the Writing Intensive requirement."
+    },
+    {
+      "name": "Foreign Language",
+      "rule": "choose_n_credits",
+      "n": 6,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Six credits in one foreign language, or demonstrated proficiency at the intermediate level",
+        "Grade of D or higher required; no Satisfactory/Unsatisfactory (S/U) grade accepted",
+        "Language courses used here may not double count with Distribution courses",
+        "Students placing out of this requirement must take additional elective courses to reach 120 total credits"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Placement test through the relevant language department/program office can demonstrate proficiency. Total credits: 6."
+    },
+    {
+      "name": "Mathematics",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "AS.110.108", "title": "Calculus I (Physical Sciences & Engineering)", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "AS.110.109", "title": "Calculus II (For Physical Sciences and Engineering)", "credits": 4 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "One course from Math (AS.110.xxx) or Applied Math & Statistics (EN.553.xxx) department at any level (4 credits)",
+        "One course from Math (AS.110.xxx) or Applied Math & Statistics (EN.553.xxx) at 200-level or higher (4 credits); strongly recommended: AS.110.201 Linear Algebra or EN.553.311 Intermediate Probability and Statistics",
+        "Grade of D or higher required; no Satisfactory/Unsatisfactory (S/U) grade accepted"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 16."
+    },
+    {
+      "name": "Basic Sciences",
+      "rule": "choose_n_credits",
+      "n": 8,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Two Biology, Chemistry, or Physics courses, each with the associated lab",
+        "Grade of D or higher required; no Satisfactory/Unsatisfactory (S/U) grade accepted",
+        "Exam credits can be used to satisfy the science courses and labs requirement",
+        "Students who receive exam credit for Biology need an additional course with the Natural Science area designation to meet the 8-credit requirement"
+      ],
+      "allows_transfer_credit": true,
+      "notes": "Total credits: 8. allows_transfer_credit reflects the catalogue's statement that exam credit may be applied."
+    },
+    {
+      "name": "Computer Science: Core",
+      "rule": "all",
+      "n": null,
+      "slots": [
+        {
+          "primary": { "code": "EN.500.112", "title": "Gateway Computing: JAVA", "credits": 3 },
+          "alternatives": [
+            { "code": "EN.500.113", "title": "Gateway Computing: Python", "credits": null },
+            { "code": "EN.500.114", "title": "Gateway Computing: Matlab", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.601.220", "title": "Intermediate Programming", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.226", "title": "Data Structures", "credits": 4 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.229", "title": "Computer System Fundamentals", "credits": 3 },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.601.433", "title": "Intro Algorithms", "credits": 3 },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Grade of C+ or higher required for Gateway Computing; C- or higher for all other courses",
+        "Students who obtain a waiver to skip Gateway Computing without AP exam credit may substitute one Bootcamp course (1 credit), then must take additional CS electives to meet the 33-credit CS requirement",
+        "Students with Gateway Computing (or AP equivalent) credit may not count Bootcamp computing courses towards their CS credits"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 17. Part of the 33 required CS credits (Core + Foundations + Upper-Level + CS Electives)."
+    },
+    {
+      "name": "Computer Science: Foundations",
+      "rule": "choose_n_courses",
+      "n": 1,
+      "slots": [
+        {
+          "primary": { "code": "EN.601.230", "title": "Mathematical Foundations for Computer Science", "credits": null },
+          "alternatives": []
+        },
+        {
+          "primary": { "code": "EN.553.171", "title": "Discrete Mathematics", "credits": null },
+          "alternatives": [
+            { "code": "EN.553.172", "title": "Honors Discrete Mathematics", "credits": null }
+          ]
+        },
+        {
+          "primary": { "code": "EN.601.431", "title": "Theory of Computation", "credits": null },
+          "alternatives": []
+        }
+      ],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Complete one of two options: Option 1 = EN.601.230 alone; Option 2 = (EN.553.171 or EN.553.172) PLUS EN.601.431 (n=1 refers to choosing one OPTION, not one course; slots 2 and 3 together form Option 2)",
+        "Grade of C- or higher required",
+        "EN.601.230 satisfies Foundations and counts towards the CS Elective credits",
+        "EN.553.171/EN.553.172 may count towards Free Electives or the Math requirement but does NOT count towards the CS credit requirement",
+        "EN.601.431 satisfies Foundations and counts towards either the CS Upper-Level or CS Elective credits",
+        "AMS double majors: take EN.553.171/EN.553.172 before EN.601.230; if EN.601.230 is taken before declaring the AMS double major, an upper-level AMS course is required to satisfy the AMS discrete math requirement"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Option structure does not map cleanly onto flat slots; see sub_constraints for the authoritative rule."
+    },
+    {
+      "name": "Computer Science: Upper-Level",
+      "rule": "choose_n_credits",
+      "n": 12,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "At least 9 credits of CS courses numbered EN.601.3xx-EN.601.4xx or courses with one of five area classifications (POS tags): CSCI-APPL (Applications), CSCI-RSNG (Reasoning), CSCI-SOFT (Software), CSCI-SYST (Systems), CSCI-THRY (Theory)",
+        "Additional 3 credits of CS upper-level courses as defined above or Customized Academic Learning EN.601.5xx",
+        "EN.601.433 Intro Algorithms cannot be counted towards the 12 credits, even though it is in the Theory classification area",
+        "No more than 3 credits of Customized Academic Learning (EN.601.5xx) can be applied towards the 33-CS-credit requirement (as upper-level or elective credits); students doing Senior Honors Thesis (EN.601.519 and EN.601.520) may use an additional 3 credits of CAL, for a total of six",
+        "Grade of C- or higher required",
+        "Some upper-level courses may have Calculus III, Probability/Statistics, or Linear Algebra as prerequisites"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "Total credits: 12. Defined by five POS tags (CSCI-APPL, CSCI-RSNG, CSCI-SOFT, CSCI-SYST, CSCI-THRY) rather than a single pool_tag."
+    },
+    {
+      "name": "Computer Science: CS Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Additional CS courses to reach 33 total CS credits",
+        "No more than 3 credits of 1-credit special topics courses can be applied towards this requirement",
+        "No more than 3 credits of Customized Academic Learning (EN.601.5xx) towards the 33 CS credits (6 credits for Senior Honors Thesis students, EN.601.519/EN.601.520)",
+        "Grade of C- or higher required",
+        "At most 4 credits of Satisfactory (S) grades accepted for courses not offered for a letter grade"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "n is null because the number of elective credits varies: 33 CS credits total minus Core (17), Foundations, and Upper-Level (12) credits applied."
+    },
+    {
+      "name": "Free Electives",
+      "rule": "choose_n_credits",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Elective courses to reach 120 total credits"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": "Departmental Honors awarded for a GPA of 3.50 or higher in courses used to satisfy the 33-CS-credit requirement. Minimum grades: C+ or higher in Gateway Computing; C- or higher in all other CS courses, Foundations, Upper-Level, CS Electives, and Writing Intensive courses; D or higher in Distribution, Foreign Language, Mathematics, and Basic Sciences. No S/U grades accepted for Writing Intensive, Distribution, Foreign Language, Mathematics, or Basic Sciences; at most 4 credits of Satisfactory (S) grades accepted for CS courses not offered for a letter grade.",
+  "double_count_policy": "Writing Intensive courses may also be used towards the Distribution requirement. Foreign Language courses may not double count with Distribution courses; elementary language courses used for Distribution must be distinct from Foreign Language credits. EN.601.230 satisfies Foundations and also counts towards CS Elective credits. EN.601.431 satisfies Foundations and counts towards CS Upper-Level or CS Elective credits. EN.553.171/EN.553.172 does not count towards the 33 CS credits but may count towards Free Electives or the Mathematics requirement. First-Year Seminar credits (2-3) are separate from these categories.",
+  "source_url": "https://e-catalogue.jhu.edu/archive/2024-25/engineering/full-time-residential-programs/degree-programs/computer-science/computer-science-ba/",
+  "retrieved": "2026-07-21",
+  "confidence": "medium",
+  "extraction_issues": [
+    "PROGRAM DISCONTINUED FOR NEW STUDENTS: the 2026-27 catalogue page (https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/computer-science/computer-science-ba/) states 'The Bachelor of Arts degree in Computer Science is not available to students entering Fall 2025 or later' and contains no requirements; it directs students who entered before Fall 2025 to the archived catalogue.",
+    "Requirements were therefore extracted from the most recent archived catalogue (2024-25), which states it applies to students entering JHU as degree-seeking students in Fall 2024; catalog_year is recorded as 2026-27 per the requested schema but the requirement content is from the 2024-25 archive.",
+    "First-Year Seminar is 2-3 credits; recorded as a 1-course rule with the credit range in sub_constraints since the schema has no per-group credit range field.",
+    "Foundations 'Complete one of the options' structure (Option 1 = one course; Option 2 = two courses) does not map cleanly to the slot/alternatives schema; modeled as three slots with the option logic spelled out in sub_constraints.",
+    "Upper-Level group is defined by five POS tags (CSCI-APPL, CSCI-RSNG, CSCI-SOFT, CSCI-SYST, CSCI-THRY); pool_tag is null because the schema field holds a single tag.",
+    "Credits for Writing Intensive list courses, Gateway alternatives (EN.500.113/114), and Foundations courses are blank in the catalogue tables and recorded as null.",
+    "The catalogue page contains no per-course term-offering information, so offered_terms_known is empty.",
+    "AS.110.201 Linear Algebra and EN.553.311 Intermediate Probability and Statistics are 'strongly recommended' (not required) for the 200-level Math/AMS slot and are recorded in sub_constraints rather than as slots."
+  ]
+}

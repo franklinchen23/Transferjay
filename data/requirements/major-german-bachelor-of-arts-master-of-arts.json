@@ -1,0 +1,50 @@
+{
+  "schema_version": 2,
+  "program": "German Bachelor of Arts/Master of Arts",
+  "type": "major",
+  "school": "KSAS",
+  "degree": "BA",
+  "catalog_year": "2026-27",
+  "total_credits_required": null,
+  "total_credits_max": null,
+  "requirement_groups": [
+    {
+      "name": "Advanced courses in German literature",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Student must complete advanced courses in German literature; the catalogue does not enumerate specific courses, a course count, or a credit count for this component"
+      ],
+      "allows_transfer_credit": null,
+      "notes": "The combined B.A./M.A. is a five-year option for highly qualified students. The catalogue page does not list specific course codes for this requirement; BA-level course requirements are presumably those of the German, Bachelor of Arts major (listed on its own catalogue page), but this page does not state that explicitly."
+    },
+    {
+      "name": "Departmental master's examinations",
+      "rule": "all",
+      "n": null,
+      "slots": [],
+      "pool_tag": null,
+      "sub_constraints": [
+        "Student must pass the departmental written master's examination",
+        "Student must pass the departmental oral master's examination"
+      ],
+      "allows_transfer_credit": null,
+      "notes": null
+    }
+  ],
+  "offered_terms_known": {},
+  "gpa_rules": null,
+  "double_count_policy": null,
+  "source_url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/modern-languages-literatures/german-bachelor-arts-master/",
+  "retrieved": "2026-07-21",
+  "confidence": "medium",
+  "extraction_issues": [
+    "The catalogue page for this program contains no requirements table and no course codes. Its entire stated content is: the department offers highly qualified students the option to complete a combined degree in five years; to receive the B.A./M.A. degree, the student must complete advanced courses in German literature and pass the departmental written and oral master's examinations; students interested in this option should make an appointment with the Director of Undergraduate Studies no later than the spring of their junior year.",
+    "No total credit count, GPA rule, double-count policy, or transfer-credit policy is stated for the combined program on this page.",
+    "Underlying BA course requirements are published separately at https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/modern-languages-literatures/german-bachelor-arts/ but were not merged into this file because this program page does not explicitly incorporate them.",
+    "Meeting with the Director of Undergraduate Studies by spring of junior year is advisory language, not recorded as a formal requirement group.",
+    "Raw HTML of the page was fetched directly (2026-27 Edition confirmed in page header) and the full content container was inspected; the absence of a requirements tab/table was verified, not an extraction failure."
+  ]
+}
