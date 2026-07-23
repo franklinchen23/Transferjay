@@ -98,6 +98,12 @@ TransferJay estimates. The JHU registrar and departments decide. Requirements
 differ by catalogue year; always confirm with your academic advisor. This
 project is not affiliated with or endorsed by Johns Hopkins University.
 
+## License
+
+[MIT](LICENSE) — use it, fork it, build the same thing for your school.
+(The *collected* research-bank data is not part of the repository and is not
+covered by this license; it stays with the operator under the consent terms.)
+
 ## Roadmap
 
 - OCR for scanned transcripts
